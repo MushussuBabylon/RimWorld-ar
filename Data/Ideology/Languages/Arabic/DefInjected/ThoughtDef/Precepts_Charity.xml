@@ -119,7 +119,7 @@
   <!-- EN: refugees not helped -->
   <CharityRefused_Essential_HospitalityRefugees.stages.refugees_not_helped.label>عدم مساعدة اللاجئين</CharityRefused_Essential_HospitalityRefugees.stages.refugees_not_helped.label>
   <!-- EN: They were desperate, and we didn't help. How could I be so inhuman? -->
-  <CharityRefused_Essential_HospitalityRefugees.stages.refugees_not_helped.description>كانوا يائسين، ولم نساعد. كيف يمكنني أن أكون غير آدمي لهذا الحد؟</CharityRefused_Essential_HospitalityRefugees.stages.refugees_not_helped.description>
+  <CharityRefused_Essential_HospitalityRefugees.stages.refugees_not_helped.description>كانوا يائسين، ولم نساعد. كيف يمكنني أن أكون {PAWN_gender ? غير آدمي : غير آدمية} لهذا الحد؟</CharityRefused_Essential_HospitalityRefugees.stages.refugees_not_helped.description>
   
   <!-- EN: noble not helped -->
   <CharityRefused_Essential_IntroWimp.stages.noble_not_helped.label>عدم مساعدة النبيل</CharityRefused_Essential_IntroWimp.stages.noble_not_helped.label>
@@ -224,7 +224,7 @@
   <!-- EN: noble not helped -->
   <CharityRefused_Worthwhile_IntroWimp.stages.noble_not_helped.label>عدم مساعدة النبيل</CharityRefused_Worthwhile_IntroWimp.stages.noble_not_helped.label>
   <!-- EN: We refused to help a desperate noble. Perhaps I am not as charitable as I thought. -->
-  <CharityRefused_Worthwhile_IntroWimp.stages.noble_not_helped.description>رفضنا مساعدة نبيل يائس. ربما لست محسناً كما كنت أظن.</CharityRefused_Worthwhile_IntroWimp.stages.noble_not_helped.description>
+  <CharityRefused_Worthwhile_IntroWimp.stages.noble_not_helped.description>رفضنا مساعدة نبيل يائس. ربما لست {PAWN_gender ? محسناً : محسنة} كما كنت أظن.</CharityRefused_Worthwhile_IntroWimp.stages.noble_not_helped.description>
   
   <!-- EN: pilgrims not helped -->
   <CharityRefused_Worthwhile_Pilgrims.stages.pilgrims_not_helped.label>عدم مساعدة الحجاج</CharityRefused_Worthwhile_Pilgrims.stages.pilgrims_not_helped.label>

@@ -23,10 +23,10 @@
   <!-- EN: archotech emanation -->
   <PsychicArchotechEmanator_Major.stages.archotech_emanation-0.label>انبعاث آركوتيكي</PsychicArchotechEmanator_Major.stages.archotech_emanation-0.label>
   <!-- EN: These thoughts coming from the structure, they open doors to such vastness... I feel so small that I might disappear. -->
-  <PsychicArchotechEmanator_Major.stages.archotech_emanation-0.description>هذه الأفكار القادمة من البناء، تفتح أبواباً لفسحة شاسعة... أشعر بأنني صغير جداً لدرجة أنني قد أختفي.</PsychicArchotechEmanator_Major.stages.archotech_emanation-0.description>
+  <PsychicArchotechEmanator_Major.stages.archotech_emanation-0.description>هذه الأفكار القادمة من البناء، تفتح أبواباً لفسحة شاسعة... أشعر بأنني {PAWN_gender ? صغير : صغيرة} جداً لدرجة أنني قد أختفي.</PsychicArchotechEmanator_Major.stages.archotech_emanation-0.description>
   <!-- EN: archotech emanation -->
   <PsychicArchotechEmanator_Major.stages.archotech_emanation-1.label>انبعاث آركوتيكي</PsychicArchotechEmanator_Major.stages.archotech_emanation-1.label>
   <!-- EN: I can feel the edge of its wordless whispers... They make me uneasy. -->
-  <PsychicArchotechEmanator_Major.stages.archotech_emanation-1.description>أستطيع الشعور بحافة همساته الصامتة... تجعلني غير مرتاح.</PsychicArchotechEmanator_Major.stages.archotech_emanation-1.description>
+  <PsychicArchotechEmanator_Major.stages.archotech_emanation-1.description>أستطيع الشعور بحافة همساته الصامتة... تجعلني {PAWN_gender ? غير مرتاح : غير مرتاحة}.</PsychicArchotechEmanator_Major.stages.archotech_emanation-1.description>
   
 </LanguageData>

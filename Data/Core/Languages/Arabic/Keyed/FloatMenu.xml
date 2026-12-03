@@ -36,13 +36,13 @@
   <!-- EN: Cannot hit target -->
   <CannotHitTarget>لا يمكن إصابة الهدف</CannotHitTarget>
   <!-- EN: {1_labelShort} is incapable of violence -->
-  <IsIncapableOfViolenceLower>{1_labelShort} غير قادر على العنف</IsIncapableOfViolenceLower>
+  <IsIncapableOfViolenceLower>{1_labelShort} غير {1_gender ? قادر : قادرة} على العنف</IsIncapableOfViolenceLower>
   <!-- EN: incapable of violence -->
   <IncapableOfViolenceLower>غير قادر على العنف</IncapableOfViolenceLower>
   <!-- EN: {0_labelShort} is incapable of shooting -->
-  <IsIncapableOfShootingLower>{0_labelShort} غير قادر على إطلاق النار</IsIncapableOfShootingLower>
+  <IsIncapableOfShootingLower>{0_labelShort} غير {0_gender ? قادر : قادرة} على إطلاق النار</IsIncapableOfShootingLower>
   <!-- EN: {1_labelShort} is not drafted -->
-  <IsNotDraftedLower>{1_labelShort} ليس في وضع التجنيد</IsNotDraftedLower>
+  <IsNotDraftedLower>{1_labelShort} {1_gender ? ليس : ليست} في وضع التجنيد</IsNotDraftedLower>
   <!-- EN: cannot order characters you do not control -->
   <CannotOrderNonControlledLower>لا يمكنك إصدار أوامر لشخصيات لا تتحكم بها</CannotOrderNonControlledLower>
   <!-- EN: cannot attack -->

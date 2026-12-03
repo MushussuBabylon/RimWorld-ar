@@ -13,21 +13,21 @@
   
   <!-- Thought_Situational, ThoughtWorker_DeadMansApparel. Label: {REASON}, {PAWN}. Description: {PAWN} -->
   <!-- EN: tainted {0} -->
-  <DeadMansApparel.stages.tainted.label>ملوث {0}</DeadMansApparel.stages.tainted.label>
+  <DeadMansApparel.stages.tainted.label>{0} {0_gender ? ملوث : ملوثة}</DeadMansApparel.stages.tainted.label>
   <!-- EN: I am wearing a piece of apparel that someone died in. It creeps me out and feels dirty. -->
-  <DeadMansApparel.stages.tainted.description>أنا أرتدى قطعة ملابس مات فيها شخص. هذا يخيفني ويجعلني أشعر بالقذارة.</DeadMansApparel.stages.tainted.description>
+  <DeadMansApparel.stages.tainted.description>أنا أرتدي قطعة ملابس مات فيها شخص. هذا يخيفني ويجعلني أشعر بالقذارة.</DeadMansApparel.stages.tainted.description>
   <!-- EN: tainted {0} (+1) -->
-  <DeadMansApparel.stages.tainted_1.label>ملوث {0} (+1)</DeadMansApparel.stages.tainted_1.label>
+  <DeadMansApparel.stages.tainted_1.label>{0} {0_gender ? ملوث : ملوثة} (+1)</DeadMansApparel.stages.tainted_1.label>
   <!-- EN: I am wearing two pieces of apparel that someone died in. It creeps me out and feels dirty. -->
-  <DeadMansApparel.stages.tainted_1.description>أنا أرتدى قطعتين من الملابس مات فيهما شخص. هذا يخيفني ويجعلني أشعر بالقذارة.</DeadMansApparel.stages.tainted_1.description>
+  <DeadMansApparel.stages.tainted_1.description>أنا أرتدي قطعتين من الملابس مات فيهما شخص. هذا يخيفني ويجعلني أشعر بالقذارة.</DeadMansApparel.stages.tainted_1.description>
   <!-- EN: tainted {0} (+2) -->
-  <DeadMansApparel.stages.tainted_2.label>ملوث {0} (+2)</DeadMansApparel.stages.tainted_2.label>
+  <DeadMansApparel.stages.tainted_2.label>{0} {0_gender ? ملوث : ملوثة} (+2)</DeadMansApparel.stages.tainted_2.label>
   <!-- EN: I am wearing three pieces of apparel that someone died in. It creeps me out and feels dirty. -->
-  <DeadMansApparel.stages.tainted_2.description>أنا أرتدى ثلاث قطع من الملابس مات فيها شخص. هذا يخيفني ويجعلني أشعر بالقذارة.</DeadMansApparel.stages.tainted_2.description>
+  <DeadMansApparel.stages.tainted_2.description>أنا أرتدي ثلاث قطع من الملابس مات فيها شخص. هذا يخيفني ويجعلني أشعر بالقذارة.</DeadMansApparel.stages.tainted_2.description>
   <!-- EN: tainted {0} etc -->
-  <DeadMansApparel.stages.tainted_etc.label>ملوث {0} الخ</DeadMansApparel.stages.tainted_etc.label>
+  <DeadMansApparel.stages.tainted_etc.label>{0} {0_gender ? ملوث : ملوثة} الخ</DeadMansApparel.stages.tainted_etc.label>
   <!-- EN: I am wearing four or more pieces of apparel that someone died in. It creeps me out and feels dirty. -->
-  <DeadMansApparel.stages.tainted_etc.description>أنا أرتدى أربع قطع أو أكثر من الملابس مات فيها شخص. هذا يخيفني ويجعلني أشعر بالقذارة.</DeadMansApparel.stages.tainted_etc.description>
+  <DeadMansApparel.stages.tainted_etc.description>أنا أرتدي أربع قطع أو أكثر من الملابس مات فيها شخص. هذا يخيفني ويجعلني أشعر بالقذارة.</DeadMansApparel.stages.tainted_etc.description>
   
   <!-- Thought_Situational, ThoughtWorker_Cold. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: chilly -->
@@ -37,13 +37,13 @@
   <!-- EN: cold -->
   <EnvironmentCold.stages.cold.label>بارد جداً</EnvironmentCold.stages.cold.label>
   <!-- EN: I'm so cold, I'm shivering. -->
-  <EnvironmentCold.stages.cold.description>أنا بارد جداً، أرتعش.</EnvironmentCold.stages.cold.description>
+  <EnvironmentCold.stages.cold.description>أشعر ببرد شديد، أرتعش.</EnvironmentCold.stages.cold.description>
   <!-- EN: numbing cold -->
   <EnvironmentCold.stages.numbing_cold.label>برد مخدر</EnvironmentCold.stages.numbing_cold.label>
   <!-- EN: I can't stop shivering. My teeth are chattering. All I can think of is getting warm. -->
   <EnvironmentCold.stages.numbing_cold.description>لا يمكنني التوقف عن الارتعاش. أسناني تصطك. كل ما أفكر فيه هو التدفئة.</EnvironmentCold.stages.numbing_cold.description>
   <!-- EN: absolutely freezing -->
-  <EnvironmentCold.stages.absolutely_freezing.label>تتجمد تماماً</EnvironmentCold.stages.absolutely_freezing.label>
+  <EnvironmentCold.stages.absolutely_freezing.label>{PAWN_gender ? يتجمد : تتجمد} تماماً</EnvironmentCold.stages.absolutely_freezing.label>
   <!-- EN: My teeth are chattering so hard I can barely speak. My toes are numb. I need to get warm. -->
   <EnvironmentCold.stages.absolutely_freezing.description>أسناني تصطك بقوة لدرجة أنني بالكاد أستطيع الكلام. أصابع قدمي مخدرة. أحتاج للتدفئة.</EnvironmentCold.stages.absolutely_freezing.description>
   
@@ -55,7 +55,7 @@
   
   <!-- Thought_Situational, ThoughtWorker_Hot. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: sweaty -->
-  <EnvironmentHot.stages.sweaty.label>متعرق</EnvironmentHot.stages.sweaty.label>
+  <EnvironmentHot.stages.sweaty.label>{PAWN_gender ? متعرق : متعرقة}</EnvironmentHot.stages.sweaty.label>
   <!-- EN: It's too hot here. I'm sweating. -->
   <EnvironmentHot.stages.sweaty.description>الجو حار جداً هنا. أنا أتعرق.</EnvironmentHot.stages.sweaty.description>
   <!-- EN: hot -->
@@ -83,7 +83,7 @@
   <!-- EN: human leather {0} (+2) -->
   <HumanLeatherApparelHappy.stages.human_leather_2.label>جلد بشري {0} (+2)</HumanLeatherApparelHappy.stages.human_leather_2.label>
   <!-- EN: The faces on my clothes aren't smiling, but they make *me* happy. -->
-  <HumanLeatherApparelHappy.stages.human_leather_2.description>الوجوه على ملابسي ليست مبتسمة، لكنها تجعلني سعيداً.</HumanLeatherApparelHappy.stages.human_leather_2.description>
+  <HumanLeatherApparelHappy.stages.human_leather_2.description>الوجوه على ملابسي ليست مبتسمة، لكنها تجعلني {PAWN_gender ? سعيداً : سعيدةً}.</HumanLeatherApparelHappy.stages.human_leather_2.description>
   <!-- EN: human leather {0} etc -->
   <HumanLeatherApparelHappy.stages.human_leather_etc.label>جلد بشري {0} الخ</HumanLeatherApparelHappy.stages.human_leather_etc.label>
   <!-- EN: The flesh! The flesh signals my triumph! -->
@@ -97,7 +97,7 @@
   <!-- EN: human leather {0} (+1) -->
   <HumanLeatherApparelSad.stages.human_leather_1.label>جلد بشري {0} (+1)</HumanLeatherApparelSad.stages.human_leather_1.label>
   <!-- EN: I'm dressed like an insane person. -->
-  <HumanLeatherApparelSad.stages.human_leather_1.description>أبدو وكأنني شخص مجنون.</HumanLeatherApparelSad.stages.human_leather_1.description>
+  <HumanLeatherApparelSad.stages.human_leather_1.description>أبدو وكأنني {PAWN_gender ? رجل مجنون : امرأة مجنونة}.</HumanLeatherApparelSad.stages.human_leather_1.description>
   <!-- EN: human leather {0} (+2) -->
   <HumanLeatherApparelSad.stages.human_leather_2.label>جلد بشري {0} (+2)</HumanLeatherApparelSad.stages.human_leather_2.label>
   <!-- EN: I think there may be a face on my clothes. Oh no... my clothes *are* a face. -->
@@ -118,7 +118,7 @@
   
   <!-- Thought_Situational, ThoughtWorker_Sick. Label: {PAWN}. Description: {PAWN}  -->
   <!-- EN: sick -->
-  <Sick.stages.sick.label>مريض</Sick.stages.sick.label>
+  <Sick.stages.sick.label>{PAWN_gender ? مريض : مريضة}</Sick.stages.sick.label>
   <!-- EN: I don't feel very well. -->
   <Sick.stages.sick.description>لا أشعر أنني بخير.</Sick.stages.sick.description>
   
@@ -135,6 +135,6 @@
   <!-- EN: wearing {0} apparel -->
   <WrongApparelGender.stages.wearing_apparel.label>ارتداء ملابس {0}</WrongApparelGender.stages.wearing_apparel.label>
   <!-- EN: I'm wearing apparel that was clearly made for {0}s! This is embarrassing. -->
-  <WrongApparelGender.stages.wearing_apparel.description>أنا أرتدى ملابس من الواضح أنها صُنعت لـ{0}! هذا محرج.</WrongApparelGender.stages.wearing_apparel.description>
+  <WrongApparelGender.stages.wearing_apparel.description>أنا أرتدي ملابس من الواضح أنها صُنعت لـ{0}! هذا محرج.</WrongApparelGender.stages.wearing_apparel.description>
   
 </LanguageData>

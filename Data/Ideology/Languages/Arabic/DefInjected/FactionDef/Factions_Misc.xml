@@ -21,6 +21,7 @@
   <CannibalPirate.description>اتحاد فضفاض من مجموعات القراصنة الذين وافقوا في الغالب على قتال الغرباء بدلاً من قتال بعضهم البعض.\n\nالقراصنة لا يزرعون، ولا يبنون، ونادراً ما يتاجرون. بدافع من ثقافة الدم والشرف التي تقدّر القوة الشخصية والقسوة، يثرون أنفسهم بالإغارة على جيرانهم الأكثر إنتاجاً وسلبهم.\n\nمستوى تقنيتهم يعتمد في الغالب على من تمكنوا من سرقته مؤخراً. يحمل معظمهم أسلحة بارود، رغم أن البعض يفضل طعن الضحايا من مسافة قريبة.\n\nعصابة القراصنة هذه بالتحديد هم أكلة لحوم بشر.</CannibalPirate.description>
   <!-- EN: boss -->
   <CannibalPirate.leaderTitle>زعيم</CannibalPirate.leaderTitle>
+  <CannibalPirate.leaderTitleFemale>زعيمة</CannibalPirate.leaderTitleFemale>
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <CannibalPirate.messageDefendersAttacking>{0} من {1} يهاجمون {2} الخاص بك.</CannibalPirate.messageDefendersAttacking>
   <!-- EN: pirate -->
@@ -34,6 +35,7 @@
   <NudistTribe.description>هؤلاء الناس هنا منذ زمن طويل جداً. ربما تحطمت سفينة أسلافهم هنا قبل ألف سنة. ربما نجوا من كارثة دمرت حضارة تكنولوجية هنا. على أي حال، القبليون في الغالب أناس رحل يعيشون على الأرض باستخدام أدوات وأسلحة بدائية.\n\nعلى الرغم من ضعفهم التكنولوجي الظاهري، يمكن للقبليين أن يكونوا أعداء خطرين بسبب مهارتهم في الحرب منخفضة التقنية، وأعدادهم، وقدرتهم على التحمل.\n\nهذه القبيلة بالتحديد تؤمن بأن تغطية الجسم خطأ.</NudistTribe.description>
   <!-- EN: chief -->
   <NudistTribe.leaderTitle>زعيم قبيلة</NudistTribe.leaderTitle>
+  <NudistTribe.leaderTitleFemale>زعيمة قبيلة</NudistTribe.leaderTitleFemale>
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <NudistTribe.messageDefendersAttacking>{0} من {1} يهاجمون {2} الخاص بك.</NudistTribe.messageDefendersAttacking>
   <!-- EN: tribesman -->
@@ -61,6 +63,7 @@
   <TribeCannibal.description>هؤلاء الناس هنا منذ زمن طويل جداً. ربما تحطمت سفينة أسلافهم هنا قبل ألف سنة. ربما نجوا من كارثة دمرت حضارة تكنولوجية هنا. على أي حال، القبليون في الغالب أناس رحل يعيشون على الأرض باستخدام أدوات وأسلحة بدائية.\n\nعلى الرغم من ضعفهم التكنولوجي الظاهري، يمكن للقبليين أن يكونوا أعداء خطرين بسبب مهارتهم في الحرب منخفضة التقنية، وأعدادهم، وقدرتهم على التحمل.\n\nهذه القبيلة الشرسة بالتحديد تؤمن بأن أكل لحم أعدائهم شرف عظيم.</TribeCannibal.description>
   <!-- EN: chief -->
   <TribeCannibal.leaderTitle>زعيم قبيلة</TribeCannibal.leaderTitle>
+  <TribeCannibal.leaderTitleFemale>زعيمة قبيلة</TribeCannibal.leaderTitleFemale>
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <TribeCannibal.messageDefendersAttacking>{0} من {1} يهاجمون {2} الخاص بك.</TribeCannibal.messageDefendersAttacking>
   <!-- EN: tribesman -->

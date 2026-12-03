@@ -16,8 +16,10 @@
     <li>god(p=7, gender==Female)->إلهة</li>
     <li>god(p=4)->[memeGod]</li>
     <li>god(p=3)->روح</li>
-    <li>god->خالق</li>
-    <li>god->سيد</li>
+    <li>god(gender!=Female)->خالق</li>
+    <li>god(gender==Female)->خالقة</li>
+    <li>god(gender!=Female)->سيد</li>
+    <li>god(gender==Female)->سيدة</li>
  </DeityTypeMakerGlobal.rulePack.rulesStrings>
   
 </LanguageData>

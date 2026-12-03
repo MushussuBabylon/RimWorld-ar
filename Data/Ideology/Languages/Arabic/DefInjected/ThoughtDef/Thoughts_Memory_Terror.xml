@@ -3,13 +3,13 @@
   
   <!-- All: Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: observed gibbet cage -->
-  <ObservedGibbetCage.stages.observed_gibbet_cage.label>شاهد قفص تعليق</ObservedGibbetCage.stages.observed_gibbet_cage.label>
+  <ObservedGibbetCage.stages.observed_gibbet_cage.label>{PAWN_gender ? شاهد : شاهدت} قفص تعليق</ObservedGibbetCage.stages.observed_gibbet_cage.label>
   <!-- EN: What a terrible sight. -->
   <ObservedGibbetCage.stages.observed_gibbet_cage.description>يا له من منظر مريع.</ObservedGibbetCage.stages.observed_gibbet_cage.description>
   
   <!-- All: Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: observed skullspike -->
-  <ObservedSkullspike.stages.observed_skullspike.label>شاهد خازوق جمجمة</ObservedSkullspike.stages.observed_skullspike.label>
+  <ObservedSkullspike.stages.observed_skullspike.label>{PAWN_gender ? شاهد : شاهدت} خازوق جمجمة</ObservedSkullspike.stages.observed_skullspike.label>
   <!-- EN: What a terrible sight. -->
   <ObservedSkullspike.stages.observed_skullspike.description>يا له من منظر مريع.</ObservedSkullspike.stages.observed_skullspike.description>
   

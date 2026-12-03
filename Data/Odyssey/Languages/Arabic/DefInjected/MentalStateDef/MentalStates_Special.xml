@@ -6,7 +6,7 @@
   <!-- EN: Mental state: Fleeing in terror -->
   <Terror.baseInspectLine>حالة عقلية: الفرار مذعوراً</Terror.baseInspectLine>
   <!-- EN: {0} is fleeing in terror. -->
-  <Terror.beginLetter>{0} يفر مذعوراً.</Terror.beginLetter>
+  <Terror.beginLetter>{0} {PAWN_gender ? يفر مذعوراً : تفر مذعورة}.</Terror.beginLetter>
   <!-- EN: fleeing in terror -->
   <Terror.beginLetterLabel>فرار في ذعر</Terror.beginLetterLabel>
   <!-- EN: {0} is no longer fleeing in terror. -->

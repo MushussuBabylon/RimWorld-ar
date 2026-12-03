@@ -4,11 +4,11 @@
   <!-- EN: bite -->
   <PorcupineBite.label>عضة</PorcupineBite.label>
   <!-- EN: {0} has been bitten to death. -->
-  <PorcupineBite.deathMessage>مات {0} متأثراً بعضة.</PorcupineBite.deathMessage>
+  <PorcupineBite.deathMessage>{0_gender ? مات : ماتت} {0} {0_gender ? متأثراً : متأثرةً} بعضة.</PorcupineBite.deathMessage>
   
   <!-- EN: scratch -->
   <PorcupineScratch.label>خدش</PorcupineScratch.label>
   <!-- EN: {0} has been torn to death. -->
-  <PorcupineScratch.deathMessage>مات {0} متأثراً بتمزق.</PorcupineScratch.deathMessage>
+  <PorcupineScratch.deathMessage>{0_gender ? مات : ماتت} {0} {0_gender ? متأثراً : متأثرةً} بتمزق.</PorcupineScratch.deathMessage>
   
 </LanguageData>

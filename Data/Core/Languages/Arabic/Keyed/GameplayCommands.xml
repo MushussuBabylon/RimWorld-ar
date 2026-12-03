@@ -42,9 +42,9 @@
   <!-- EN: Toggle military draft.\n\nDrafted people take orders and fight. They will not work, eat, or rest. -->
   <CommandToggleDraftDesc>تبديل حالة التجنيد العسكري.\n\nالمجندون ينفذون الأوامر ويقاتلون. لن يقوموا بالعمل أو الأكل أو الراحة.</CommandToggleDraftDesc>
   <!-- EN: {1_labelShort} cannot walk. -->
-  <IsIncapped>{1_labelShort} لا يستطيع المشي.</IsIncapped>
+  <IsIncapped>{1_labelShort} لا {1_gender ? يستطيع : تستطيع} المشي.</IsIncapped>
   <!-- EN: {0_labelShort} is participating in {1}. -->
-  <ParticipatingInRitual>{0_labelShort} يشارك في {1}.</ParticipatingInRitual>
+  <ParticipatingInRitual>{0_labelShort} {0_gender ? يشارك : تشارك} في {1}.</ParticipatingInRitual>
 
   <!-- EN: Fire at will -->
   <CommandFireAtWillLabel>إطلاق النار عند الرؤية</CommandFireAtWillLabel>
@@ -729,7 +729,7 @@
   <SelectAllLinkedDesc>تحديد كل مباني التخزين المرتبطة بهذا.</SelectAllLinkedDesc>
 
   <!-- EN: {0_labelShort} is unconscious. -->
-  <CommandDisabledUnconscious>{0_labelShort} فاقد للوعي.</CommandDisabledUnconscious>
+  <CommandDisabledUnconscious>{0_labelShort} {0_gender ? فاقد : فاقدة} للوعي.</CommandDisabledUnconscious>
 
   <!-- Study -->
   <!-- EN: Toggle study -->

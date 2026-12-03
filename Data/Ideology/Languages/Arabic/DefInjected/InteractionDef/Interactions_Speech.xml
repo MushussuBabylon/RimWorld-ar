@@ -43,8 +43,8 @@
     <li>speechtopic->معتقداتـ[INITIATOR_possessive] حول المستقبل</li>
     <li>speechtopic->أمنيتـ[INITIATOR_possessive] في خدمة غرض أسمى</li>
     <li>speechtopic->[PersonalCharacteristic]ـ[INITIATOR_possessive] وكيف ترتبط بالدور</li>
-    <li>speechtopic->كيف أن [PersonalCharacteristic]ـ[INITIATOR_possessive] تجعلـ[INITIATOR_objective] مناسباً للدور</li>
-    <li>speechtopic->كيف سيستخدم [INITIATOR_pronoun] [PersonalCharacteristic]ـ[INITIATOR_possessive] للتغلب على العقبات</li>
+    <li>speechtopic->كيف أن [PersonalCharacteristic]ـ[INITIATOR_possessive] تجعلـ[INITIATOR_objective] {INITIATOR_gender ? مناسباً : مناسبةً} للدور</li>
+    <li>speechtopic->كيف {INITIATOR_gender ? سيستخدم : ستستخدم} [INITIATOR_pronoun] [PersonalCharacteristic]ـ[INITIATOR_possessive] للتغلب على العقبات</li>
     <li>speechtopic->الشكر</li>
     <li>speechtopic->إظهار الامتنان</li>
     <li>speechtopic->غرض الحياة</li>
@@ -84,8 +84,8 @@
     <li>speechtopic->تقنية التعمية</li>
     <li>speechtopic->لعنة البصر</li>
     <li>speechtopic->الهلام داخل مقلة العين</li>
-    <li>speechtopic->النشأة مبصراً</li>
-    <li>speechtopic->النشأة أعمى</li>
+    <li>speechtopic->النشأة {INITIATOR_gender ? مبصراً : مبصرةً}</li>
+    <li>speechtopic->النشأة {INITIATOR_gender ? أعمى : عمياء}</li>
     <li>speechtopic->الاستكشاف دون رؤية أو حركة</li>
     <li>speechtopic->طبقات الواقع الحقيقية تحت المرئي</li>
     <li>speechtopic->الارتباطات النفسية</li>
@@ -414,13 +414,13 @@
     <li>speechtopic->إغراء الدم</li>
     <li>speechtopic->موسيقى الصرخات</li>
     <li>speechtopic->أحشاء على الأرض</li>
-    <li>crazy->صرخ بهوس</li>
-    <li>crazy->انطلق في ترنيمة</li>
-    <li>crazy->رنم نحو السماء</li>
-    <li>crazy->بصق في عين التضحية</li>
-    <li>crazy->قهقه</li>
-    <li>crazy->لوح بنصل</li>
-    <li>crazy->تمتم بشكل متكرر</li>
+    <li>crazy->{INITIATOR_gender ? صرخ : صرخت} بهوس</li>
+    <li>crazy->{INITIATOR_gender ? انطلق : انطلقت} في ترنيمة</li>
+    <li>crazy->{INITIATOR_gender ? رنم : رنمت} نحو السماء</li>
+    <li>crazy->{INITIATOR_gender ? بصق : بصقت} في عين التضحية</li>
+    <li>crazy->{INITIATOR_gender ? قهقه : قهقهت}</li>
+    <li>crazy->{INITIATOR_gender ? لوح : لوحت} بنصل</li>
+    <li>crazy->{INITIATOR_gender ? تمتم : تمتمت} بشكل متكرر</li>
  </Speech_Sacrifice.logRulesInitiator.rulesStrings>
   
   <!-- EN: scarification speech -->
@@ -460,12 +460,12 @@
     <li>speechtopic->فن القطع</li>
     <li>speechtopic->إغراء الدم</li>
     <li>speechtopic->موسيقى الصرخات</li>
-    <li>crazy->صرخ بهوس</li>
-    <li>crazy->انطلق في ترنيمة</li>
-    <li>crazy->رنم نحو السماء</li>
-    <li>crazy->قهقه</li>
-    <li>crazy->لوح بنصل</li>
-    <li>crazy->تمتم بشكل متكرر</li>
+    <li>crazy->{INITIATOR_gender ? صرخ : صرخت} بهوس</li>
+    <li>crazy->{INITIATOR_gender ? انطلق : انطلقت} في ترنيمة</li>
+    <li>crazy->{INITIATOR_gender ? رنم : رنمت} نحو السماء</li>
+    <li>crazy->{INITIATOR_gender ? قهقه : قهقهت}</li>
+    <li>crazy->{INITIATOR_gender ? لوح : لوحت} بنصل</li>
+    <li>crazy->{INITIATOR_gender ? تمتم : تمتمت} بشكل متكرر</li>
  </Speech_Scarification.logRulesInitiator.rulesStrings>
   
   <!-- EN: tree connection speech -->

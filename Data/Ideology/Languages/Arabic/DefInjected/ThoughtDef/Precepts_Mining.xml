@@ -2,32 +2,33 @@
 <LanguageData>
   
   <!-- EN: destroyed natural wall -->
-  <MineableDestroyed_Disapproved.stages.destroyed_natural_wall.label>دمر جداراً طبيعياً</MineableDestroyed_Disapproved.stages.destroyed_natural_wall.label>
+  <MineableDestroyed_Disapproved.stages.destroyed_natural_wall.label>{PAWN_gender ? دمر : دمرت} جداراً طبيعياً</MineableDestroyed_Disapproved.stages.destroyed_natural_wall.label>
   <!-- EN: I destroyed a natural wall. It's wrong to scar the world this way. -->
   <MineableDestroyed_Disapproved.stages.destroyed_natural_wall.description>دمرت جداراً طبيعياً. من الخطأ تشويه العالم بهذه الطريقة.</MineableDestroyed_Disapproved.stages.destroyed_natural_wall.description>
   
   <!-- EN: destroyed natural wall -->
-  <MineableDestroyed_Horrible.stages.destroyed_natural_wall.label>دمر جداراً طبيعياً</MineableDestroyed_Horrible.stages.destroyed_natural_wall.label>
+  <MineableDestroyed_Horrible.stages.destroyed_natural_wall.label>{PAWN_gender ? دمر : دمرت} جداراً طبيعياً</MineableDestroyed_Horrible.stages.destroyed_natural_wall.label>
   <!-- EN: I destroyed a natural wall. It was a horrible violation of nature. -->
   <MineableDestroyed_Horrible.stages.destroyed_natural_wall.description>دمرت جداراً طبيعياً. كان انتهاكاً مريعاً للطبيعة.</MineableDestroyed_Horrible.stages.destroyed_natural_wall.description>
   
   <!-- EN: destroyed natural wall -->
-  <MineableDestroyed_Prohibited.stages.destroyed_natural_wall.label>دمر جداراً طبيعياً</MineableDestroyed_Prohibited.stages.destroyed_natural_wall.label>
+  <MineableDestroyed_Prohibited.stages.destroyed_natural_wall.label>{PAWN_gender ? دمر : دمرت} جداراً طبيعياً</MineableDestroyed_Prohibited.stages.destroyed_natural_wall.label>
   <!-- EN: I destroyed a natural wall. What a terrible offense against nature. -->
   <MineableDestroyed_Prohibited.stages.destroyed_natural_wall.description>دمرت جداراً طبيعياً. يا لها من إهانة مروعة للطبيعة.</MineableDestroyed_Prohibited.stages.destroyed_natural_wall.description>
   
   <!-- EN: mined -->
-  <Mined_Disapproved.stages.mined.label>نقّب</Mined_Disapproved.stages.mined.label>
+  <Mined_Disapproved.stages.mined.label>{PAWN_gender ? نقّب : نقّبت}</Mined_Disapproved.stages.mined.label>
   <!-- EN: I had to mine a hole. I disapprove of harming the earth this way. -->
   <Mined_Disapproved.stages.mined.description>اضطررت لحفر حفرة. لا أوافق على إيذاء الأرض بهذه الطريقة.</Mined_Disapproved.stages.mined.description>
   
   <!-- EN: mined -->
-  <Mined_Horrible.stages.mined.label>نقّب</Mined_Horrible.stages.mined.label>
+  <Mined_Horrible.stages.mined.label>{PAWN_gender ? نقّب : نقّبت}</Mined_Horrible.stages.mined.label>
   <!-- EN: I had to mine a hole. It was an offense against the earth. -->
   <Mined_Horrible.stages.mined.description>اضطررت لحفر حفرة. كانت إهانة للأرض.</Mined_Horrible.stages.mined.description>
   
   <!-- EN: mined -->
   <Mined_Know_Disapproved.stages.mined.label>نقّب</Mined_Know_Disapproved.stages.mined.label>
+  <!-- EN: mined (social) -->
   <Mined_Know_Disapproved.stages.mined.labelSocial>{OTHERPAWN_gender ? نقّب : نقّبت} الصخر</Mined_Know_Disapproved.stages.mined.labelSocial>
   
   <!-- EN: mined -->
@@ -37,6 +38,7 @@
   
   <!-- EN: mined -->
   <Mined_Know_Horrible.stages.mined.label>نقّب</Mined_Know_Horrible.stages.mined.label>
+  <!-- EN: mined (social) -->
   <Mined_Know_Horrible.stages.mined.labelSocial>{OTHERPAWN_gender ? نقّب : نقّبت} الصخر</Mined_Know_Horrible.stages.mined.labelSocial>
   
   <!-- EN: mined -->
@@ -46,6 +48,7 @@
   
   <!-- EN: mined -->
   <Mined_Know_Prohibited.stages.mined.label>نقّب</Mined_Know_Prohibited.stages.mined.label>
+  <!-- EN: mined (social) -->
   <Mined_Know_Prohibited.stages.mined.labelSocial>{OTHERPAWN_gender ? نقّب : نقّبت} الصخر</Mined_Know_Prohibited.stages.mined.labelSocial>
   
   <!-- EN: mined -->

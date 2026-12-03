@@ -16,6 +16,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: slaughtered animal -->
   <SlaughteredAnimal_Know_Disapproved.stages.slaughtered_animal.label>حيوان مذبوح</SlaughteredAnimal_Know_Disapproved.stages.slaughtered_animal.label>
+  <!-- EN: slaughtered animal (social) -->
   <SlaughteredAnimal_Know_Disapproved.stages.slaughtered_animal.labelSocial>{OTHERPAWN_gender ? ذبح : ذبحت} حيواناً</SlaughteredAnimal_Know_Disapproved.stages.slaughtered_animal.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
@@ -27,6 +28,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: slaughtered animal -->
   <SlaughteredAnimal_Know_Horrible.stages.slaughtered_animal.label>حيوان مذبوح</SlaughteredAnimal_Know_Horrible.stages.slaughtered_animal.label>
+  <!-- EN: slaughtered animal (social) -->
   <SlaughteredAnimal_Know_Horrible.stages.slaughtered_animal.labelSocial>{OTHERPAWN_gender ? ذبح : ذبحت} حيواناً</SlaughteredAnimal_Know_Horrible.stages.slaughtered_animal.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
@@ -38,6 +40,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: slaughtered animal -->
   <SlaughteredAnimal_Know_Prohibited.stages.slaughtered_animal.label>حيوان مذبوح</SlaughteredAnimal_Know_Prohibited.stages.slaughtered_animal.label>
+  <!-- EN: slaughtered animal (social) -->
   <SlaughteredAnimal_Know_Prohibited.stages.slaughtered_animal.labelSocial>{OTHERPAWN_gender ? ذبح : ذبحت} حيواناً</SlaughteredAnimal_Know_Prohibited.stages.slaughtered_animal.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->

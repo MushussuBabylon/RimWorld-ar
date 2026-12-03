@@ -9,7 +9,7 @@
   <!-- EN: Slave unsuppressed -->
   <SlavesUnsuppressedLabel>عبد غير مقموع</SlavesUnsuppressedLabel>
   <!-- EN: {0_nameDef}'s suppression level is dangerously low. There is a good chance {0_pronoun} will rebel.\n\nMake sure there is a colonist assigned to warden work. Wardens will suppress slaves periodically to stop them from rebelling. -->
-  <SlavesUnsuppressedDesc>مستوى قمع {0_nameDef} منخفض بشكل خطير، وهناك احتمال كبير أن يتمرد {0_pronoun}.\n\nتأكد من تعيين مستعمر لعمل الحارس. سيقوم الحراس بقمع العبيد بشكل دوري لمنعهم من التمرد.</SlavesUnsuppressedDesc>
+  <SlavesUnsuppressedDesc>مستوى قمع {0_nameDef} منخفض بشكل خطير، وهناك احتمال كبير أن {0_gender ? يتمرد : تتمرد} {0_pronoun}.\n\nتأكد من تعيين مستعمر لعمل الحارس. سيقوم الحراس بقمع العبيد بشكل دوري لمنعهم من التمرد.</SlavesUnsuppressedDesc>
   <!-- EN: Slave unattended -->
   <SlaveUnattendedLabel>عبد غير مراقب</SlaveUnattendedLabel>
   <!-- EN: Slaves unattended -->

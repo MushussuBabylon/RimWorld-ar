@@ -29,11 +29,11 @@
   
   <!-- Thought_BondedAnimalMaster, ThoughtWorker_BondedAnimalMaster. Label: {REASON} {PAWN}. LabelSocial: {PAWN}, {REASON}. Description: {PAWN} -->
   <!-- EN: {0}'s master -->
-  <BondedAnimalMaster.stages.s_master.label>{0} سيد</BondedAnimalMaster.stages.s_master.label>
+  <BondedAnimalMaster.stages.s_master.label>{PAWN_gender ? سيد : سيدة} {0}</BondedAnimalMaster.stages.s_master.label>
   <!-- EN: Being together with my bonded animal makes me feel better. -->
   <BondedAnimalMaster.stages.s_master.description>التواجد مع حيواني المرتبط يجعلني أشعر بتحسن.</BondedAnimalMaster.stages.s_master.description>
   <!-- EN: master of {0} -->
-  <BondedAnimalMaster.stages.master_of.label>سيد {0}</BondedAnimalMaster.stages.master_of.label>
+  <BondedAnimalMaster.stages.master_of.label>{PAWN_gender ? سيد : سيدة} {0}</BondedAnimalMaster.stages.master_of.label>
   <!-- EN: Being together with my bonded animals makes me feel better. -->
   <BondedAnimalMaster.stages.master_of.description>التواجد مع حيواناتي المرتبطة يجعلني أشعر بتحسن.</BondedAnimalMaster.stages.master_of.description>
   
@@ -48,12 +48,12 @@
   
   <!-- Thought_SituationalSocial, ThoughtWorker_Disfigured. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN} -->
   <!-- EN: disfigured -->
-  <Disfigured.stages.disfigured.label>مشوه</Disfigured.stages.disfigured.label>
+  <Disfigured.stages.disfigured.label>{PAWN_gender ? مشوه : مشوهة}</Disfigured.stages.disfigured.label>
   <Disfigured.stages.disfigured.labelSocial>{OTHERPAWN_gender ? مشوه : مشوهة}</Disfigured.stages.disfigured.labelSocial>
   
   <!-- Thought_SituationalSocial, ThoughtWorker_Drunk. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN} -->
   <!-- EN: drunk -->
-  <Drunk.stages.drunk.label>سكران</Drunk.stages.drunk.label>
+  <Drunk.stages.drunk.label>{PAWN_gender ? سكران : سكرى}</Drunk.stages.drunk.label>
   <Drunk.stages.drunk.labelSocial>{OTHERPAWN_gender ? سكران : سكرانة}</Drunk.stages.drunk.labelSocial>
   
   <!-- Thought_Tale, ThoughtWorker_Tale. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN} -->
@@ -68,12 +68,12 @@
   
   <!-- Thought_SituationalSocial, ThoughtWorker_ImprisonedByFaction. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN} -->
   <!-- EN: holding me prisoner -->
-  <HoldingMePrisoner.stages.holding_me_prisoner.label>يحتجزني كسجين</HoldingMePrisoner.stages.holding_me_prisoner.label>
+  <HoldingMePrisoner.stages.holding_me_prisoner.label>يحتجزني {PAWN_gender ? كسجين : كسجينة}</HoldingMePrisoner.stages.holding_me_prisoner.label>
   
   <!-- Thought_Incestuous, ThoughtWorker_Incestuous. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN} -->
   <!-- EN: incestuous -->
   <Incestuous.stages.incestuous.label>زنا محارم</Incestuous.stages.incestuous.label>
-  <Incestuous.stages.incestuous.labelSocial>{OTHERPAWN_gender ? محارم : محارم}</Incestuous.stages.incestuous.labelSocial>
+  <Incestuous.stages.incestuous.labelSocial>محارم</Incestuous.stages.incestuous.labelSocial>
   
   <!-- Thought_Tale, ThoughtWorker_Tale. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN} -->
   <!-- EN: killed colonist -->
@@ -91,11 +91,11 @@
   
   <!-- Thought_NotBondedAnimalMaster, ThoughtWorker_NotBondedAnimalMaster. Label: {REASON}, {PAWN}. Description: {PAWN} -->
   <!-- EN: not {0}'s master -->
-  <NotBondedAnimalMaster.stages.not_s_master.label>ليس سيد {0}</NotBondedAnimalMaster.stages.not_s_master.label>
+  <NotBondedAnimalMaster.stages.not_s_master.label>{PAWN_gender ? ليس سيد : ليست سيدة} {0}</NotBondedAnimalMaster.stages.not_s_master.label>
   <!-- EN: I should be together with my bonded animal. -->
   <NotBondedAnimalMaster.stages.not_s_master.description>يجب أن أكون مع حيواني المرتبط.</NotBondedAnimalMaster.stages.not_s_master.description>
   <!-- EN: not master of {0} -->
-  <NotBondedAnimalMaster.stages.not_master_of.label>ليس سيد {0}</NotBondedAnimalMaster.stages.not_master_of.label>
+  <NotBondedAnimalMaster.stages.not_master_of.label>{PAWN_gender ? ليس سيد : ليست سيدة} {0}</NotBondedAnimalMaster.stages.not_master_of.label>
   <!-- EN: I should be together with my bonded animals. -->
   <NotBondedAnimalMaster.stages.not_master_of.description>يجب أن أكون مع حيواناتي المرتبطة.</NotBondedAnimalMaster.stages.not_master_of.description>
   
@@ -107,15 +107,15 @@
   
   <!-- Thought_SituationalSocial, ThoughtWorker_Pretty. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN} -->
   <!-- EN: physically appealing -->
-  <Pretty.stages.physically_appealing.label>جذاب جسدياً</Pretty.stages.physically_appealing.label>
+  <Pretty.stages.physically_appealing.label>{PAWN_gender ? جذاب : جذابة} جسدياً</Pretty.stages.physically_appealing.label>
   <Pretty.stages.physically_appealing.labelSocial>{OTHERPAWN_gender ? وسيم : جميلة}</Pretty.stages.physically_appealing.labelSocial>
   <!-- EN: physically stunning -->
-  <Pretty.stages.physically_stunning.label>فاتن جسدياً</Pretty.stages.physically_stunning.label>
+  <Pretty.stages.physically_stunning.label>{PAWN_gender ? فاتن : فاتنة} جسدياً</Pretty.stages.physically_stunning.label>
   <Pretty.stages.physically_stunning.labelSocial>{OTHERPAWN_gender ? فاتن : فاتنة} بشكل لا يصدق</Pretty.stages.physically_stunning.labelSocial>
   
   <!-- Thought_Tale, ThoughtWorker_Tale. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN} -->
   <!-- EN: sold prisoner to slavery -->
-  <SoldPrisoner.stages.sold_prisoner_to_slavery.label>باع سجيناً للعبودية</SoldPrisoner.stages.sold_prisoner_to_slavery.label>
+  <SoldPrisoner.stages.sold_prisoner_to_slavery.label>{PAWN_gender ? باع : باعت} سجيناً للعبودية</SoldPrisoner.stages.sold_prisoner_to_slavery.label>
   <SoldPrisoner.stages.sold_prisoner_to_slavery.labelSocial>{OTHERPAWN_gender ? باع : باعت} سجيناً للعبودية</SoldPrisoner.stages.sold_prisoner_to_slavery.labelSocial>
   
   <!-- Thought_SituationalSocial, ThoughtWorker_TeetotalerVsAddict. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN} -->
@@ -140,15 +140,15 @@
   
   <!-- Thought_SituationalSocial, ThoughtWorker_Ugly. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN} -->
   <!-- EN: physically unsightly -->
-  <Ugly.stages.physically_unsightly.label>قبيح جسدياً</Ugly.stages.physically_unsightly.label>
+  <Ugly.stages.physically_unsightly.label>{PAWN_gender ? قبيح : قبيحة} جسدياً</Ugly.stages.physically_unsightly.label>
   <Ugly.stages.physically_unsightly.labelSocial>{OTHERPAWN_gender ? قبيح : قبيحة}</Ugly.stages.physically_unsightly.labelSocial>
   <!-- EN: physically hideous -->
-  <Ugly.stages.physically_hideous.label>بشع جسدياً</Ugly.stages.physically_hideous.label>
+  <Ugly.stages.physically_hideous.label>{PAWN_gender ? بشع : بشعة} جسدياً</Ugly.stages.physically_hideous.label>
   <Ugly.stages.physically_hideous.labelSocial>{OTHERPAWN_gender ? بشع : بشعة} بشكل لا يصدق</Ugly.stages.physically_hideous.labelSocial>
   
   <!-- Thought_Situational, ThoughtWorker_WantToSleepWithSpouseOrLover. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: sleeping alone -->
-  <WantToSleepWithSpouseOrLover.stages.sleeping_alone.label>نوم وحيداً</WantToSleepWithSpouseOrLover.stages.sleeping_alone.label>
+  <WantToSleepWithSpouseOrLover.stages.sleeping_alone.label>نوم {PAWN_gender ? وحيداً : وحيدةً}</WantToSleepWithSpouseOrLover.stages.sleeping_alone.label>
   <!-- EN: I should be sleeping with a lover or spouse. -->
   <WantToSleepWithSpouseOrLover.stages.sleeping_alone.description>يجب أن أنام مع حبيب أو زوج.</WantToSleepWithSpouseOrLover.stages.sleeping_alone.description>
   

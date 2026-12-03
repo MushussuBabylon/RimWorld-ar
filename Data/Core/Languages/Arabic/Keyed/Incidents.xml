@@ -4,7 +4,7 @@
   <!-- EN: Mad {ANIMAL_labelShort} -->
   <LetterLabelAnimalInsanitySingle>{ANIMAL_labelShort} هائج</LetterLabelAnimalInsanitySingle>
   <!-- EN: A local {ANIMAL_label} has gone mad. It will attack everyone it sees. -->
-  <AnimalInsanitySingle>أصبح {ANIMAL_label} محلي هائجاً. سيهاجم كل من يراه.</AnimalInsanitySingle>
+  <AnimalInsanitySingle>{ANIMAL_gender ? أصبح : أصبحت} {ANIMAL_label} {ANIMAL_gender ? محلي : محلية} {ANIMAL_gender ? هائجاً : هائجة}. {ANIMAL_gender ? سيهاجم : ستهاجم} كل من {ANIMAL_gender ? يراه : يراها}.</AnimalInsanitySingle>
   <!-- EN: Mad {0} -->
   <LetterLabelAnimalInsanityMultiple>{0} هائج</LetterLabelAnimalInsanityMultiple>
   <!-- EN: Some sort of psychic wave has swept over the landscape. Your colonists are okay, but...\n\nIt seems many of the {0} in the area have been driven insane. -->
@@ -32,20 +32,20 @@
   <!-- EN: Transport pod crash -->
   <LetterLabelRefugeePodCrash>تحطم كبسولة نقل</LetterLabelRefugeePodCrash>
   <!-- EN: {PAWN_titleIndef} named {PAWN_nameDef} is crashing in a transport pod nearby. If {PAWN_pronoun} survives the impact, {PAWN_pronoun} will be badly wounded. -->
-  <RefugeePodCrash>{PAWN_titleIndef} يُدعى {PAWN_nameDef} يتحطم في كبسولة نقل قريبة. إذا نجا {PAWN_pronoun} من الاصطدام، فسيكون {PAWN_pronoun} مصاباً بجروح بليغة.</RefugeePodCrash>
+  <RefugeePodCrash>{PAWN_titleIndef} {PAWN_gender ? يُدعى : تُدعى} {PAWN_nameDef} {PAWN_gender ? يتحطم : تتحطم} في كبسولة نقل قريبة. إذا {PAWN_gender ? نجا : نجت} {PAWN_pronoun} من الاصطدام، {PAWN_gender ? فسيكون : فستكون} {PAWN_pronoun} {PAWN_gender ? مصاباً : مصابة} بجروح بليغة.</RefugeePodCrash>
   <!-- EN: {PAWN_nameDef} is a child of {AGE}. -->
-  <RefugeePodCrash_Child>{PAWN_nameDef} طفل يبلغ من العمر {AGE}.</RefugeePodCrash_Child>
+  <RefugeePodCrash_Child>{PAWN_nameDef} {PAWN_gender ? طفل : طفلة} {PAWN_gender ? يبلغ : تبلغ} من العمر {AGE}.</RefugeePodCrash_Child>
   <!-- EN: {PAWN_nameDef} is not affiliated with any faction. You can rescue {PAWN_objective} and hope {PAWN_pronoun} joins freely, or capture {PAWN_objective} for recruitment or slavery purposes. -->
-  <RefugeePodCrash_Factionless>{PAWN_nameDef} لا ينتمي لأي فصيل. يمكنك إنقاذ{PAWN_objective} وتأمل أن ينضم {PAWN_pronoun} بحرية، أو أسر{PAWN_objective} لأغراض التجنيد أو العبودية.</RefugeePodCrash_Factionless>
+  <RefugeePodCrash_Factionless>{PAWN_nameDef} لا {PAWN_gender ? ينتمي : تنتمي} لأي فصيل. يمكنك إنقاذ{PAWN_objective} وتأمل أن {PAWN_gender ? ينضم : تنضم} {PAWN_pronoun} بحرية، أو أسر{PAWN_objective} لأغراض التجنيد أو العبودية.</RefugeePodCrash_Factionless>
   <!-- EN: {PAWN_nameDef} is from your enemy {PAWN_factionName}. You can capture {PAWN_objective} for recruitment or slavery purposes. -->
   <RefugeePodCrash_Hostile>{PAWN_nameDef} من عدوك {PAWN_factionName}. يمكنك أسر{PAWN_objective} لأغراض التجنيد أو العبودية.</RefugeePodCrash_Hostile>
   <!-- EN: {PAWN_nameDef} is from {PAWN_factionName}. If {PAWN_pronoun} returns home safely, {PAWN_pronoun} will spread goodwill between your factions.\n\nYou can also capture {PAWN_objective} for recruitment or slavery purposes, but this will anger {PAWN_possessive} faction. -->
-  <RefugeePodCrash_NonHostile>{PAWN_nameDef} من {PAWN_factionName}. إذا عاد {PAWN_pronoun} إلى الديار بسلام، فسينشر {PAWN_pronoun} حسن النية بين فصيلتيكما.\n\nيمكنك أيضاً أسر{PAWN_objective} لأغراض التجنيد أو العبودية، لكن هذا سيغضب فصيلتـ{PAWN_possessive}.</RefugeePodCrash_NonHostile>
+  <RefugeePodCrash_NonHostile>{PAWN_nameDef} من {PAWN_factionName}. إذا {PAWN_gender ? عاد : عادت} {PAWN_pronoun} إلى الديار بسلام، {PAWN_gender ? فسينشر : فستنشر} {PAWN_pronoun} حسن النية بين فصيلتيكما.\n\nيمكنك أيضاً أسر{PAWN_objective} لأغراض التجنيد أو العبودية، لكن هذا سيغضب فصيلتـ{PAWN_possessive}.</RefugeePodCrash_NonHostile>
 
   <!-- EN: Wanderer joins: {PAWN_nameDef} -->
   <LetterLabelWandererJoins>انضمام متجول: {PAWN_nameDef}</LetterLabelWandererJoins>
   <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] is willing to contribute, but will not leave voluntarily, claiming to have nowhere else to go. You can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need. -->
-  <LetterWandererJoins>{PAWN_title} يُدعى {PAWN_nameDef} وصل ويريد الانضمام إلى المستعمرة.\n\n[PAWN_pronoun] مستعد للمساهمة، لكن لن يغادر طواعية، مدعياً أنه ليس لديه مكان آخر يذهب إليه. يمكنك اختيار رفض طلبـ{PAWN_objective} وإرسالـ{PAWN_objective} بعيداً. ومع ذلك، سيشعر مستعمروك بالانزعاج من طرد شخص محتاج.</LetterWandererJoins>
+  <LetterWandererJoins>{PAWN_title} {PAWN_gender ? يُدعى : تُدعى} {PAWN_nameDef} {PAWN_gender ? وصل : وصلت} {PAWN_gender ? ويريد : وتريد} الانضمام إلى المستعمرة.\n\n[PAWN_pronoun] {PAWN_gender ? مستعد : مستعدة} للمساهمة، لكن لن {PAWN_gender ? يغادر : تغادر} طواعية، {PAWN_gender ? مدعياً : مدعية} {PAWN_gender ? أنه : أنها} ليس {PAWN_gender ? لديه : لديها} مكان آخر {PAWN_gender ? يذهب : تذهب} إليه. يمكنك اختيار رفض طلبـ{PAWN_objective} وإرسالـ{PAWN_objective} بعيداً. ومع ذلك، سيشعر مستعمروك بالانزعاج من طرد شخص محتاج.</LetterWandererJoins>
 
   <!-- EN: Cargo pods -->
   <LetterLabelCargoPodCrash>كبسولات شحن</LetterLabelCargoPodCrash>
@@ -73,18 +73,18 @@
   <TraderArrivalNoFaction>إنهم لا يتبعون أي فصيل.</TraderArrivalNoFaction>
 
   <!-- EN: A {PAWN_title} from {1} is passing by. {PAWN_pronoun} is named {PAWN_nameFull}. -->
-  <SingleTravelerPassing>{PAWN_title} من {1} يمر من هنا. {PAWN_pronoun} يُدعى {PAWN_nameFull}.</SingleTravelerPassing>
+  <SingleTravelerPassing>{PAWN_title} من {1} {PAWN_gender ? يمر : تمر} من هنا. {PAWN_pronoun} {PAWN_gender ? يُدعى : تُدعى} {PAWN_nameFull}.</SingleTravelerPassing>
   <!-- EN: A group of travelers from {0} are passing by. -->
   <GroupTravelersPassing>مجموعة من المسافرين من {0} يمرون من هنا.</GroupTravelersPassing>
 
   <!-- EN: Visitor -->
   <LetterLabelSingleVisitorArrives>زائر</LetterLabelSingleVisitorArrives>
   <!-- EN: {PAWN_titleIndef} from {1} is visiting the colony.\n\n{PAWN_pronoun} is named {PAWN_nameFull}.{3}{4} -->
-  <SingleVisitorArrives>{PAWN_titleIndef} من {1} يزور المستعمرة.\n\n{PAWN_pronoun} يُدعى {PAWN_nameFull}.{3}{4}</SingleVisitorArrives>
+  <SingleVisitorArrives>{PAWN_titleIndef} من {1} {PAWN_gender ? يزور : تزور} المستعمرة.\n\n{PAWN_pronoun} {PAWN_gender ? يُدعى : تُدعى} {PAWN_nameFull}.{3}{4}</SingleVisitorArrives>
   <!-- EN: {PAWN_pronoun} seems to have a few items to trade. -->
-  <SingleVisitorArrivesTraderInfo>يبدو {PAWN_pronoun} حاملاً بعض العناصر للتجارة.</SingleVisitorArrivesTraderInfo>
+  <SingleVisitorArrivesTraderInfo>{PAWN_gender ? يبدو : تبدو} {PAWN_pronoun} {PAWN_gender ? حاملاً : حاملة} بعض العناصر للتجارة.</SingleVisitorArrivesTraderInfo>
   <!-- EN: {PAWN_pronoun} is the leader of the faction. -->
-  <SingleVisitorArrivesLeaderInfo>{PAWN_pronoun} قائد الفصيل.</SingleVisitorArrivesLeaderInfo>
+  <SingleVisitorArrivesLeaderInfo>{PAWN_pronoun} {PAWN_gender ? قائد : قائدة} الفصيل.</SingleVisitorArrivesLeaderInfo>
   <!-- EN: Visitors -->
   <LetterLabelGroupVisitorsArrive>زوار</LetterLabelGroupVisitorsArrive>
   <!-- EN: A group from {0} are visiting the colony.{1}{2} -->
@@ -92,7 +92,7 @@
   <!-- EN: They seem to have a few items to trade. -->
   <GroupVisitorsArriveTraderInfo>يبدو أن لديهم بعض العناصر للتجارة.</GroupVisitorsArriveTraderInfo>
   <!-- EN: One of the visitors - {1_labelShort}, is the leader of the faction. -->
-  <GroupVisitorsArriveLeaderInfo>أحد الزوار - {1_labelShort}، هو زعيم الفصيل.</GroupVisitorsArriveLeaderInfo>
+  <GroupVisitorsArriveLeaderInfo>{1_gender ? أحد الزوار : إحدى الزائرات} - {1_labelShort}، {1_gender ? هو : هي} {1_gender ? زعيم : زعيمة} الفصيل.</GroupVisitorsArriveLeaderInfo>
   <!-- EN: Visitors from {0} are leaving. -->
   <VisitorsLeaving>الزوار من {0} يغادرون.</VisitorsLeaving>
 
@@ -137,9 +137,9 @@
   <!-- EN: {0} has become tame. -->
   <LetterAnimalSelfTame>أصبح {0} مستأنساً.</LetterAnimalSelfTame>
   <!-- EN: {0} has become tame. It is now designated {ANIMAL_nameFull}. -->
-  <LetterAnimalSelfTameAndNameNumerical>أصبح {0} مستأنساً. وقد تمت تسميته الآن {ANIMAL_nameFull}.</LetterAnimalSelfTameAndNameNumerical>
+  <LetterAnimalSelfTameAndNameNumerical>{ANIMAL_gender ? أصبح : أصبحت} {0} {ANIMAL_gender ? مستأنساً : مستأنسة}. وقد تمت {ANIMAL_gender ? تسميته : تسميتها} الآن {ANIMAL_nameFull}.</LetterAnimalSelfTameAndNameNumerical>
   <!-- EN: {0} has become tame. Colonists have decided to name it {ANIMAL_nameFull}. -->
-  <LetterAnimalSelfTameAndName>أصبح {0} مستأنساً. قرر المستعمرون تسميته {ANIMAL_nameFull}.</LetterAnimalSelfTameAndName>
+  <LetterAnimalSelfTameAndName>{ANIMAL_gender ? أصبح : أصبحت} {0} {ANIMAL_gender ? مستأنساً : مستأنسة}. قرر المستعمرون {ANIMAL_gender ? تسميته : تسميتها} {ANIMAL_nameFull}.</LetterAnimalSelfTameAndName>
 
   <!-- Farm animals wander in -->
   <!-- EN: {0} join -->

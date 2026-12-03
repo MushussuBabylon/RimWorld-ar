@@ -6,7 +6,7 @@
   <!-- EN: Use unique methods of connecting with animals to calm a maddened beast. -->
   <AnimalCalm.description>استخدم طرقاً فريدة للتواصل مع الحيوانات لتهدئة وحش هائج.</AnimalCalm.description>
   <!-- EN: {INITIATOR_labelShort} successfully calmed {RECIPIENT_labelShort}. -->
-  <AnimalCalm.comps.CompAbilityEffect_StopManhunter.successMessage>نجح {INITIATOR_labelShort} في تهدئة {RECIPIENT_labelShort}.</AnimalCalm.comps.CompAbilityEffect_StopManhunter.successMessage>
+  <AnimalCalm.comps.CompAbilityEffect_StopManhunter.successMessage>{INITIATOR_gender ? نجح : نجحت} {INITIATOR_labelShort} في تهدئة {RECIPIENT_labelShort}.</AnimalCalm.comps.CompAbilityEffect_StopManhunter.successMessage>
   
   <!-- EN: berserk trance -->
   <BerserkTrance.label>نشوة هياج</BerserkTrance.label>
@@ -28,20 +28,20 @@
   <!-- EN: Attempt to convert someone to the speaker's ideoligion. This will reduce the target's certainty in their own beliefs. The certainty reduction depends on the speaker's negotiation ability. -->
   <Convert.description>محاولة تحويل شخص ما إلى عقيدة المتحدث. سيؤدي ذلك إلى تقليل يقين الهدف بمعتقداته الخاصة. يعتمد تقليل اليقين على قدرة المتحدث في التفاوض.</Convert.description>
   <!-- EN: {INITIATOR_labelShort} failed to convert {RECIPIENT_labelShort}. {RECIPIENT_labelShort} was upset by the attempt, but {RECIPIENT_possessive} certainty fell from {CERTAINTYBEFORE} to {CERTAINTYAFTER}. -->
-  <Convert.comps.CompAbilityEffect_Convert.failMessage>فشل {INITIATOR_labelShort} في تحويل {RECIPIENT_labelShort}. انزعج {RECIPIENT_labelShort} من المحاولة، لكن يقينـ{RECIPIENT_possessive} انخفض من {CERTAINTYBEFORE} إلى {CERTAINTYAFTER}.</Convert.comps.CompAbilityEffect_Convert.failMessage>
+  <Convert.comps.CompAbilityEffect_Convert.failMessage>{INITIATOR_gender ? فشل : فشلت} {INITIATOR_labelShort} في تحويل {RECIPIENT_labelShort}. {RECIPIENT_gender ? انزعج : انزعجت} {RECIPIENT_labelShort} من المحاولة، لكن يقينـ{RECIPIENT_possessive} انخفض من {CERTAINTYBEFORE} إلى {CERTAINTYAFTER}.</Convert.comps.CompAbilityEffect_Convert.failMessage>
   <!-- EN: {INITIATOR_labelShort} has converted {RECIPIENT_labelShort} to {IDEO}. -->
-  <Convert.comps.CompAbilityEffect_Convert.successMessage>حوّل {INITIATOR_labelShort} {RECIPIENT_labelShort} إلى {IDEO}.</Convert.comps.CompAbilityEffect_Convert.successMessage>
+  <Convert.comps.CompAbilityEffect_Convert.successMessage>{INITIATOR_gender ? حوّل : حوّلت} {INITIATOR_labelShort} {RECIPIENT_labelShort} إلى {IDEO}.</Convert.comps.CompAbilityEffect_Convert.successMessage>
   
   <!-- EN: counsel -->
   <Counsel.label>نصح</Counsel.label>
   <!-- EN: Offer counsel to a person to cancel the effect of a sad memory. The chance of success depends on the speaker's social skills and their relationship with the listener. -->
   <Counsel.description>قدم المشورة لشخص لإلغاء تأثير ذكرى حزينة. تعتمد فرصة النجاح على مهارات المتحدث الاجتماعية وعلاقته بالمستمع.</Counsel.description>
   <!-- EN: {INITIATOR_labelShort} botched the attempt to counsel {RECIPIENT_labelShort}. {RECIPIENT_labelShort} has become upset. -->
-  <Counsel.comps.CompAbilityEffect_Counsel.failMessage>أفسد {INITIATOR_labelShort} محاولة نصح {RECIPIENT_labelShort}. أصبح {RECIPIENT_labelShort} منزعجاً.</Counsel.comps.CompAbilityEffect_Counsel.failMessage>
+  <Counsel.comps.CompAbilityEffect_Counsel.failMessage>{INITIATOR_gender ? أفسد : أفسدت} {INITIATOR_labelShort} محاولة نصح {RECIPIENT_labelShort}. {RECIPIENT_gender ? أصبح : أصبحت} {RECIPIENT_labelShort} {RECIPIENT_gender ? منزعجاً : منزعجة}.</Counsel.comps.CompAbilityEffect_Counsel.failMessage>
   <!-- EN: {INITIATOR_labelShort} successfully counselled {RECIPIENT_labelShort}, canceling the mood impact of {2}. -->
-  <Counsel.comps.CompAbilityEffect_Counsel.successMessage>نجح {INITIATOR_labelShort} في نصح {RECIPIENT_labelShort}، مما ألغى تأثير المزاج الناتج عن {2}.</Counsel.comps.CompAbilityEffect_Counsel.successMessage>
+  <Counsel.comps.CompAbilityEffect_Counsel.successMessage>{INITIATOR_gender ? نجح : نجحت} {INITIATOR_labelShort} في نصح {RECIPIENT_labelShort}، مما ألغى تأثير المزاج الناتج عن {2}.</Counsel.comps.CompAbilityEffect_Counsel.successMessage>
   <!-- EN: {INITIATOR_labelShort} successfully counselled {RECIPIENT_labelShort}, increasing {RECIPIENT_possessive} mood by {MOODBONUS}. -->
-  <Counsel.comps.CompAbilityEffect_Counsel.successMessageNoNegativeThought>نجح {INITIATOR_labelShort} في نصح {RECIPIENT_labelShort}، مما زاد مزاجـ{RECIPIENT_possessive} بمقدار {MOODBONUS}.</Counsel.comps.CompAbilityEffect_Counsel.successMessageNoNegativeThought>
+  <Counsel.comps.CompAbilityEffect_Counsel.successMessageNoNegativeThought>{INITIATOR_gender ? نجح : نجحت} {INITIATOR_labelShort} في نصح {RECIPIENT_labelShort}، مما زاد مزاجـ{RECIPIENT_possessive} بمقدار {MOODBONUS}.</Counsel.comps.CompAbilityEffect_Counsel.successMessageNoNegativeThought>
   
   <!-- EN: farming command -->
   <FarmingCommand.label>أمر الزراعة</FarmingCommand.label>
@@ -83,7 +83,7 @@
   <!-- EN: Increase someone's certainty in their own beliefs. The regained certainty is based on the speaker's negotiation ability. -->
   <Reassure.description>زيادة يقين شخص ما بمعتقداته الخاصة. يعتمد اليقين المستعاد على قدرة المتحدث في التفاوض.</Reassure.description>
   <!-- EN: {INITIATOR_labelShort} has reassured {RECIPIENT_labelShort}, increasing {RECIPIENT_possessive} certainty in {IDEO} from {BEFORECERTAINTY} to {AFTERCERTAINTY}. -->
-  <Reassure.comps.CompAbilityEffect_Reassure.successMessage>طمأن {INITIATOR_labelShort} {RECIPIENT_labelShort}، فزاد يقينـ{RECIPIENT_possessive} في {IDEO} من {BEFORECERTAINTY} إلى {AFTERCERTAINTY}.</Reassure.comps.CompAbilityEffect_Reassure.successMessage>
+  <Reassure.comps.CompAbilityEffect_Reassure.successMessage>{INITIATOR_gender ? طمأن : طمأنت} {INITIATOR_labelShort} {RECIPIENT_labelShort}، فزاد يقينـ{RECIPIENT_possessive} في {IDEO} من {BEFORECERTAINTY} إلى {AFTERCERTAINTY}.</Reassure.comps.CompAbilityEffect_Reassure.successMessage>
   
   <!-- EN: research command -->
   <ResearchCommand.label>أمر البحث</ResearchCommand.label>

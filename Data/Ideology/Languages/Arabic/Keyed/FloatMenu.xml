@@ -18,11 +18,11 @@
   <!-- EN: There is nobody to convert to {0}. You need a colonist, prisoner, or slave of a different ideoligion. -->
   <CantStartRitualNoConvertee>لا يوجد من يمكن تحويله إلى {0}. تحتاج إلى مستعمر أو سجين أو عبد من عقيدة مختلفة.</CantStartRitualNoConvertee>
   <!-- EN: {PAWN_nameDef} cannot be {ROLE}. -->
-  <CantStartRitualSelectedPawnCannotBeRole>{PAWN_nameDef} لا يمكن أن يكون {ROLE}.</CantStartRitualSelectedPawnCannotBeRole>
+  <CantStartRitualSelectedPawnCannotBeRole>{PAWN_nameDef} لا يمكن أن {PAWN_gender ? يكون : تكون} {ROLE}.</CantStartRitualSelectedPawnCannotBeRole>
   <!-- EN: {PAWN_nameDef} must be a {IDEO_memberName}. -->
-  <CantStartRitualSelectedPawnMustBeMember>{PAWN_nameDef} يجب أن يكون {IDEO_memberName}.</CantStartRitualSelectedPawnMustBeMember>
+  <CantStartRitualSelectedPawnMustBeMember>{PAWN_nameDef} يجب أن {PAWN_gender ? يكون : تكون} {IDEO_memberName}.</CantStartRitualSelectedPawnMustBeMember>
   <!-- EN: {PAWN_nameDef} is psychically deaf. -->
-  <CantStartRitualSelectedPawnPsychicallyDeaf>{PAWN_nameDef} أصم نفسياً.</CantStartRitualSelectedPawnPsychicallyDeaf>
+  <CantStartRitualSelectedPawnPsychicallyDeaf>{PAWN_nameDef} {PAWN_gender ? أصم : صماء} نفسياً.</CantStartRitualSelectedPawnPsychicallyDeaf>
   <!-- EN: Not enough space for spectators. There must be a clear circle of radius {MINRADIUS}. At least {1} standable spots in that radius required. -->
   <CantStartNotEnoughSpaceDuelSpectators>مساحة غير كافية للمتفرجين. يلزم وجود دائرة خالية نصف قطرها {MINRADIUS}. يلزم ما لا يقل عن {1} من الأماكن الصالحة للوقوف ضمن هذا النطاق.</CantStartNotEnoughSpaceDuelSpectators>
   <!-- EN: Not enough space for duelists. There must be a clear circle of radius {MINRADIUS}. At least {1} standable spots in that radius required. -->
@@ -30,7 +30,7 @@
   <!-- EN: Not enough space for speaker. There must be a clear circle of radius {MINRADIUS}. -->
   <CantStartNotEnoughSpaceDuelSpeaker>مساحة غير كافية للمتحدث. يلزم وجود دائرة خالية نصف قطرها {MINRADIUS}.</CantStartNotEnoughSpaceDuelSpeaker>
   <!-- EN: {0_labelShort} is a slave. Slaves don't get funerals. -->
-  <CantStartFuneralForSlave>{0_labelShort} عبد. العبيد لا تقام لهم جنازات.</CantStartFuneralForSlave>
+  <CantStartFuneralForSlave>{0_labelShort} {0_gender ? عبد : عبدة}. العبيد لا تقام لهم جنازات.</CantStartFuneralForSlave>
   <!-- EN: Need a slave bed that is reachable, not reserved, and in safe temperature. -->
   <NoSlaveBed>يلزم وجود سرير عبد يمكن الوصول إليه وغير محجوز وبدرجة حرارة آمنة.</NoSlaveBed>
   <!-- EN: Return to slave bed -->
@@ -146,7 +146,7 @@
   <!-- EN: Nobody around can use this -->
   <BiosculpterNoEligiblePawns>لا يوجد أحد بالجوار يمكنه استخدام هذا</BiosculpterNoEligiblePawns>
   <!-- EN: Biotuned to {PAWN_labelShort} and {PAWN_pronoun} isn't around -->
-  <BiosculpterNoEligiblePawnsBiotuned>مضبوط حيوياً لـ{PAWN_labelShort}، و{PAWN_pronoun} ليس بالجوار</BiosculpterNoEligiblePawnsBiotuned>
+  <BiosculpterNoEligiblePawnsBiotuned>مضبوط حيوياً لـ{PAWN_labelShort}، و{PAWN_pronoun} {PAWN_gender ? ليس : ليست} بالجوار</BiosculpterNoEligiblePawnsBiotuned>
   <!-- EN: Auto load nutrition -->
   <BiosculpterAutoLoadNutritionLabel>تحميل التغذية تلقائياً</BiosculpterAutoLoadNutritionLabel>
   <!-- EN: Automatically load the nutrition required to run a cycle -->
@@ -158,7 +158,7 @@
   <!-- EN: If enabled, {PAWN_labelShort} will automatically take {PAWN_possessive} next treatment in {TIME} if the pod is ready. -->
   <BiosculpterAutoAgeReversalDescriptionFuture>عند التفعيل، سيخضع {PAWN_labelShort} لعلاجـ{PAWN_possessive} التالي تلقائياً بعد {TIME} إذا كانت الكبسولة جاهزة.</BiosculpterAutoAgeReversalDescriptionFuture>
   <!-- EN: {PAWN_labelShort} already wants {PAWN_possessive} next treatment and will automatically begin one if this is enabled. -->
-  <BiosculpterAutoAgeReversalDescriptionNow>يريد {PAWN_labelShort} الآن علاجـ{PAWN_possessive} التالي، وسيبدأ به تلقائياً إذا فُعِّل هذا الخيار.</BiosculpterAutoAgeReversalDescriptionNow>
+  <BiosculpterAutoAgeReversalDescriptionNow>{PAWN_gender ? يريد : تريد} {PAWN_labelShort} الآن علاجـ{PAWN_possessive} التالي، وسيبدأ به تلقائياً إذا فُعِّل هذا الخيار.</BiosculpterAutoAgeReversalDescriptionNow>
   <!-- EN: Collecting ingredients for biosculpter cycle -->
   <BiosculpterJobReportCollectIngredients>جمع المكونات لدورة النحت الحيوي</BiosculpterJobReportCollectIngredients>
 </LanguageData>

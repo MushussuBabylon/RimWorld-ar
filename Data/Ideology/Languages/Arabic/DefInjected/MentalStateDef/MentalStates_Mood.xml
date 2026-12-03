@@ -6,7 +6,7 @@
   <!-- EN: Mental state: Crisis of belief -->
   <IdeoChange.baseInspectLine>حالة عقلية: أزمة عقيدة</IdeoChange.baseInspectLine>
   <!-- EN: {PAWN_nameDef}'s spirit has broken. As a result, {PAWN_pronoun} was forced to question everything. -->
-  <IdeoChange.beginLetter>انكسرت روح {PAWN_nameDef}. ونتيجة لذلك، أُجبر {PAWN_pronoun} على التشكيك في كل شيء.</IdeoChange.beginLetter>
+  <IdeoChange.beginLetter>انكسرت روح {PAWN_nameDef}. ونتيجة لذلك، {PAWN_gender ? أُجبر : أُجبرت} {PAWN_pronoun} على التشكيك في كل شيء.</IdeoChange.beginLetter>
   
   <!-- EN: rebelling -->
   <Rebellion.label>تمرد</Rebellion.label>

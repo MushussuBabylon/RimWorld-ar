@@ -3,67 +3,72 @@
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: ate human meat -->
-  <AteHumanMeat_Abhorrent.stages.ate_human_meat.label>أكل لحم بشري</AteHumanMeat_Abhorrent.stages.ate_human_meat.label>
+  <AteHumanMeat_Abhorrent.stages.ate_human_meat.label>{PAWN_gender ? أكل : أكلت} لحم بشري</AteHumanMeat_Abhorrent.stages.ate_human_meat.label>
   <!-- EN: I had to eat human meat. This is an offense against everything I believe. -->
   <AteHumanMeat_Abhorrent.stages.ate_human_meat.description>اضطررت لأكل لحم بشري. هذه إهانة لكل ما أؤمن به.</AteHumanMeat_Abhorrent.stages.ate_human_meat.description>
   
   <!-- EN: ate human meat -->
-  <AteHumanMeat_Disapproved.stages.ate_human_meat.label>أكل لحم بشري</AteHumanMeat_Disapproved.stages.ate_human_meat.label>
+  <AteHumanMeat_Disapproved.stages.ate_human_meat.label>{PAWN_gender ? أكل : أكلت} لحم بشري</AteHumanMeat_Disapproved.stages.ate_human_meat.label>
   <!-- EN: I had to eat human meat. I believe such actions are wrong. -->
   <AteHumanMeat_Disapproved.stages.ate_human_meat.description>اضطررت لأكل لحم بشري. أعتقد أن مثل هذه الأفعال خاطئة.</AteHumanMeat_Disapproved.stages.ate_human_meat.description>
   
   <!-- EN: ate human meat -->
-  <AteHumanMeat_Horrible.stages.ate_human_meat.label>أكل لحم بشري</AteHumanMeat_Horrible.stages.ate_human_meat.label>
+  <AteHumanMeat_Horrible.stages.ate_human_meat.label>{PAWN_gender ? أكل : أكلت} لحم بشري</AteHumanMeat_Horrible.stages.ate_human_meat.label>
   <!-- EN: I had to eat human meat. This was a horrible thing. -->
   <AteHumanMeat_Horrible.stages.ate_human_meat.description>اضطررت لأكل لحم بشري. كان هذا أمراً مريعاً.</AteHumanMeat_Horrible.stages.ate_human_meat.description>
   
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: ate human meat -->
   <AteHumanMeat_Know_Abhorrent.stages.ate_human_meat.label>أكل لحم بشري</AteHumanMeat_Know_Abhorrent.stages.ate_human_meat.label>
+  <!-- EN: ate human meat (social) -->
   <AteHumanMeat_Know_Abhorrent.stages.ate_human_meat.labelSocial>{OTHERPAWN_gender ? أكل : أكلت} لحماً بشرياً</AteHumanMeat_Know_Abhorrent.stages.ate_human_meat.labelSocial>
   
   <!-- EN: ate human meat -->
   <AteHumanMeat_Know_Disapproved.stages.ate_human_meat.label>أكل لحم بشري</AteHumanMeat_Know_Disapproved.stages.ate_human_meat.label>
+  <!-- EN: ate human meat (social) -->
   <AteHumanMeat_Know_Disapproved.stages.ate_human_meat.labelSocial>{OTHERPAWN_gender ? أكل : أكلت} لحماً بشرياً</AteHumanMeat_Know_Disapproved.stages.ate_human_meat.labelSocial>
   
   <!-- EN: ate human meat -->
   <AteHumanMeat_Know_Horrible.stages.ate_human_meat.label>أكل لحم بشري</AteHumanMeat_Know_Horrible.stages.ate_human_meat.label>
+  <!-- EN: ate human meat (social) -->
   <AteHumanMeat_Know_Horrible.stages.ate_human_meat.labelSocial>{OTHERPAWN_gender ? أكل : أكلت} لحماً بشرياً</AteHumanMeat_Know_Horrible.stages.ate_human_meat.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: ate human meat -->
-  <AteHumanMeat_Preferred.stages.ate_human_meat.label>أكل لحم بشري</AteHumanMeat_Preferred.stages.ate_human_meat.label>
+  <AteHumanMeat_Preferred.stages.ate_human_meat.label>{PAWN_gender ? أكل : أكلت} لحم بشري</AteHumanMeat_Preferred.stages.ate_human_meat.label>
   <!-- EN: I ate human meat. It makes me feel noble and strong. -->
   <AteHumanMeat_Preferred.stages.ate_human_meat.description>أكلت لحماً بشرياً. يجعلني أشعر بالنبل والقوة.</AteHumanMeat_Preferred.stages.ate_human_meat.description>
   
   <!-- EN: ate human meat -->
-  <AteHumanMeat_RequiredRavenous.stages.ate_human_meat.label>أكل لحم بشري</AteHumanMeat_RequiredRavenous.stages.ate_human_meat.label>
+  <AteHumanMeat_RequiredRavenous.stages.ate_human_meat.label>{PAWN_gender ? أكل : أكلت} لحم بشري</AteHumanMeat_RequiredRavenous.stages.ate_human_meat.label>
   <!-- EN: I ate human meat! The world is right, and I am as I should be. -->
   <AteHumanMeat_RequiredRavenous.stages.ate_human_meat.description>أكلت لحماً بشرياً! العالم على صواب، وأنا كما يجب أن أكون.</AteHumanMeat_RequiredRavenous.stages.ate_human_meat.description>
   
   <!-- EN: ate human meat -->
-  <AteHumanMeat_RequiredStrong.stages.ate_human_meat.label>أكل لحم بشري</AteHumanMeat_RequiredStrong.stages.ate_human_meat.label>
+  <AteHumanMeat_RequiredStrong.stages.ate_human_meat.label>{PAWN_gender ? أكل : أكلت} لحم بشري</AteHumanMeat_RequiredStrong.stages.ate_human_meat.label>
   <!-- EN: I ate human meat, as every real human should. -->
   <AteHumanMeat_RequiredStrong.stages.ate_human_meat.description>أكلت لحماً بشرياً، كما يجب على كل إنسان حقيقي.</AteHumanMeat_RequiredStrong.stages.ate_human_meat.description>
   
   <!-- Thought_FoodEaten, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: ate non-cannibal food -->
-  <AteNonCannibalFood_Abhorrent.stages.ate_noncannibal_food.label>أكل طعاماً غير لحوم بشر</AteNonCannibalFood_Abhorrent.stages.ate_noncannibal_food.label>
+  <AteNonCannibalFood_Abhorrent.stages.ate_noncannibal_food.label>{PAWN_gender ? أكل : أكلت} طعاماً غير لحوم بشر</AteNonCannibalFood_Abhorrent.stages.ate_noncannibal_food.label>
   <!-- EN: I had to eat food that wasn't taken from a human body. This is absolutely against my beliefs. -->
   <AteNonCannibalFood_Abhorrent.stages.ate_noncannibal_food.description>اضطررت لأكل طعام لم يؤخذ من جسم بشري. هذا ضد معتقداتي تماماً.</AteNonCannibalFood_Abhorrent.stages.ate_noncannibal_food.description>
   
   <!-- EN: ate non-cannibal food -->
-  <AteNonCannibalFood_Horrible.stages.ate_noncannibal_food.label>أكل طعاماً غير لحوم بشر</AteNonCannibalFood_Horrible.stages.ate_noncannibal_food.label>
+  <AteNonCannibalFood_Horrible.stages.ate_noncannibal_food.label>{PAWN_gender ? أكل : أكلت} طعاماً غير لحوم بشر</AteNonCannibalFood_Horrible.stages.ate_noncannibal_food.label>
   <!-- EN: I had to eat food that wasn't taken from a human body. My beliefs strictly forbid such things. -->
   <AteNonCannibalFood_Horrible.stages.ate_noncannibal_food.description>اضطررت لأكل طعام لم يؤخذ من جسم بشري. معتقداتي تمنع هذا بشدة.</AteNonCannibalFood_Horrible.stages.ate_noncannibal_food.description>
   
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: ate non-cannibal food -->
   <AteNonCannibalFood_Know_Abhorrent.stages.ate_noncannibal_food.label>أكل طعاماً غير لحوم بشر</AteNonCannibalFood_Know_Abhorrent.stages.ate_noncannibal_food.label>
+  <!-- EN: ate non-cannibal food (social) -->
   <AteNonCannibalFood_Know_Abhorrent.stages.ate_noncannibal_food.labelSocial>{OTHERPAWN_gender ? أكل : أكلت} طعاماً بدون لحم بشري</AteNonCannibalFood_Know_Abhorrent.stages.ate_noncannibal_food.labelSocial>
   
   <!-- EN: ate non-cannibal food -->
   <AteNonCannibalFood_Know_Horrible.stages.ate_noncannibal_food.label>أكل طعاماً غير لحوم بشر</AteNonCannibalFood_Know_Horrible.stages.ate_noncannibal_food.label>
+  <!-- EN: ate non-cannibal food (social) -->
   <AteNonCannibalFood_Know_Horrible.stages.ate_noncannibal_food.labelSocial>{OTHERPAWN_gender ? أكل : أكلت} طعاماً بدون لحم بشري</AteNonCannibalFood_Know_Horrible.stages.ate_noncannibal_food.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -91,6 +96,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: butchered humanlike -->
   <ButcheredHuman_Know_Abhorrent_Opinion.stages.butchered_humanlike.label>جزر بشرياً</ButcheredHuman_Know_Abhorrent_Opinion.stages.butchered_humanlike.label>
+  <!-- EN: butchered humanlike (social) -->
   <ButcheredHuman_Know_Abhorrent_Opinion.stages.butchered_humanlike.labelSocial>{OTHERPAWN_gender ? جزر : جزرت} بشرياً</ButcheredHuman_Know_Abhorrent_Opinion.stages.butchered_humanlike.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -102,6 +108,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: butchered humanlike -->
   <ButcheredHuman_Know_Disapproved_Opinion.stages.butchered_humanlike.label>جزر بشرياً</ButcheredHuman_Know_Disapproved_Opinion.stages.butchered_humanlike.label>
+  <!-- EN: butchered humanlike (social) -->
   <ButcheredHuman_Know_Disapproved_Opinion.stages.butchered_humanlike.labelSocial>{PAWN_gender ? جزر : جزرت} بشرياً</ButcheredHuman_Know_Disapproved_Opinion.stages.butchered_humanlike.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -113,6 +120,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: butchered humanlike -->
   <ButcheredHuman_Know_Horrible_Opinion.stages.butchered_humanlike.label>جزر بشرياً</ButcheredHuman_Know_Horrible_Opinion.stages.butchered_humanlike.label>
+  <!-- EN: butchered humanlike (social) -->
   <ButcheredHuman_Know_Horrible_Opinion.stages.butchered_humanlike.labelSocial>{PAWN_gender ? جزر : جزرت} بشرياً</ButcheredHuman_Know_Horrible_Opinion.stages.butchered_humanlike.labelSocial>
   
   <!-- Thought_Situational, ThoughtWorker_Precept_HumanLeatherApparel. Label: {PAWN}. Description: {PAWN} -->
@@ -185,7 +193,7 @@
   <!-- EN: human leather {0} etc -->
   <HumanLeatherApparel_Preferred.stages.human_leather_etc.label>جلد بشري {0} الخ</HumanLeatherApparel_Preferred.stages.human_leather_etc.label>
   <!-- EN: I look like a real cannibal. Who could doubt me? -->
-  <HumanLeatherApparel_Preferred.stages.human_leather_etc.description>أبدو كآكل لحوم بشر حقيقي. من يجرؤ على الشك فيّ؟</HumanLeatherApparel_Preferred.stages.human_leather_etc.description>
+  <HumanLeatherApparel_Preferred.stages.human_leather_etc.description>أبدو {PAWN_gender ? كآكل لحوم بشر حقيقي : كآكلة لحوم بشر حقيقية}. من يجرؤ على الشك فيّ؟</HumanLeatherApparel_Preferred.stages.human_leather_etc.description>
   
   <!-- Thought_Situational, ThoughtWorker_Precept_HumanLeatherApparel. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: human leather {0} -->
@@ -199,7 +207,7 @@
   <!-- EN: human leather {0} (+2) -->
   <HumanLeatherApparel_RequiredRavenous.stages.human_leather_2.label>جلد بشري {0} (+2)</HumanLeatherApparel_RequiredRavenous.stages.human_leather_2.label>
   <!-- EN: The faces on my clothes aren't smiling, but they make *me* happy. -->
-  <HumanLeatherApparel_RequiredRavenous.stages.human_leather_2.description>الوجوه على ملابسي لا تبتسم، لكنها تجعلني *أنا* سعيداً.</HumanLeatherApparel_RequiredRavenous.stages.human_leather_2.description>
+  <HumanLeatherApparel_RequiredRavenous.stages.human_leather_2.description>الوجوه على ملابسي لا تبتسم، لكنها تجعلني *أنا* {PAWN_gender ? سعيداً : سعيدة}.</HumanLeatherApparel_RequiredRavenous.stages.human_leather_2.description>
   <!-- EN: human leather {0} etc -->
   <HumanLeatherApparel_RequiredRavenous.stages.human_leather_etc.label>جلد بشري {0} الخ</HumanLeatherApparel_RequiredRavenous.stages.human_leather_etc.label>
   <!-- EN: The flesh! The flesh signals my triumph! -->
@@ -217,7 +225,7 @@
   <!-- EN: human leather {0} (+2) -->
   <HumanLeatherApparel_RequiredStrong.stages.human_leather_2.label>جلد بشري {0} (+2)</HumanLeatherApparel_RequiredStrong.stages.human_leather_2.label>
   <!-- EN: The faces on my clothes aren't smiling, but they make *me* happy. -->
-  <HumanLeatherApparel_RequiredStrong.stages.human_leather_2.description>الوجوه على ملابسي لا تبتسم، لكنها تجعلني *أنا* سعيداً.</HumanLeatherApparel_RequiredStrong.stages.human_leather_2.description>
+  <HumanLeatherApparel_RequiredStrong.stages.human_leather_2.description>الوجوه على ملابسي لا تبتسم، لكنها تجعلني *أنا* {PAWN_gender ? سعيداً : سعيدة}.</HumanLeatherApparel_RequiredStrong.stages.human_leather_2.description>
   <!-- EN: human leather {0} etc -->
   <HumanLeatherApparel_RequiredStrong.stages.human_leather_etc.label>جلد بشري {0} الخ</HumanLeatherApparel_RequiredStrong.stages.human_leather_etc.label>
   <!-- EN: The flesh! The flesh signals my triumph! -->

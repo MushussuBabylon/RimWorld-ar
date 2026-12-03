@@ -18,18 +18,22 @@
   
   <!-- EN: lustful act -->
   <Lovin_Know_Abhorrent.stages.lustful_act.label>فعل شهواني</Lovin_Know_Abhorrent.stages.lustful_act.label>
+  <!-- EN: lustful act (social) -->
   <Lovin_Know_Abhorrent.stages.lustful_act.labelSocial>{OTHERPAWN_gender ? فاجر : فاجرة}</Lovin_Know_Abhorrent.stages.lustful_act.labelSocial>
   
   <!-- EN: lovin' afterglow -->
   <Lovin_Know_Approved.stages.lovin_afterglow.label>نشوة حميمية</Lovin_Know_Approved.stages.lovin_afterglow.label>
+  <!-- EN: lovin' afterglow (social) -->
   <Lovin_Know_Approved.stages.lovin_afterglow.labelSocial>{OTHERPAWN_gender ? اقترب : اقتربت} من الحميمية</Lovin_Know_Approved.stages.lovin_afterglow.labelSocial>
   
   <!-- EN: act of desire -->
   <Lovin_Know_Disapproved.stages.act_of_desire.label>فعل عن رغبة</Lovin_Know_Disapproved.stages.act_of_desire.label>
+  <!-- EN: act of desire (social) -->
   <Lovin_Know_Disapproved.stages.act_of_desire.labelSocial>{OTHERPAWN_gender ? عربيد : عربيدة}</Lovin_Know_Disapproved.stages.act_of_desire.labelSocial>
   
   <!-- EN: lustful act -->
   <Lovin_Know_Horrible.stages.lustful_act.label>فعل شهواني</Lovin_Know_Horrible.stages.lustful_act.label>
+  <!-- EN: lustful act (social) -->
   <Lovin_Know_Horrible.stages.lustful_act.labelSocial>{OTHERPAWN_gender ? فاجر : فاجرة}</Lovin_Know_Horrible.stages.lustful_act.labelSocial>
   
 </LanguageData>

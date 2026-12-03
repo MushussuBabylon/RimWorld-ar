@@ -100,7 +100,7 @@
   <!-- EN: wondrously impressive barracks -->
   <SleptInBarracks.stages.wondrously_impressive_barracks.label>ثكنة مبهرة بشكل عجيب</SleptInBarracks.stages.wondrously_impressive_barracks.label>
   <!-- EN: I slept in a barracks that was simply wondrous. Even sharing such a space makes me happy. -->
-  <SleptInBarracks.stages.wondrously_impressive_barracks.description>نمت في ثكنة كانت رائعة ببساطة. حتى مشاركة هذا المكان تجعلني سعيداً.</SleptInBarracks.stages.wondrously_impressive_barracks.description>
+  <SleptInBarracks.stages.wondrously_impressive_barracks.description>نمت في ثكنة كانت رائعة ببساطة. حتى مشاركة هذا المكان تجعلني {PAWN_gender ? سعيداً : سعيدةً}.</SleptInBarracks.stages.wondrously_impressive_barracks.description>
   
   <!-- EN: awful bedroom -->
   <SleptInBedroom.stages.awful_bedroom.label>غرفة نوم مروعة</SleptInBedroom.stages.awful_bedroom.label>
