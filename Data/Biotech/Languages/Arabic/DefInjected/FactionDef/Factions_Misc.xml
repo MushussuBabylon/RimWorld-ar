@@ -21,6 +21,7 @@
   <PirateWaster.description>تجمّع فضفاض من عصابات القراصنة العنيفة، يتألف في معظمه من الوايستر، وهم بشر غرباء هُندسوا وراثياً ليزدهروا وسط السموم والتلوث. لا يكترثون كثيراً بالبناء أو الزراعة، ويفضلون انتزاع قوتهم من الآخرين بالعنف.\n\nويعتمد مستوى تقنيتهم في الغالب على من تمكنوا من سرقته مؤخراً. وهم يحملون في الغالب أسلحة بارود، وإن كان بعضهم يفضل طعن ضحاياه من مسافة قريبة.</PirateWaster.description>
   <!-- EN: boss -->
   <PirateWaster.leaderTitle>الزعيم</PirateWaster.leaderTitle>
+  <PirateWaster.leaderTitleFemale>الزعيمة</PirateWaster.leaderTitleFemale>
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <PirateWaster.messageDefendersAttacking>يهاجم {0} من {1} {2} الخاص بك.</PirateWaster.messageDefendersAttacking>
   <!-- EN: waster -->
@@ -34,6 +35,7 @@
   <PirateYttakin.description>عصابة متماسكة من القراصنة الضخام ذوي الأجساد المكسوّة بالفراء، من النمط الجيني اليتاكين. يرفضون التعامل مع الغرباء ويسارعون إلى استدعاء محاربيهم من الحيوانات ضد من لا يحترمونهم، أو من ينوون الاستيلاء على ثرواتهم.\n\nصُمم اليتاكين في الأصل لتعمير كوكب يتاك الجليدي، ويواصلون اليوم أسلوب حياتهم التقليدي على عوالم عديدة.</PirateYttakin.description>
   <!-- EN: boss -->
   <PirateYttakin.leaderTitle>الزعيم</PirateYttakin.leaderTitle>
+  <PirateYttakin.leaderTitleFemale>الزعيمة</PirateYttakin.leaderTitleFemale>
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <PirateYttakin.messageDefendersAttacking>يهاجم {0} من {1} {2} الخاص بك.</PirateYttakin.messageDefendersAttacking>
   <!-- EN: yttakin -->
@@ -58,9 +60,10 @@
   <!-- EN: fierce neanderthal tribe -->
   <TribeRoughNeanderthal.label>قبيلة النياندرتال الشرسة</TribeRoughNeanderthal.label>
   <!-- EN: An unfriendly, territorial tribe of neanderthals. They are open to peaceful trade, but are otherwise unfriendly and territorial. Warriors from their tribe won't hesitate to bash in the skulls of anyone they deem dangerous. Their numbers, and the extreme amounts of damage they absorb before falling make them serious foes despite their lack of technology and analytical ability.\n\nHaving been on this planet for countless generations, they have no memory of how they got here. They might be the descendants of a neanderthal service caste from a dead civilization, or even the leftovers from some ancient science experiment. -->
-  <TribeRoughNeanderthal.description>قبيلة نياندرتال غير ودودة وإقليمية. هم منفتحون على التجارة السلمية، لكنهم فيما عدا ذلك غير ودودين ويحرصون على حماية أراضيهم. ولا يتردد محاربو قبيلتهم في تهشيم جماجم كل من يرونه خطراً. أعدادهم، والكميات الهائلة من الضرر التي يمتصونها قبل السقوط، تجعلهم أعداءً خطرين رغم افتقارهم إلى التقنية والقدرة التحليلية.\n\nوبعد أن عاشوا على هذا الكوكب لأجيال لا تُحصى، لم يعد لديهم أي ذكرى عن كيفية وصولهم إلى هنا. وقد يكونون من أحفاد طبقة خدمة من النياندرتال في حضارة بائدة، أو حتى من بقايا تجربة علمية قديمة.</TribeRoughNeanderthal.description>
+  <TribeRoughNeanderthal.description>قبيلة نياندرتال غير ودودة وإقليمية. هم منفتحون على التجارة السلمية، لكنهم فيما عدا ذلك غير ودودين ويحرصون على حماية أراضيهم. ولا يتردد محاربو قبيلتهم في تهشيم جماجم كل من يرونه خطراً. أعدادهم، والكميات الهائلة من الضرر التي يمتصونها قبل السقوط، تجعلهم أعداءً خطيرين رغم افتقارهم إلى التقنية والقدرة التحليلية.\n\nوبعد أن عاشوا على هذا الكوكب لأجيال لا تُحصى، لم يعد لديهم أي ذكرى عن كيفية وصولهم إلى هنا. وقد يكونون من أحفاد طبقة خدمة من النياندرتال في حضارة بائدة، أو حتى من بقايا تجربة علمية قديمة.</TribeRoughNeanderthal.description>
   <!-- EN: chief -->
   <TribeRoughNeanderthal.leaderTitle>الزعيم</TribeRoughNeanderthal.leaderTitle>
+  <TribeRoughNeanderthal.leaderTitleFemale>الزعيمة</TribeRoughNeanderthal.leaderTitleFemale>
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <TribeRoughNeanderthal.messageDefendersAttacking>يهاجم {0} من {1} {2} الخاص بك.</TribeRoughNeanderthal.messageDefendersAttacking>
   <!-- EN: neanderthal -->
@@ -74,6 +77,7 @@
   <TribeSavageImpid.description>قبيلة شرسة من الإمبيد ذوي البشرة الصفراء النافثين للنار. وليس لدى هذه القبيلة بالذات أي نية للتعايش السلمي مع أي شخص آخر. ومحاربوها خبراء في استغلال سرعتهم الطبيعية وهجماتهم اللهبية لحرق مدن وأطفال الشعوب الأخرى.\n\nوبعد آلاف السنين على وجودهم هنا، ضاعت أصول هذه القبيلة في الأساطير. وربما ينحدرون من مجموعة مستوطنين فقدوا تقنيتهم، أو من مجتمع إمبيد في حضارة اندثرت منذ زمن بعيد.</TribeSavageImpid.description>
   <!-- EN: chief -->
   <TribeSavageImpid.leaderTitle>الزعيم</TribeSavageImpid.leaderTitle>
+  <TribeSavageImpid.leaderTitleFemale>الزعيمة</TribeSavageImpid.leaderTitleFemale>
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <TribeSavageImpid.messageDefendersAttacking>يهاجم {0} من {1} {2} الخاص بك.</TribeSavageImpid.messageDefendersAttacking>
   <!-- EN: imp -->

@@ -17,9 +17,9 @@
 
   <!-- Self-resurrection -->
   <!-- EN: {0_nameDef} can self-resurrect on command using death refusal. -->
-  <SelfResurrectText>يستطيع {0_nameDef} الإحياء الذاتي عند الأمر باستخدام رفض الموت.</SelfResurrectText>
+  <SelfResurrectText>{0_gender ? يستطيع : تستطيع} {0_nameDef} الإحياء الذاتي عند الأمر باستخدام رفض الموت.</SelfResurrectText>
   <!-- EN: {0_nameDef} is using death refusal to self-resurrect. -->
-  <MessageUsingSelfResurrection>يستخدم {0_nameDef} رفض الموت للإحياء الذاتي.</MessageUsingSelfResurrection>
+  <MessageUsingSelfResurrection>{0_gender ? يستخدم : تستخدم} {0_nameDef} رفض الموت للإحياء الذاتي.</MessageUsingSelfResurrection>
 
   <!-- Pit Gate -->
   <!-- EN: The pit gate has collapsed. -->
@@ -75,16 +75,16 @@
   <!-- EN: A hidden revenant has been revealed! -->
   <MessageRevenantForcedVisibility>انكشف عائد من الموت كان مختبئاً!</MessageRevenantForcedVisibility>
   <!-- EN: {PAWN_nameDef} can hear the revenant {1} nearby! -->
-  <MessageRevenantHeard>يسمع {PAWN_nameDef} العائد من الموت {1} في الجوار!</MessageRevenantHeard>
+  <MessageRevenantHeard>{PAWN_gender ? يسمع : تسمع} {PAWN_nameDef} العائد من الموت {1} في الجوار!</MessageRevenantHeard>
   
   <!-- Abilities -->
   <!-- EN: {ABILITY_label} cannot be used on non-bleeding creatures. -->
   <MessageCannotUseOnNonBleeder>لا يمكن استخدام {ABILITY_label} على مخلوقات لا تنزف.</MessageCannotUseOnNonBleeder>
   
   <!-- EN: {WAKER_nameDef} has disturbed a fingerspike. -->
-  <MessageFingerspikeDisturbed>أزعج {WAKER_nameDef} مسمار الإصبع.</MessageFingerspikeDisturbed>
+  <MessageFingerspikeDisturbed>{WAKER_gender ? أزعج : أزعجت} {WAKER_nameDef} مسمار الإصبع.</MessageFingerspikeDisturbed>
   <!-- EN: {WAKER_nameDef} has disturbed several fingerspikes. -->
-  <MessageFingerspikeDisturbedPlural>أزعج {WAKER_nameDef} عدة مسامير أصابع.</MessageFingerspikeDisturbedPlural>
+  <MessageFingerspikeDisturbedPlural>{WAKER_gender ? أزعج : أزعجت} {WAKER_nameDef} عدة مسامير أصابع.</MessageFingerspikeDisturbedPlural>
 
   <!-- EN: The death pall has begun to resurrect corpses. -->
   <DeathPallResurrectedMessage>بدأ كفن الموت في إحياء الجثث.</DeathPallResurrectedMessage>

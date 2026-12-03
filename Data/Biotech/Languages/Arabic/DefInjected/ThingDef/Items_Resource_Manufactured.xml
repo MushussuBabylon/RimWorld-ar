@@ -20,7 +20,7 @@
   <!-- EN: Analyze... -->
   <NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateLabelString>تحليل...</NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
   <!-- EN: By studying the nano structuring chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
-  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>بدراسة رقاقة البنية النانوية، اكتسب {PAWN_labelShort} الفهم اللازم للأبحاث التالية: {RESEARCH}.\n\nيستطيع باحثوك الآن استخدام طاولات الأبحاث للبدء في بحث كيفية استخدام هذه التقنية فعلياً.</NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>بدراسة رقاقة البنية النانوية، {PAWN_gender ? اكتسب : اكتسبت} {PAWN_labelShort} الفهم اللازم للأبحاث التالية: {RESEARCH}.\n\nيستطيع باحثوك الآن استخدام طاولات الأبحاث للبدء في بحث كيفية استخدام هذه التقنية فعلياً.</NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>
   <!-- EN: Nano structuring chip studied: {RESEARCH} unlocked -->
   <NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>تمت دراسة رقاقة البنية النانوية: فُتح {RESEARCH}</NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
   <!-- EN: Choose who should analyze this -->
@@ -39,7 +39,7 @@
   <!-- EN: Analyze... -->
   <PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateLabelString>تحليل...</PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
   <!-- EN: By studying the powerfocus chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
-  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>بدراسة رقاقة التركيز الطاقي، اكتسب {PAWN_labelShort} الفهم اللازم للأبحاث التالية: {RESEARCH}.\n\nيستطيع باحثوك الآن استخدام طاولات الأبحاث للبدء في بحث كيفية استخدام هذه التقنية فعلياً.</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>بدراسة رقاقة التركيز الطاقي، {PAWN_gender ? اكتسب : اكتسبت} {PAWN_labelShort} الفهم اللازم للأبحاث التالية: {RESEARCH}.\n\nيستطيع باحثوك الآن استخدام طاولات الأبحاث للبدء في بحث كيفية استخدام هذه التقنية فعلياً.</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>
   <!-- EN: Powerfocus chip studied: {RESEARCH} unlocked -->
   <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>تمت دراسة رقاقة التركيز الطاقي: فُتح {RESEARCH}</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
   <!-- EN: Choose who should analyze this -->
@@ -69,7 +69,7 @@
   <!-- EN: Analyze... -->
   <SignalChip.comps.CompAnalyzableUnlockResearch.activateLabelString>تحليل...</SignalChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
   <!-- EN: By studying the signal chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
-  <SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>بدراسة رقاقة الإشارة، اكتسب {PAWN_labelShort} الفهم اللازم للأبحاث التالية: {RESEARCH}.\n\nيستطيع باحثوك الآن استخدام طاولات الأبحاث للبدء في بحث كيفية استخدام هذه التقنية فعلياً.</SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>بدراسة رقاقة الإشارة، {PAWN_gender ? اكتسب : اكتسبت} {PAWN_labelShort} الفهم اللازم للأبحاث التالية: {RESEARCH}.\n\nيستطيع باحثوك الآن استخدام طاولات الأبحاث للبدء في بحث كيفية استخدام هذه التقنية فعلياً.</SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>
   <!-- EN: Signal chip studied: {RESEARCH} unlocked -->
   <SignalChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>تمت دراسة رقاقة الإشارة: فُتح {RESEARCH}</SignalChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
   <!-- EN: Choose who should analyze this -->

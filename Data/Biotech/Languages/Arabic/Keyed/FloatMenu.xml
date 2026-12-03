@@ -41,9 +41,9 @@
   <!-- EN: Enter {0_labelShort} -->
   <EnterBuilding>دخول {0_labelShort}</EnterBuilding>
   <!-- EN: {PAWN_nameDef} has no genes -->
-  <PawnHasNoGenes>لا يمتلك {PAWN_nameDef} أي مورثات</PawnHasNoGenes>
+  <PawnHasNoGenes>لا {PAWN_gender ? يمتلك : تمتلك} {PAWN_nameDef} أي مورثات</PawnHasNoGenes>
   <!-- EN: {PAWN_nameDef} has no extractable genes. -->
-  <PawnHasNoNonArchiteGenes>لا يمتلك {PAWN_nameDef} مورثات قابلة للاستخراج.</PawnHasNoNonArchiteGenes>
+  <PawnHasNoNonArchiteGenes>لا {PAWN_gender ? يمتلك : تمتلك} {PAWN_nameDef} مورثات قابلة للاستخراج.</PawnHasNoNonArchiteGenes>
   <!-- EN: In xenogermination coma -->
   <InXenogerminationComa>في غيبوبة إنبات الزينوجرم</InXenogerminationComa>
   <!-- EN: Occupied -->
@@ -55,7 +55,7 @@
   <!-- EN: {PAWN_nameDef} is too old. -->
   <PawnIsTooOld>عمر {PAWN_nameDef} كبير جداً.</PawnIsTooOld>
   <!-- EN: {PAWN_nameDef} is suffering from biostarvation. -->
-  <PawnBiostarving>يعاني {PAWN_nameDef} من التضوّر الحيوي.</PawnBiostarving>
+  <PawnBiostarving>{PAWN_gender ? يعاني : تعاني} {PAWN_nameDef} من التضوّر الحيوي.</PawnBiostarving>
   <!-- EN: No available people -->
   <NoViablePawns>لا يوجد أشخاص متاحون</NoViablePawns>
   <!-- EN: No extractable people -->
@@ -74,13 +74,13 @@
   <!-- EN: {PAWN_nameDef} is already {PAWN_xenotype} -->
   <SameXenotype>{PAWN_nameDef} من النمط الجيني {PAWN_xenotype} بالفعل</SameXenotype>
   <!-- EN: {PAWN_nameDef} suffering from xenogerm loss shock -->
-  <XenogermLossShockPresent>يعاني {PAWN_nameDef} من صدمة فقدان الزينوجرم</XenogermLossShockPresent>
+  <XenogermLossShockPresent>{PAWN_gender ? يعاني : تعاني} {PAWN_nameDef} من صدمة فقدان الزينوجرم</XenogermLossShockPresent>
   <!-- EN: Carry to {0_labelShort} -->
   <CarryToSpecificThing>حمل إلى {0_labelShort}</CarryToSpecificThing>
   <!-- EN: No reachable, un-reserved bed or deathrest casket in safe temperature. -->
   <NoCasketOrBed>لا يوجد سرير أو تابوت سبات الموت يمكن الوصول إليه وغير محجوز في درجة حرارة آمنة.</NoCasketOrBed>
   <!-- EN: {PAWN_nameDef} is a temporary faction member. -->
-  <TemporaryFactionMember>يعد {PAWN_nameDef} عضواً مؤقتاً في الفصيل.</TemporaryFactionMember>
+  <TemporaryFactionMember>{PAWN_gender ? يعد : تعد} {PAWN_nameDef} {PAWN_gender ? عضواً : عضوة} {PAWN_gender ? مؤقتاً : مؤقتة} في الفصيل.</TemporaryFactionMember>
 
   <!-- EN: Scanner not initiated -->
   <SubcoreScannerNotInit>لم يتم بدء تشغيل الماسح</SubcoreScannerNotInit>

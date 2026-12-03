@@ -58,7 +58,7 @@
   <!-- EN: Decipher floor etching -->
   <FloorEtching.comps.CompFloorEtching.jobString>فك شيفرة النقش الأرضي</FloorEtching.comps.CompFloorEtching.jobString>
   <!-- EN: {PAWN_nameDef} has successfully deciphered the floor etching. -->
-  <FloorEtching.comps.CompFloorEtching.messageCompletedString>نجح {PAWN_nameDef} في فك شيفرة النقش الأرضي.</FloorEtching.comps.CompFloorEtching.messageCompletedString>
+  <FloorEtching.comps.CompFloorEtching.messageCompletedString>{PAWN_gender ? نجح : نجحت} {PAWN_nameDef} في فك شيفرة النقش الأرضي.</FloorEtching.comps.CompFloorEtching.messageCompletedString>
   
   <!-- EN: floor etching -->
   <FloorEtchingRambling.label>نقش أرضي</FloorEtchingRambling.label>
@@ -79,7 +79,7 @@
   <!-- EN: Decipher floor etching -->
   <FloorEtchingRambling.comps.CompFloorEtchingRambling.jobString>فك شيفرة النقش الأرضي</FloorEtchingRambling.comps.CompFloorEtchingRambling.jobString>
   <!-- EN: {PAWN_nameDef} has successfully deciphered the floor etching. -->
-  <FloorEtchingRambling.comps.CompFloorEtchingRambling.messageCompletedString>نجح {PAWN_nameDef} في فك شيفرة النقش الأرضي.</FloorEtchingRambling.comps.CompFloorEtchingRambling.messageCompletedString>
+  <FloorEtchingRambling.comps.CompFloorEtchingRambling.messageCompletedString>{PAWN_gender ? نجح : نجحت} {PAWN_nameDef} في فك شيفرة النقش الأرضي.</FloorEtchingRambling.comps.CompFloorEtchingRambling.messageCompletedString>
   
   <!-- EN: frenzy inducer -->
   <FrenzyInducer.label>محفز الهياج</FrenzyInducer.label>
@@ -108,7 +108,7 @@
   <!-- EN: Force this door open -->
   <GrayDoor.comps.CompLabyrinthDoor.jobString>افتح هذا الباب بالقوة</GrayDoor.comps.CompLabyrinthDoor.jobString>
   <!-- EN: {PAWN_nameDef} has successfully forced the door open. -->
-  <GrayDoor.comps.CompLabyrinthDoor.messageCompletedString>نجح {PAWN_nameDef} في فتح الباب بالقوة.</GrayDoor.comps.CompLabyrinthDoor.messageCompletedString>
+  <GrayDoor.comps.CompLabyrinthDoor.messageCompletedString>{PAWN_gender ? نجح : نجحت} {PAWN_nameDef} في فتح الباب بالقوة.</GrayDoor.comps.CompLabyrinthDoor.messageCompletedString>
   
   <!-- EN: gray statue -->
   <GrayStatueDeadlifeDust.label>تمثال رمادي</GrayStatueDeadlifeDust.label>
@@ -126,7 +126,7 @@
   <!-- EN: {PAWN_nameDef} teleported -->
   <GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterLabel>تم نقل {PAWN_nameDef} آنياً</GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterLabel>
   <!-- EN: After approaching the strange statue, {PAWN_nameDef} blinked and found {PAWN_objective}self transported to a new location. -->
-  <GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterText>بعد الاقتراب من التمثال الغريب، رمش {PAWN_nameDef} ووجد نفسـ{PAWN_objective} منقولاً إلى موقع جديد.</GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterText>
+  <GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterText>بعد الاقتراب من التمثال الغريب، {PAWN_gender ? رمش : رمشت} {PAWN_nameDef} و{PAWN_gender ? وجد : وجدت} نفسـ{PAWN_objective} {PAWN_gender ? منقولاً : منقولةً} إلى موقع جديد.</GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterText>
   
   <!-- EN: wall -->
   <GrayWall.label>جدار</GrayWall.label>

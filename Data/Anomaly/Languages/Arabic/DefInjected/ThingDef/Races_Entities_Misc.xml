@@ -46,9 +46,9 @@
   <!-- EN: The devourer has regurgitated {PAWN_nameDef}. -->
   <Devourer.comps.CompDevourer.messageDigestionCompleted>تقيأ الملتهم {PAWN_nameDef}.</Devourer.comps.CompDevourer.messageDigestionCompleted>
   <!-- EN: {PAWN_nameDef} emerged from the devourer. -->
-  <Devourer.comps.CompDevourer.messageEmerged>خرج {PAWN_nameDef} من الملتهم.</Devourer.comps.CompDevourer.messageEmerged>
+  <Devourer.comps.CompDevourer.messageEmerged>{PAWN_gender ? خرج : خرجت} {PAWN_nameDef} من الملتهم.</Devourer.comps.CompDevourer.messageEmerged>
   <!-- EN: {PAWN_nameDef} emerged from the devourer's corpse. -->
-  <Devourer.comps.CompDevourer.messageEmergedCorpse>خرج {PAWN_nameDef} من جثة الملتهم.</Devourer.comps.CompDevourer.messageEmergedCorpse>
+  <Devourer.comps.CompDevourer.messageEmergedCorpse>{PAWN_gender ? خرج : خرجت} {PAWN_nameDef} من جثة الملتهم.</Devourer.comps.CompDevourer.messageEmergedCorpse>
   <!-- EN: left fin -->
   <Devourer.tools.left_fin.label>الزعنفة اليسرى</Devourer.tools.left_fin.label>
   <!-- EN: fin -->
@@ -110,7 +110,7 @@
   <!-- EN: Nociosphere study progress -->
   <Nociosphere.comps.CompStudyUnlocks.studyNotes.0.label>تقدم دراسة كرة الأذى</Nociosphere.comps.CompStudyUnlocks.studyNotes.0.label>
   <!-- EN: {PAWN_nameDef} has learned more about the inner workings of the nociosphere. It seems to have a single purpose - to inflict pain on those around it.\n\n{PAWN_nameDef} thinks {PAWN_pronoun} may be able to weaponize the nociosphere but you must study it more first. -->
-  <Nociosphere.comps.CompStudyUnlocks.studyNotes.0.text>تعلم {PAWN_nameDef} المزيد عن الأعمال الداخلية لكرة الأذى. يبدو أن لها غرضاً واحداً - إلحاق الألم بمن حولها.\n\nيرى {PAWN_nameDef} إمكانية أن يحوّل {PAWN_pronoun} كرة الأذى إلى سلاح، لكن عليك دراستها أكثر أولاً.</Nociosphere.comps.CompStudyUnlocks.studyNotes.0.text>
+  <Nociosphere.comps.CompStudyUnlocks.studyNotes.0.text>{PAWN_gender ? تعلم : تعلمت} {PAWN_nameDef} المزيد عن الأعمال الداخلية لكرة الأذى. يبدو أن لها غرضاً واحداً - إلحاق الألم بمن حولها.\n\n{PAWN_gender ? يرى : ترى} {PAWN_nameDef} إمكانية أن {PAWN_gender ? يحوّل : تحوّل} {PAWN_pronoun} كرة الأذى إلى سلاح، لكن عليك دراستها أكثر أولاً.</Nociosphere.comps.CompStudyUnlocks.studyNotes.0.text>
   <!-- EN: Nociosphere study progress -->
   <Nociosphere.comps.CompStudyUnlocks.studyNotes.1.label>تقدم دراسة كرة الأذى</Nociosphere.comps.CompStudyUnlocks.studyNotes.1.label>
   <!-- EN: By studying the nociosphere, you've learned how to intentionally activate it.\n\nWhen activated, the nociosphere will teleport to a remote location of your choice and unleash a barrage of pain on anyone nearby. The nociosphere will continue to hunt down anything nearby until it is destroyed or it chooses to return. Select the nociosphere to activate it. -->
@@ -118,7 +118,7 @@
   <!-- EN: Nociosphere study complete -->
   <Nociosphere.comps.CompStudyUnlocks.studyNotes.2.label>اكتملت دراسة كرة الأذى</Nociosphere.comps.CompStudyUnlocks.studyNotes.2.label>
   <!-- EN: {PAWN_nameDef} has made an alarming discovery about the nociosphere. The entity is showing early signs of instability.\n\nOnce the nociosphere starts to become unstable, you can dispose of it by sending it to attack a hostile threat. For a short period, the nociosphere will hunt down anything nearby - friend or foe.\n\nOnce its onslaught is complete, it will permanently depart. If it becomes fully unstable, it will no longer respond to suppression. -->
-  <Nociosphere.comps.CompStudyUnlocks.studyNotes.2.text>اكتشف {PAWN_nameDef} أمراً مقلقاً بشأن كرة الأذى. فالكيان تظهر عليه علامات مبكرة على عدم الاستقرار.\n\nبمجرد أن تبدأ كرة الأذى بفقدان استقرارها، يمكنك التخلص منها بإرسالها لمهاجمة تهديد معادٍ. ولفترة قصيرة، ستطارد كرة الأذى أي شيء قريب - صديقاً كان أم عدواً.\n\nوعندما تكمل هجومها سترحل بشكل دائم. وإذا فقدت استقرارها بالكامل، فلن تستجيب للقمع بعد ذلك.</Nociosphere.comps.CompStudyUnlocks.studyNotes.2.text>
+  <Nociosphere.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_gender ? اكتشف : اكتشفت} {PAWN_nameDef} أمراً مقلقاً بشأن كرة الأذى. فالكيان تظهر عليه علامات مبكرة على عدم الاستقرار.\n\nبمجرد أن تبدأ كرة الأذى بفقدان استقرارها، يمكنك التخلص منها بإرسالها لمهاجمة تهديد معادٍ. ولفترة قصيرة، ستطارد كرة الأذى أي شيء قريب - صديقاً كان أم عدواً.\n\nوعندما تكمل هجومها سترحل بشكل دائم. وإذا فقدت استقرارها بالكامل، فلن تستجيب للقمع بعد ذلك.</Nociosphere.comps.CompStudyUnlocks.studyNotes.2.text>
   <!-- EN: Teleport the nociosphere to a nearby location. It will then unleash an onslaught of murder and pain on everyone nearby for a short time. The nociosphere will hunt down any creature, including allies and other entities.\n\nThe nociosphere can be sent multiple times. -->
   <Nociosphere.comps.CompNociosphere.activateDescString>انقل كرة الأذى آنياً إلى موقع قريب. ثم ستطلق العنان لهجوم من القتل والألم على كل من حولها لفترة قصيرة. ستطارد كرة الأذى أي مخلوق، بما في ذلك الحلفاء والكيانات الأخرى.\n\nيمكن إرسال كرة الأذى عدة مرات.</Nociosphere.comps.CompNociosphere.activateDescString>
   <!-- EN: Send the nociosphere... -->

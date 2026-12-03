@@ -2,7 +2,7 @@
 <LanguageData>
   
   <!-- EN: [PAWN_nameDef] grew up in the sludge-smeared sewers of a polluted industrial world.\n\n[PAWN_pronoun] befriended the strange insects in the darkness and learned to love them. -->
-  <SewerKid57.description>نشأ [PAWN_nameDef] في مجاري ملطخة بالحمأة لعالم صناعي ملوث.\n\nصادق [PAWN_pronoun] الحشرات الغريبة في الظلام وتعلم أن يحبها.</SewerKid57.description>
+  <SewerKid57.description>{PAWN_gender ? نشأ : نشأت} [PAWN_nameDef] في مجاري ملطخة بالحمأة لعالم صناعي ملوث.\n\n{PAWN_gender ? صادق : صادقت} [PAWN_pronoun] الحشرات الغريبة في الظلام {PAWN_gender ? وتعلم : وتعلمت} أن يحبها.</SewerKid57.description>
   <!-- EN: sewer kid -->
   <SewerKid57.title>طفل المجاري</SewerKid57.title>
   <!-- EN: sewer girl -->

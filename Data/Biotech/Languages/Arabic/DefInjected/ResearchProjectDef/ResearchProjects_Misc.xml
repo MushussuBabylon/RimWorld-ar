@@ -128,7 +128,7 @@
     <li>subject->أيض السموم</li>
     <li>subject_story->ساعد ناجين من المعارك في عالم عسكري على التنفس من جديد</li>
     <li>subject_story->تغيب عن حصص الكيمياء العملية ليحضر دروس أخلاقيات إضافية</li>
-    <li>subject_story->انضم إلى شركة تعدين بصفته أخصائي ترشيح</li>
+    <li>subject_story->{ANYPAWN_gender ? انضم : انضمت} إلى شركة تعدين بصفة {ANYPAWN_gender ? أخصائي : أخصائية} ترشيح</li>
     <li>subject_gerund->أيض السموم</li>
     <li>subject_gerund->صناعة أعضاء مضادة للسموم</li>
  </ToxFiltration.generalRules.rulesStrings>

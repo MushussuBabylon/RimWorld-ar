@@ -19,7 +19,7 @@
   <!-- EN: chemical dependency -->
   <GeneticDrugNeed.label>اعتماد كيميائي</GeneticDrugNeed.label>
   <!-- EN: This person has a genetically-induced biochemical dependency on a specific drug. Without regular doses of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.\n\nTakes effect after age: 13. -->
-  <GeneticDrugNeed.description>لدى هذا الشخص اعتماد كيميائي حيوي على دواء معين، سببه عامل وراثي. ومن دون جرعات منتظمة من الدواء، لا يستطيع جسمه الحفاظ على حالة صحية سليمة، فتتدهور صحته ومزاجه حتى يموت.\n\nيسري المفعول بعد سن: 13.</GeneticDrugNeed.description>
+  <GeneticDrugNeed.description>لدى هذا الشخص اعتماد كيميائي حيوي على عقار معين، سببه عامل وراثي. ومن دون جرعات منتظمة من العقار، لا يستطيع جسمه الحفاظ على حالة صحية سليمة، فتتدهور صحته ومزاجه حتى يموت.\n\nيسري المفعول بعد سن: 13.</GeneticDrugNeed.description>
   <!-- EN: deficiency -->
   <GeneticDrugNeed.stages.deficiency.label>نقص</GeneticDrugNeed.stages.deficiency.label>
   <GeneticDrugNeed.stages.deficiency.overrideLabel>نقص</GeneticDrugNeed.stages.deficiency.overrideLabel>

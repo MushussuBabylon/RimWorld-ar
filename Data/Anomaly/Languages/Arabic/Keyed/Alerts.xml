@@ -32,7 +32,7 @@
   <!-- EN: Cultist psychic ritual -->
   <Alert_CultistPsychicRitual>طقس نفسي لأتباع الطائفة</Alert_CultistPsychicRitual>
   <!-- EN: {INVOKER_kindDef} {INVOKER_nameDef} has started to perform {RITUAL_definite} ritual. If you don't interrupt {INVOKER_objective}, the consequences could be dire. -->
-  <Alert_CultistPsychicRitualDesc>بدأ {INVOKER_kindDef} {INVOKER_nameDef} في أداء طقس {RITUAL_definite}. إذا لم تقاطعـ{INVOKER_objective}، فقد تكون العواقب وخيمة.</Alert_CultistPsychicRitualDesc>
+  <Alert_CultistPsychicRitualDesc>{INVOKER_gender ? بدأ : بدأت} {INVOKER_kindDef} {INVOKER_nameDef} في أداء طقس {RITUAL_definite}. إذا لم تقاطعـ{INVOKER_objective}، فقد تكون العواقب وخيمة.</Alert_CultistPsychicRitualDesc>
 
   <!-- EN: Ghoul starvation -->
   <AlertMeatHunger>جوع الغيلان</AlertMeatHunger>

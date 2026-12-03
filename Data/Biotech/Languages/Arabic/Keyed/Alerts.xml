@@ -42,7 +42,7 @@
   <!-- EN: Reimplantation available -->
   <AlertReimplantationAvailable>إعادة الزرع متاحة</AlertReimplantationAvailable>
   <!-- EN: {0_nameDef} is waiting to reimplant {0_possessive} xenogerm into one of your colonists. -->
-  <AlertReimplantationAvailableDesc>{0_nameDef} ينتظر إعادة زرع زينوجرمـ{0_possessive} في أحد مستعمريك.</AlertReimplantationAvailableDesc>
+  <AlertReimplantationAvailableDesc>{0_nameDef} {0_gender ? ينتظر : تنتظر} إعادة زرع زينوجرمـ{0_possessive} في أحد مستعمريك.</AlertReimplantationAvailableDesc>
 
   <!-- EN: Low baby food -->
   <AlertLowBabyFood>نقص في طعام الرضّع</AlertLowBabyFood>

@@ -148,19 +148,19 @@
   <PsychicBondProximity.stages.psychic_bond_distance.description>المسافة تجعل سماعها عسيراً للغاية. أشعر بالوحدة، كأنني أقف في كهف مظلم وصامت.</PsychicBondProximity.stages.psychic_bond_distance.description>
   
   <!-- EN: recluse alone -->
-  <Recluse.stages.recluse_alone.label>منعزل وحيد</Recluse.stages.recluse_alone.label>
+  <Recluse.stages.recluse_alone.label>{PAWN_gender ? منعزل وحيد : منعزلة وحيدة}</Recluse.stages.recluse_alone.label>
   <!-- EN: It's a relief not to have to think about other people. -->
   <Recluse.stages.recluse_alone.description>من المريح ألا أضطر إلى التفكير في الآخرين.</Recluse.stages.recluse_alone.description>
   <!-- EN: recluse in small group -->
-  <Recluse.stages.recluse_in_small_group.label>منعزل في مجموعة صغيرة</Recluse.stages.recluse_in_small_group.label>
+  <Recluse.stages.recluse_in_small_group.label>{PAWN_gender ? منعزل : منعزلة} في مجموعة صغيرة</Recluse.stages.recluse_in_small_group.label>
   <!-- EN: I'm happy I don't have too many people to think about. Alone would be better, but this is good too. -->
   <Recluse.stages.recluse_in_small_group.description>يسعدني ألا يكون حولي كثير من الناس لأفكر فيهم. الانفراد أفضل، لكن هذا جيد أيضاً.</Recluse.stages.recluse_in_small_group.description>
   <!-- EN: recluse crowded -->
-  <Recluse.stages.recluse_crowded.label>منعزل في زحام</Recluse.stages.recluse_crowded.label>
+  <Recluse.stages.recluse_crowded.label>{PAWN_gender ? منعزل : منعزلة} في زحام</Recluse.stages.recluse_crowded.label>
   <!-- EN: There's too many people around here. The weight of having to think about them bears down on me. -->
   <Recluse.stages.recluse_crowded.description>هناك أناس أكثر مما ينبغي هنا. ثقل اضطراري إلى التفكير فيهم يضغط عليّ.</Recluse.stages.recluse_crowded.description>
   <!-- EN: recluse very crowded -->
-  <Recluse.stages.recluse_very_crowded.label>منعزل في زحام شديد</Recluse.stages.recluse_very_crowded.label>
+  <Recluse.stages.recluse_very_crowded.label>{PAWN_gender ? منعزل : منعزلة} في زحام شديد</Recluse.stages.recluse_very_crowded.label>
   <!-- EN: There are so many people I'm supposed to be working with. They're overwhelming. -->
   <Recluse.stages.recluse_very_crowded.description>هناك كثير جداً من الناس يُفترض أن أعمل معهم. إنهم يرهقونني.</Recluse.stages.recluse_very_crowded.description>
   

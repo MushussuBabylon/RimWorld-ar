@@ -550,8 +550,10 @@
     <li>decentDesc->مدرك، لكن من وجهة نظر ملتوية فقط</li>
     <li>decentDesc->غني بالتفاصيل لكنه يفتقر إلى التفسير المفيد</li>
     <li>decentDesc->يفتقر لبعض الصفحات</li>
-    <li>decentDesc->مفيد، لكنه غالباً ما يكون مهتماً بمصالح المؤلف الشخصية</li>
-    <li>decentDesc->مليء بمعلومات مفيدة، رغم تحريفات المؤلف وتحيزاته</li>
+    <li>decentDesc(ANYPAWN_gender==Female)->مفيد، لكنه غالباً ما يكون مهتماً بمصالح المؤلفة الشخصية</li>
+    <li>decentDesc(ANYPAWN_gender!=Female)->مفيد، لكنه غالباً ما يكون مهتماً بمصالح المؤلف الشخصية</li>
+    <li>decentDesc(ANYPAWN_gender==Female)->مليء بمعلومات مفيدة، رغم تحريفات المؤلفة وتحيزاتها</li>
+    <li>decentDesc(ANYPAWN_gender!=Female)->مليء بمعلومات مفيدة، رغم تحريفات المؤلف وتحيزاته</li>
     <li>decentDesc->عملي</li>
     <li>decentDesc->ممتع إن لم يكن مفيداً تماماً</li>
     <li>decentDesc->مليء بأفكار مثيرة للاهتمام لكن قراءته مرهقة</li>

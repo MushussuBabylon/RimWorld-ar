@@ -205,7 +205,8 @@
     <li>firstSentence(tierSection==0)->[PAWN_pronoun] {PAWN_gender ? أظهر : أظهرت} اهتماماً ضئيلاً بالتعلم، {PAWN_gender ? ويكره : وتكره} على وجه الخصوص [situationLearning].</li>
     <li>secondSentence(tierSection==0)->ينصب اهتمام [PAWN_nameDef] بالكامل على [situationFun].</li>
     <li>secondSentence(tierSection==0)->يقف الخوف من [situationBad] عائقاً دائماً أمام [PAWN_nameDef].</li>
-    <li>secondSentence(tierSection==0)->يعيش [PAWN_nameDef] في خوف من التعرض لإصابة بالغة نتيجة [situationBad].</li>
+    <li>secondSentence(tierSection==0,PAWN_gender==Female)->تعيش [PAWN_nameDef] في خوف من التعرض لإصابة بالغة نتيجة [situationBad].</li>
+    <li>secondSentence(tierSection==0,PAWN_gender!=Female)->يعيش [PAWN_nameDef] في خوف من التعرض لإصابة بالغة نتيجة [situationBad].</li>
     <li>secondSentence(tierSection==0)->يراود [PAWN_nameDef] كابوس متكرر {PAWN_gender ? ينهمك : تنهمك} فيه [PAWN_pronoun] في [situationFun]، مما يؤدي إلى [situationBad].</li>
     <li>adjGood->عظيم</li>
     <li>adjGood->نهم</li>

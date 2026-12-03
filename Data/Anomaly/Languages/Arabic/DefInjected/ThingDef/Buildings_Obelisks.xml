@@ -26,7 +26,7 @@
   <!-- EN: Trigger teleportation -->
   <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.jobString>تفعيل النقل الآني</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.jobString>
   <!-- EN: {PAWN_nameDef} has successfully triggered obelisk teleportation. -->
-  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCompletedString>نجح {PAWN_nameDef} في تفعيل النقل الآني للمسلة.</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCompletedString>
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCompletedString>{PAWN_gender ? نجح : نجحت} {PAWN_nameDef} في تفعيل النقل الآني للمسلة.</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCompletedString>
   <!-- EN: The warped obelisk is ready to use again. -->
   <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCooldownEnded>المسلة المشوهة جاهزة للاستخدام مجدداً.</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
   <!-- EN: Teleportation cooldown -->
@@ -43,11 +43,11 @@
   <!-- EN: Obelisk study progress -->
   <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.label>تقدم دراسة المسلة</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.label>
   <!-- EN: You've learned more about the obelisk. The device has the power to duplicate intelligent creatures. In theory, it can produce duplicates without limit.\n\nThe obelisk appears damaged and unstable, so its energy level rises unless suppressed. If it were to fully activate, it would go into a duplication loop, chaotically pumping out a large number of flawed human duplicates.\n\n{PAWN_nameDef} thinks that it may be possible to safely shut down the obelisk but this will need significantly more study.\n\nYou can now intentionally provoke a response from the corrupted obelisk. -->
-  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>تعلمت المزيد عن المسلة. يمتلك الجهاز القدرة على استنساخ المخلوقات الذكية. ونظرياً، يمكنه إنتاج نسخ بلا حدود.\n\nتبدو المسلة متضررة وغير مستقرة، لذا يرتفع مستوى طاقتها ما لم تُقمع. وإذا نشطت بالكامل، فستدخل في حلقة استنساخ تضخ بشكل فوضوي عدداً كبيراً من النسخ البشرية المعيبة.\n\nيعتقد {PAWN_nameDef} أنه قد يكون من الممكن إغلاق المسلة بأمان، لكن ذلك يتطلب دراسة أكبر بكثير.\n\nيمكنك الآن استفزاز المسلة الفاسدة عمداً لإثارة استجابة منها.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>تعلمت المزيد عن المسلة. يمتلك الجهاز القدرة على استنساخ المخلوقات الذكية. ونظرياً، يمكنه إنتاج نسخ بلا حدود.\n\nتبدو المسلة متضررة وغير مستقرة، لذا يرتفع مستوى طاقتها ما لم تُقمع. وإذا نشطت بالكامل، فستدخل في حلقة استنساخ تضخ بشكل فوضوي عدداً كبيراً من النسخ البشرية المعيبة.\n\n{PAWN_gender ? يعتقد : تعتقد} {PAWN_nameDef} أنه قد يكون من الممكن إغلاق المسلة بأمان، لكن ذلك يتطلب دراسة أكبر بكثير.\n\nيمكنك الآن استفزاز المسلة الفاسدة عمداً لإثارة استجابة منها.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>
   <!-- EN: Obelisk study complete -->
   <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>اكتملت دراسة المسلة</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>
   <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} investigation of the corrupted obelisk. {PAWN_pronoun} has discovered a method for safely deactivating the obelisk using shards of archotechnology.\n\nYou can no longer study the obelisk after deactivating it. -->
-  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>أكمل {PAWN_nameDef} فحصـ{PAWN_possessive} للمسلة الفاسدة. اكتشف {PAWN_pronoun} طريقة لتعطيل المسلة بأمان باستخدام شظايا التكنولوجيا الآركوتيكية.\n\nلا يمكنك دراسة المسلة بعد تعطيلها.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_gender ? أكمل : أكملت} {PAWN_nameDef} فحصـ{PAWN_possessive} للمسلة الفاسدة. {PAWN_gender ? اكتشف : اكتشفت} {PAWN_pronoun} طريقة لتعطيل المسلة بأمان باستخدام شظايا التكنولوجيا الآركوتيكية.\n\nلا يمكنك دراسة المسلة بعد تعطيلها.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>
   <!-- EN: Provoke the obelisk into duplicating a willing person. -->
   <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateDescString>استفز المسلة لاستنساخ شخص راغب.</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateDescString>
   <!-- EN: Duplicate... -->
@@ -77,7 +77,7 @@
   <!-- EN: Deactivate obelisk -->
   <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.jobString>تعطيل المسلة</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.jobString>
   <!-- EN: {PAWN_nameDef} has successfully deactivated the obelisk. -->
-  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.messageCompletedString>نجح {PAWN_nameDef} في تعطيل المسلة.</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.messageCompletedString>
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.messageCompletedString>{PAWN_gender ? نجح : نجحت} {PAWN_nameDef} في تعطيل المسلة.</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.messageCompletedString>
   
   <!-- EN: warped obelisk -->
   <WarpedObelisk_Labyrinth.label>مسلة مشوهة</WarpedObelisk_Labyrinth.label>
@@ -109,11 +109,11 @@
   <!-- EN: Obelisk study progress -->
   <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.label>تقدم دراسة المسلة</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.label>
   <!-- EN: You've learned more about the obelisk. It is an archotech machine that transforms flesh creatures into different forms. The device is damaged, so the new forms would be chaotic and unstable - a person or animal so transformed would become something totally unrecognizable.\n\nThe obelisk's energy level rises unless suppressed. If it fully activates, it could transform an endless number of creatures, creating a nightmarish horde of flesh mutants.\n\n{PAWN_nameDef} thinks that it may be possible to safely shut down the obelisk but this will need significantly more study.\n\nYou can now intentionally provoke a response from the twisted obelisk. -->
-  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>تعلمت المزيد عن المسلة. إنها آلة آركوتيكية تحول المخلوقات اللحمية إلى أشكال مختلفة. الجهاز متضرر، لذا ستكون الأشكال الجديدة فوضوية وغير مستقرة؛ فالشخص أو الحيوان الذي يتحول بهذه الطريقة سيصبح شيئاً لا يمكن التعرف عليه إطلاقاً.\n\nيرتفع مستوى طاقة المسلة ما لم تُقمع. وإذا نشطت بالكامل، فقد تحول عدداً لا نهائياً من المخلوقات وتخلق جحافل كابوسية من المسوخ اللحمية.\n\nيعتقد {PAWN_nameDef} أنه قد يكون من الممكن إغلاق المسلة بأمان، لكن ذلك يتطلب دراسة أكبر بكثير.\n\nيمكنك الآن استفزاز المسلة الملتوية عمداً لإثارة استجابة منها.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>تعلمت المزيد عن المسلة. إنها آلة آركوتيكية تحول المخلوقات اللحمية إلى أشكال مختلفة. الجهاز متضرر، لذا ستكون الأشكال الجديدة فوضوية وغير مستقرة؛ فالشخص أو الحيوان الذي يتحول بهذه الطريقة سيصبح شيئاً لا يمكن التعرف عليه إطلاقاً.\n\nيرتفع مستوى طاقة المسلة ما لم تُقمع. وإذا نشطت بالكامل، فقد تحول عدداً لا نهائياً من المخلوقات وتخلق جحافل كابوسية من المسوخ اللحمية.\n\n{PAWN_gender ? يعتقد : تعتقد} {PAWN_nameDef} أنه قد يكون من الممكن إغلاق المسلة بأمان، لكن ذلك يتطلب دراسة أكبر بكثير.\n\nيمكنك الآن استفزاز المسلة الملتوية عمداً لإثارة استجابة منها.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>
   <!-- EN: Obelisk study complete -->
   <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>اكتملت دراسة المسلة</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>
   <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} investigation of the twisted obelisk. {PAWN_pronoun} has discovered a method for safely deactivating the obelisk using shards of archotechnology.\n\nYou can no longer study the obelisk after deactivating it. -->
-  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>أكمل {PAWN_nameDef} فحصـ{PAWN_possessive} للمسلة الملتوية. اكتشف {PAWN_pronoun} طريقة لتعطيل المسلة بأمان باستخدام شظايا تكنولوجيا آركوتيكية.\n\nلا يمكنك دراسة المسلة بعد تعطيلها.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_gender ? أكمل : أكملت} {PAWN_nameDef} فحصـ{PAWN_possessive} للمسلة الملتوية. {PAWN_gender ? اكتشف : اكتشفت} {PAWN_pronoun} طريقة لتعطيل المسلة بأمان باستخدام شظايا تكنولوجيا آركوتيكية.\n\nلا يمكنك دراسة المسلة بعد تعطيلها.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>
   <!-- EN: Induce rapid cellular growth in a person causing them to grow a tentacle or fleshmass organ. -->
   <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateDescString>حفّز نمواً خلوياً سريعاً في شخص ما يدفعه إلى إنبات مجس أو عضو من الكتلة اللحمية.</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateDescString>
   <!-- EN: Mutate... -->
@@ -127,7 +127,7 @@
   <!-- EN: Trigger mutation -->
   <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.jobString>تفعيل الطفرة</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.jobString>
   <!-- EN: {PAWN_nameDef} has successfully triggered obelisk mutation. -->
-  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCompletedString>نجح {PAWN_nameDef} في تفعيل طفرة المسلة.</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCompletedString>
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCompletedString>{PAWN_gender ? نجح : نجحت} {PAWN_nameDef} في تفعيل طفرة المسلة.</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCompletedString>
   <!-- EN: The twisted obelisk is ready to use again. -->
   <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>المسلة الملتوية جاهزة للاستخدام مجدداً.</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
   <!-- EN: Mutation cooldown -->
@@ -145,6 +145,6 @@
   <!-- EN: Deactivate obelisk -->
   <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.jobString>تعطيل المسلة</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.jobString>
   <!-- EN: {PAWN_nameDef} has successfully deactivated the obelisk. -->
-  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.messageCompletedString>نجح {PAWN_nameDef} في تعطيل المسلة.</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.messageCompletedString>
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.messageCompletedString>{PAWN_gender ? نجح : نجحت} {PAWN_nameDef} في تعطيل المسلة.</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.messageCompletedString>
   
 </LanguageData>

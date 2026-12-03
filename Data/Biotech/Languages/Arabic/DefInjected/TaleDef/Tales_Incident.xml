@@ -26,8 +26,8 @@
     <li>circumstance_phrase->دون أثر للحياة في الأفق</li>
     <li>circumstance_phrase->بانتظار انقشاع الضباب الدخاني الحمضي</li>
     <li>circumstance_phrase->مشاهدة الحيوانات وهي تفر</li>
-    <li>desc_sentence->[PAWN_nameDef] يختبئ بالقرب من [TerrainFeature]، محدقاً بنظرة ذات طابع [AdjectiveAngsty].</li>
-    <li>desc_sentence->[PAWN_nameDef] يرقب المشهد وقد لفّ قطعة قماش حول وجهـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يختبئ : تختبئ} بالقرب من [TerrainFeature]، {PAWN_gender ? محدقاً : محدقةً} بنظرة ذات طابع [AdjectiveAngsty].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرقب : ترقب} المشهد وقد {PAWN_gender ? لفّ : لفّت} قطعة قماش حول وجهـ[PAWN_possessive].</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal] ميتة ملقاة على الأرض.</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal] محتضرة ملقاة على الأرض.</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal] مختنقة ملقاة على الأرض.</li>

@@ -2,7 +2,7 @@
 <LanguageData>
   
   <!-- EN: revered bloodfeeder -->
-  <Bloodfeeder_ReveredBloodfeeder.stages.revered_bloodfeeder.label>متغذٍ على الدم مُبجَّل</Bloodfeeder_ReveredBloodfeeder.stages.revered_bloodfeeder.label>
+  <Bloodfeeder_ReveredBloodfeeder.stages.revered_bloodfeeder.label>{PAWN_gender ? متغذٍ على الدم مُبجَّل : متغذية على الدم مُبجَّلة}</Bloodfeeder_ReveredBloodfeeder.stages.revered_bloodfeeder.label>
   <!-- EN: Let them worship me. Feeding upon them places them below me, as animals are below humans. -->
   <Bloodfeeder_ReveredBloodfeeder.stages.revered_bloodfeeder.description>فليعبدوني. إن التغذي عليهم يضعهم دوني، كما تقع الحيوانات دون البشر.</Bloodfeeder_ReveredBloodfeeder.stages.revered_bloodfeeder.description>
   
