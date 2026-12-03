@@ -164,8 +164,8 @@
   -->
   <GravshipWreckage.questDescriptionRules.rulesStrings>
     <li>questDescription(askerIsNull==true)->اعترضت منارة استغاثة من سفينة جاذبية متحطمة. يحتوي الحطام على تقنية جاذبية قيّمة. كن حذراً - فهو محروس بميكانويدات معادية.</li>
-    <li>questDescription(asker_factionLeader==true)->[asker_faction_leaderTitle] [asker_nameFull] من [asker_faction_name] أطلعك على موقع سفينة جاذبية متحطمة. فقد سمع [asker_pronoun] بدراستك لتقنية نواة الجاذبية، وظن أنك قد تهتم بانتشال ما تبقى من تقنية الجاذبية. ويحذرك [asker_nameDef] من أن موقع التحطم محروس بميكانويدات معادية.</li>
-    <li>questDescription(asker_royalInCurrentFaction==true)->[asker_nameFull]، [asker_royalTitleInCurrentFaction] من [asker_faction_name]، يطالبك بتدمير عدد من الميكانويدات المزعجة التي تضايق مستوطنة قريبة. وتحرس هذه الميكانويدات حطام سفينة جاذبية. وإذا دمرتها، فسيسمح لك [asker_nameDef] بالاحتفاظ بأي تقنية جاذبية تتمكن من انتشالها.</li>
+    <li>questDescription(asker_factionLeader==true)->[asker_faction_leaderTitle] [asker_nameFull] من [asker_faction_name] {asker_gender ? أطلعك : أطلعتك} على موقع سفينة جاذبية متحطمة. فقد {asker_gender ? سمع : سمعت} [asker_pronoun] بدراستك لتقنية نواة الجاذبية، {asker_gender ? وظن : وظنت} أنك قد تهتم بانتشال ما تبقى من تقنية الجاذبية. {asker_gender ? ويحذرك : وتحذرك} [asker_nameDef] من أن موقع التحطم محروس بميكانويدات معادية.</li>
+    <li>questDescription(asker_royalInCurrentFaction==true)->[asker_nameFull]، [asker_royalTitleInCurrentFaction] من [asker_faction_name]، {asker_gender ? يطالبك : تطالبك} بتدمير عدد من الميكانويدات المزعجة التي تضايق مستوطنة قريبة. وتحرس هذه الميكانويدات حطام سفينة جاذبية. وإذا دمرتها، {asker_gender ? فسيسمح : فستسمح} لك [asker_nameDef] بالاحتفاظ بأي تقنية جاذبية تتمكن من انتشالها.</li>
  </GravshipWreckage.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->Gravship wreckage</li>

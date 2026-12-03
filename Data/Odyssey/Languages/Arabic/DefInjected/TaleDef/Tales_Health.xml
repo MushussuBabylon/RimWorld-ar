@@ -29,23 +29,23 @@
   <VacuumExposureRevealed.rulePack.rulesStrings>
     <li>tale_noun->تعرض [PAWN_nameDef] للفراغ القاسي</li>
     <li>tale_noun->معاناة [PAWN_nameDef] من التعرض للفراغ</li>
-    <li>image->[PAWN_nameFull] يطفو مبتعداً عن سفينة [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينجرف عبر الفضاء [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينجرف بين النجوم [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يترنح خارجاً من غرفة معادلة الضغط [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يطفو : تطفو} {PAWN_gender ? مبتعداً : مبتعدةً} عن سفينة [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينجرف : تنجرف} عبر الفضاء [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينجرف : تنجرف} بين النجوم [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يترنح : تترنح} {PAWN_gender ? خارجاً : خارجةً} من غرفة معادلة الضغط [circumstance_group]</li>
     <li>circumstance_phrase->بينما يتحول وجهـ[PAWN_possessive] ببطء إلى اللون الأزرق</li>
     <li>circumstance_phrase->بينما يبدأ لعابـ[PAWN_possessive] بالغليان</li>
     <li>circumstance_phrase->بينما يبدأ جسمـ[PAWN_possessive] بالانتفاخ</li>
     <li>circumstance_phrase->بينما يبدأ جلد[PAWN_possessive] بالتجمد</li>
     <li>circumstance_phrase->بينما يصرخ بصمت</li>
-    <li>circumstance_phrase->ويبدأ بفقدان الوعي</li>
-    <li>circumstance_phrase->ويلهث بحثاً عن الهواء</li>
+    <li>circumstance_phrase->{PAWN_gender ? ويبدأ : وتبدأ} بفقدان الوعي</li>
+    <li>circumstance_phrase->{PAWN_gender ? ويلهث : وتلهث} بحثاً عن الهواء</li>
     <li>desc_sentence->تغدو عينا [PAWN_nameDef] زجاجيتين.</li>
     <li>desc_sentence->ظلام لا نهاية له يحيط بالموضوع.</li>
     <li>desc_sentence->يبدو المشهد وكأنه يحدث في الفضاء.</li>
     <li>desc_sentence->تحت خوذة محطمة عيون بلا حياة.</li>
     <li>desc_sentence->[Quantity_adjphrase] نجوم ملتوية تحيط بالصورة.</li>
-    <li>desc_sentence->[PAWN_nameDef] يرتدي بدلة فراغ ممزقة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرتدي : ترتدي} بدلة فراغ ممزقة.</li>
     <li>desc_sentence->كويكب [Color] يلوح ضخماً خلف الصورة.</li>
     <li>desc_sentence->خلف الصورة كوكب [Color] كبير.</li>
  </VacuumExposureRevealed.rulePack.rulesStrings>

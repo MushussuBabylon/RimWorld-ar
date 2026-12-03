@@ -11,7 +11,7 @@
   <!-- EN: Unlocked. -->
   <AncientBlastDoor.comps.CompHackable.hackedInspectString>مفتوح.</AncientBlastDoor.comps.CompHackable.hackedInspectString>
   <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
-  <AncientBlastDoor.comps.CompHackable.hackedMessage>انتهى {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</AncientBlastDoor.comps.CompHackable.hackedMessage>
+  <AncientBlastDoor.comps.CompHackable.hackedMessage>{HACKER_gender ? انتهى : انتهت} {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</AncientBlastDoor.comps.CompHackable.hackedMessage>
   <!-- EN: Hack to open. -->
   <AncientBlastDoor.comps.CompHackable.notHackedInspectString>اخترق للفتح.</AncientBlastDoor.comps.CompHackable.notHackedInspectString>
   
@@ -45,7 +45,7 @@
   <!-- EN: You've obtained a gravcore from the ancient reactor.\n\nThe reactor is shutting down and the toxic fallout is already beginning to clear. -->
   <AncientGravReactor.comps.CompHackable.hackedLetterText>حصلت على نواة جاذبية من المفاعل القديم.\n\nيتوقف المفاعل عن العمل، وقد بدأ التساقط السام بالانقشاع بالفعل.</AncientGravReactor.comps.CompHackable.hackedLetterText>
   <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_definite}. -->
-  <AncientGravReactor.comps.CompHackable.hackedMessage>انتهى {HACKER_labelShort} من اختراق {SUBJECT_definite}.</AncientGravReactor.comps.CompHackable.hackedMessage>
+  <AncientGravReactor.comps.CompHackable.hackedMessage>{HACKER_gender ? انتهى : انتهت} {HACKER_labelShort} من اختراق {SUBJECT_definite}.</AncientGravReactor.comps.CompHackable.hackedMessage>
   <!-- EN: Hack to obtain gravcore. -->
   <AncientGravReactor.comps.CompHackable.notHackedInspectString>اخترق للحصول على نواة الجاذبية.</AncientGravReactor.comps.CompHackable.notHackedInspectString>
   <!-- EN: Ancient reactor -->
@@ -58,7 +58,7 @@
   <!-- EN: The entrance to a long-abandoned subterranean facility. Hack it to open the hatch. -->
   <AncientHatch.description>مدخل إلى منشأة تحت الأرض مهجورة منذ فترة طويلة. اخترقه لفتح الفتحة.</AncientHatch.description>
   <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
-  <AncientHatch.comps.CompHackable.hackedMessage>انتهى {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</AncientHatch.comps.CompHackable.hackedMessage>
+  <AncientHatch.comps.CompHackable.hackedMessage>{HACKER_gender ? انتهى : انتهت} {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</AncientHatch.comps.CompHackable.hackedMessage>
   <!-- EN: Hack to open. -->
   <AncientHatch.comps.CompHackable.notHackedInspectString>اخترق للفتح.</AncientHatch.comps.CompHackable.notHackedInspectString>
   
@@ -79,17 +79,17 @@
   <!-- EN: Blast door opened -->
   <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedLabel>فُتح الباب الانفجاري</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedLabel>
   <!-- EN: {HACKER_nameDef} used the ancient security terminal to open a blast door. -->
-  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedText>استخدم {HACKER_nameDef} المحطة الأمنية القديمة لفتح باب انفجاري.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedText>
+  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedText>{HACKER_gender ? استخدم : استخدمت} {HACKER_nameDef} المحطة الأمنية القديمة لفتح باب انفجاري.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedText>
   <!-- EN: Turret disabled -->
   <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledLabel>عُطّل البرج</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledLabel>
   <!-- EN: {HACKER_nameDef} used the ancient security terminal to disable a turret. -->
-  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledText>استخدم {HACKER_nameDef} المحطة الأمنية القديمة لتعطيل برج.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledText>
+  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledText>{HACKER_gender ? استخدم : استخدمت} {HACKER_nameDef} المحطة الأمنية القديمة لتعطيل برج.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledText>
   <!-- EN: Turret reprogrammed -->
   <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedLabel>أُعيدت برمجة البرج</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedLabel>
   <!-- EN: {HACKER_nameDef} used the ancient security terminal to reprogram a turret. The turret will now only target hostiles. -->
-  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedText>استخدم {HACKER_nameDef} المحطة الأمنية القديمة لإعادة برمجة برج. سيستهدف البرج الآن الأعداء فقط.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedText>
+  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedText>{HACKER_gender ? استخدم : استخدمت} {HACKER_nameDef} المحطة الأمنية القديمة لإعادة برمجة برج. سيستهدف البرج الآن المعادين فقط.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedText>
   <!-- EN: {HACKER_nameDef} couldn't find any security systems using the ancient security terminal. -->
-  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.messageNoValidTarget>لم يتمكن {HACKER_nameDef} من العثور على أي أنظمة أمنية باستخدام المحطة الأمنية القديمة.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.messageNoValidTarget>
+  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.messageNoValidTarget>{HACKER_gender ? لم يتمكن : لم تتمكن} {HACKER_nameDef} من العثور على أي أنظمة أمنية باستخدام المحطة الأمنية القديمة.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.messageNoValidTarget>
   
   <!-- EN: ancient terraformer -->
   <AncientTerraformer.label>مُشكّل بيئي قديم</AncientTerraformer.label>
@@ -114,7 +114,7 @@
   <!-- EN: Hacked. -->
   <AncientUplink.comps.CompHackable.hackedInspectString>مخترق.</AncientUplink.comps.CompHackable.hackedInspectString>
   <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
-  <AncientUplink.comps.CompHackable.hackedMessage>انتهى {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</AncientUplink.comps.CompHackable.hackedMessage>
+  <AncientUplink.comps.CompHackable.hackedMessage>{HACKER_gender ? انتهى : انتهت} {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</AncientUplink.comps.CompHackable.hackedMessage>
   <!-- EN: Hack for information. -->
   <AncientUplink.comps.CompHackable.notHackedInspectString>اخترق للحصول على معلومات.</AncientUplink.comps.CompHackable.notHackedInspectString>
   
@@ -155,7 +155,7 @@
   <!-- EN: locust cocoon -->
   <CocoonLocust.label>شرنقة جراد</CocoonLocust.label>
   <!-- EN: A stasis cocoon containing a locust.\n\nWhen conditions are inhospitable, insects sometimes form stasis cocoons and burrow underground. These cocoons keep insects safe from fire, extreme temperatures, and other threats for years.\n\nPollutants can stimulate cocoons and cause them to resurface, and strong pollutants can attract cocoons from great distances.\n\nCocoons do nothing if they are not disturbed. If a cocoon is disturbed or destroyed, the insect within will awaken and attack, triggering other nearby cocoons in the process. -->
-  <CocoonLocust.description>شرنقة سبات تحتوي على جرادة.\n\nعندما تكون الظروف غير ملائمة، تشكل الحشرات أحياناً شرانق سبات وتحفر تحت الأرض. تحمي هذه الشرانق الحشرات من النار ودرجات الحرارة القصوى والتهديدات الأخرى لسنوات.\n\nيمكن للملوثات تحفيز الشرانق وجعلها تظهر على السطح، ويمكن للملوثات القوية جذب الشرانق من مسافات بعيدة.\n\nلا تفعل الشرانق شيئاً ما لم تُزعج. وإذا أُزعجت شرنقة أو دُمّرت، ستستيقظ الحشرة بداخلها وتهاجم، موقظةً في أثناء ذلك الشرانق الأخرى القريبة.</CocoonLocust.description>
+  <CocoonLocust.description>شرنقة سبات تحتوي على جرادة.\n\nعندما تكون الظروف غير ملائمة، تشكل الحشرات أحياناً شرانق سبات وتحفر تحت الأرض. تحمي هذه الشرانق الحشرات من النار ودرجات الحرارة الشديدة والتهديدات الأخرى لسنوات.\n\nيمكن للملوثات تحفيز الشرانق وجعلها تظهر على السطح، ويمكن للملوثات القوية جذب الشرانق من مسافات بعيدة.\n\nلا تفعل الشرانق شيئاً ما لم تُزعج. وإذا أُزعجت شرنقة أو دُمّرت، ستستيقظ الحشرة بداخلها وتهاجم، موقظةً في أثناء ذلك الشرانق الأخرى القريبة.</CocoonLocust.description>
   
   <!-- EN: egg sac -->
   <EggSac.label>كيس بيض</EggSac.label>
@@ -216,7 +216,7 @@
   <!-- EN: Deactivated. -->
   <MechStabilizer.comps.CompHackable.hackedInspectString>معطل.</MechStabilizer.comps.CompHackable.hackedInspectString>
   <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
-  <MechStabilizer.comps.CompHackable.hackedMessage>انتهى {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</MechStabilizer.comps.CompHackable.hackedMessage>
+  <MechStabilizer.comps.CompHackable.hackedMessage>{HACKER_gender ? انتهى : انتهت} {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</MechStabilizer.comps.CompHackable.hackedMessage>
   <!-- EN: Hack to disable stabilizer. -->
   <MechStabilizer.comps.CompHackable.notHackedInspectString>اخترق لتعطيل المثبت.</MechStabilizer.comps.CompHackable.notHackedInspectString>
   

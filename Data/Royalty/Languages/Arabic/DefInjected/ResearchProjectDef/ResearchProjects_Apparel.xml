@@ -14,7 +14,7 @@
   -->
   <CataphractArmor.generalRules.rulesStrings>
     <li>subject->درع كاتافراكت</li>
-    <li>subject_story->طور لأول مرة درعـ[ANYPAWN_possessive] المعادل للكاتافراكت كوسيلة لاستكشاف البراكين النشطة</li>
+    <li>subject_story->{ANYPAWN_gender ? طور : طورت} لأول مرة درعـ[ANYPAWN_possessive] المعادل للكاتافراكت كوسيلة لاستكشاف البراكين النشطة</li>
     <li>subject_story->تم تكليفه بإنتاج أطقم دروع كاتافراكت مخصصة لوحدات الاقتحام الإمبراطورية</li>
     <li>subject_story->قاتل إلى جانب المتمردين ودرس درع كاتافراكت تم أسره</li>
     <li>subject_gerund->صنع درع كاتافراكت</li>

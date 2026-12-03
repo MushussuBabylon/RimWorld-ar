@@ -8,6 +8,7 @@
   
   <!-- EN: killed fish -->
   <SlaughteredFish_Know_Disapproved.stages.killed_fish.label>قتل السمك</SlaughteredFish_Know_Disapproved.stages.killed_fish.label>
+  <SlaughteredFish_Know_Disapproved.stages.killed_fish.labelSocial>{OTHERPAWN_gender ? قتل : قتلت} السمك</SlaughteredFish_Know_Disapproved.stages.killed_fish.labelSocial>
   
   <!-- EN: fish slaughtered -->
   <SlaughteredFish_Know_Disapproved_Mood.stages.fish_slaughtered.label>ذبح السمك</SlaughteredFish_Know_Disapproved_Mood.stages.fish_slaughtered.label>
@@ -16,6 +17,7 @@
   
   <!-- EN: killed fish -->
   <SlaughteredFish_Know_Prohibited.stages.killed_fish.label>قتل السمك</SlaughteredFish_Know_Prohibited.stages.killed_fish.label>
+  <SlaughteredFish_Know_Prohibited.stages.killed_fish.labelSocial>{OTHERPAWN_gender ? قتل : قتلت} السمك</SlaughteredFish_Know_Prohibited.stages.killed_fish.labelSocial>
   
   <!-- EN: fish slaughtered -->
   <SlaughteredFish_Know_Prohibited_Mood.stages.fish_slaughtered.label>ذبح السمك</SlaughteredFish_Know_Prohibited_Mood.stages.fish_slaughtered.label>
@@ -23,7 +25,7 @@
   <SlaughteredFish_Know_Prohibited_Mood.stages.fish_slaughtered.description>أحدهم يقتل السمك! إخواننا وأخواتنا الزلقون يموتون.</SlaughteredFish_Know_Prohibited_Mood.stages.fish_slaughtered.description>
   
   <!-- EN: fished recently -->
-  <SlaughteredFish_Sacred.stages.fished_recently.label>اصطاد السمك مؤخراً</SlaughteredFish_Sacred.stages.fished_recently.label>
+  <SlaughteredFish_Sacred.stages.fished_recently.label>{PAWN_gender ? اصطاد : اصطادت} السمك مؤخراً</SlaughteredFish_Sacred.stages.fished_recently.label>
   <!-- EN: Fishing puts me on the right path - at least for a little while. -->
   <SlaughteredFish_Sacred.stages.fished_recently.description>صيد السمك يضعني على الطريق الصحيح - على الأقل لفترة قصيرة.</SlaughteredFish_Sacred.stages.fished_recently.description>
   
