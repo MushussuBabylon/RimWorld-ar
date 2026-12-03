@@ -25,7 +25,7 @@
   <!-- EN: Reusable {HEDIFF_label} available -->
   <MechlinkImplant.comps.HediffComp_LetterOnDeath.letterLabel>{HEDIFF_label} متاحة لإعادة الاستخدام</MechlinkImplant.comps.HediffComp_LetterOnDeath.letterLabel>
   <!-- EN: {PAWN} has died with a {HEDIFF_label} installed. This can be removed and installed by someone else. -->
-  <MechlinkImplant.comps.HediffComp_LetterOnDeath.letterText>مات {PAWN} وهو مزوّد بـ{HEDIFF_label}. يمكن إزالة هذه الزرعة وتركيبها لدى شخص آخر.</MechlinkImplant.comps.HediffComp_LetterOnDeath.letterText>
+  <MechlinkImplant.comps.HediffComp_LetterOnDeath.letterText>{PAWN_gender ? مات : ماتت} {PAWN} {PAWN_gender ? وهو مزوّد : وهي مزوّدة} بـ{HEDIFF_label}. يمكن إزالة هذه الزرعة وتركيبها لدى شخص آخر.</MechlinkImplant.comps.HediffComp_LetterOnDeath.letterText>
   <!-- EN: A bionic implant that allows direct control of mechanoids. Can only be removed after death. -->
   <MechlinkImplant.descriptionShort>زرعة إلكترونية حيوية تتيح التحكم المباشر في الميكانويدات. لا يمكن إزالتها إلا بعد الموت.</MechlinkImplant.descriptionShort>
   

@@ -15,12 +15,12 @@
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s listen attentively.</li>
   -->
   <AttendedConcert.rulePack.rulesStrings>
-    <li>tale_noun->[ATTENDER_nameDef] يحضر حفلة [ORGANIZER_nameDef]</li>
-    <li>tale_noun->[ATTENDER_nameDef] يستمع إلى أداء [ORGANIZER_nameDef]</li>
-    <li>image->[ATTENDER_nameFull] يستمع بهدوء، [circumstance_group]</li>
-    <li>image->[ATTENDER_nameFull] يستمتع بأداء [ORGANIZER_nameFull] [circumstance_group]</li>
-    <li>image->[ATTENDER_nameFull] يتمايل مع الموسيقى [circumstance_group]</li>
-    <li>image->[ATTENDER_nameFull] مستغرق في الصوت [circumstance_group]</li>
+    <li>tale_noun->[ATTENDER_nameDef] {ATTENDER_gender ? يحضر : تحضر} حفلة [ORGANIZER_nameDef]</li>
+    <li>tale_noun->[ATTENDER_nameDef] {ATTENDER_gender ? يستمع : تستمع} إلى أداء [ORGANIZER_nameDef]</li>
+    <li>image->[ATTENDER_nameFull] {ATTENDER_gender ? يستمع : تستمع} بهدوء، [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] {ATTENDER_gender ? يستمتع : تستمتع} بأداء [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] {ATTENDER_gender ? يتمايل : تتمايل} مع الموسيقى [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] {ATTENDER_gender ? مستغرق : مستغرقة} في الصوت [circumstance_group]</li>
     <li>circumstance_phrase->بينما يصفق</li>
     <li>desc_sentence->[Quantity_adjphrase] [PersonJob] يرقصون.</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal] يستمعون بانتباه.</li>
@@ -39,11 +39,11 @@
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s listen nearby.</li>
   -->
   <HeldConcert.rulePack.rulesStrings>
-    <li>tale_noun->[ORGANIZER_nameDef] يؤدي حفلة موسيقية</li>
-    <li>image->[ORGANIZER_nameFull] يعزف أغنيته المميزة [circumstance_group]</li>
-    <li>image->[ORGANIZER_nameFull] يدعو الجمهور للغناء معه</li>
-    <li>image->[ORGANIZER_nameFull] يعزف أغنية ملهمة</li>
-    <li>image->[ORGANIZER_nameFull] يؤدي مقطوعة صعبة [circumstance_group]</li>
+    <li>tale_noun->[ORGANIZER_nameDef] {ORGANIZER_gender ? يؤدي : تؤدي} حفلة موسيقية</li>
+    <li>image->[ORGANIZER_nameFull] {ORGANIZER_gender ? يعزف أغنيته : تعزف أغنيتها} المميزة [circumstance_group]</li>
+    <li>image->[ORGANIZER_nameFull] {ORGANIZER_gender ? يدعو الجمهور للغناء معه : تدعو الجمهور للغناء معها}</li>
+    <li>image->[ORGANIZER_nameFull] {ORGANIZER_gender ? يعزف : تعزف} أغنية ملهمة</li>
+    <li>image->[ORGANIZER_nameFull] {ORGANIZER_gender ? يؤدي : تؤدي} مقطوعة صعبة [circumstance_group]</li>
     <li>circumstance_phrase->بتعبير مكثف</li>
     <li>desc_sentence->[Quantity_adjphrase] [PersonJob] يستمعون بالقرب.</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal] يستمعون بالقرب.</li>

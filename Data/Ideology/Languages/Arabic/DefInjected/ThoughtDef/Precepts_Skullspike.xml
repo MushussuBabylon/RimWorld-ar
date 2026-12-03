@@ -14,7 +14,7 @@
   <!-- EN: skullspikes -->
   <Skullspike_Desired.stages.skullspikes-2.label>خوازيق جماجم</Skullspike_Desired.stages.skullspikes-2.label>
   <!-- EN: Surrounded by the dead grin of spiked skulls, nobody could doubt our power!  -->
-  <Skullspike_Desired.stages.skullspikes-2.description>محاطاً بالابتسامة الميتة لجماجم على خوازيق، لا أحد يستطيع الشك في قوتنا!</Skullspike_Desired.stages.skullspikes-2.description>
+  <Skullspike_Desired.stages.skullspikes-2.description>{PAWN_gender ? محاطاً : محاطةً} بالابتسامة الميتة لجماجم على خوازيق، لا أحد يستطيع الشك في قوتنا!</Skullspike_Desired.stages.skullspikes-2.description>
   
   <!-- EN: skullspikes -->
   <Skullspike_Disapproved.stages.skullspikes-0.label>خوازيق جماجم</Skullspike_Disapproved.stages.skullspikes-0.label>
@@ -27,6 +27,6 @@
   <!-- EN: skullspikes -->
   <Skullspike_Disapproved.stages.skullspikes-2.label>خوازيق جماجم</Skullspike_Disapproved.stages.skullspikes-2.label>
   <!-- EN: Why am I surrounded by a forest of heads on spikes? This is horrific. -->
-  <Skullspike_Disapproved.stages.skullspikes-2.description>لماذا أنا محاط بغابة من الرؤوس على الخوازيق؟ هذا مريع.</Skullspike_Disapproved.stages.skullspikes-2.description>
+  <Skullspike_Disapproved.stages.skullspikes-2.description>لماذا أنا {PAWN_gender ? محاط : محاطة} بغابة من الرؤوس على الخوازيق؟ هذا مريع.</Skullspike_Disapproved.stages.skullspikes-2.description>
   
 </LanguageData>

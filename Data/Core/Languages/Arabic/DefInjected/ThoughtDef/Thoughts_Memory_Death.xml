@@ -63,7 +63,7 @@
   <!-- EN: innocent prisoner died -->
   <KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.label>مات سجين بريء</KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.label>
   <!-- EN: One of our prisoners died despite being harmless. We should be able to take care of our prisoners. If we wanted them dead, we could have at least conducted an orderly execution rather than permit that barbarism. -->
-  <KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>توفي أحد سجناءنا رغم أنه غير مؤذٍ. يجب أن نكون قادرين على رعاية سجناءنا. إذا أردناهم موتى، كان بإمكاننا على الأقل إجراء إعدام منظم بدلاً من السماح بتلك الهمجية.</KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>
+  <KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>{OTHERPAWN_gender ? توفي أحد سجنائنا رغم أنه غير مؤذٍ : توفيت إحدى سجيناتنا رغم أنها غير مؤذية}. يجب أن نكون قادرين على رعاية سجنائنا. إذا أردناهم موتى، كان بإمكاننا على الأقل إجراء إعدام منظم بدلاً من السماح بتلك الهمجية.</KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>
   
   <!-- Here and below: Thought_Memory, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN} -->
   <!-- EN: my aunt {0} died -->
@@ -77,9 +77,9 @@
   <MyBrotherDied.stages.my_brother_died.description>مات أخي. لحمي ودمي...</MyBrotherDied.stages.my_brother_died.description>
   
   <!-- EN: my cousin {0} died -->
-  <MyCousinDied.stages.my_cousin_died.label>مات ابن عمي {0}</MyCousinDied.stages.my_cousin_died.label>
+  <MyCousinDied.stages.my_cousin_died.label>{1_gender ? مات ابن عمي : ماتت ابنة عمي} {0}</MyCousinDied.stages.my_cousin_died.label>
   <!-- EN: My cousin died. My own flesh and blood... -->
-  <MyCousinDied.stages.my_cousin_died.description>مات ابن عمي. لحمي ودمي...</MyCousinDied.stages.my_cousin_died.description>
+  <MyCousinDied.stages.my_cousin_died.description>{OTHERPAWN_gender ? مات ابن عمي : ماتت ابنة عمي}. لحمي ودمي...</MyCousinDied.stages.my_cousin_died.description>
   
   <!-- EN: my daughter {0} died -->
   <MyDaughterDied.stages.my_daughter_died.label>ماتت ابنتي {0}</MyDaughterDied.stages.my_daughter_died.label>
@@ -102,34 +102,34 @@
   <MyFianceeDied.stages.my_fiance_died.description>ماتت خطيبتي. يا لها من امرأة... مستقبلي قد ضاع.</MyFianceeDied.stages.my_fiance_died.description>
   
   <!-- EN: my grandchild {0} died -->
-  <MyGrandchildDied.stages.my_grandchild_died.label>مات حفيدي {0}</MyGrandchildDied.stages.my_grandchild_died.label>
+  <MyGrandchildDied.stages.my_grandchild_died.label>{1_gender ? مات حفيدي : ماتت حفيدتي} {0}</MyGrandchildDied.stages.my_grandchild_died.label>
   <!-- EN: My grandchild died. My own flesh and blood... -->
-  <MyGrandchildDied.stages.my_grandchild_died.description>مات حفيدي. لحمي ودمي...</MyGrandchildDied.stages.my_grandchild_died.description>
+  <MyGrandchildDied.stages.my_grandchild_died.description>{OTHERPAWN_gender ? مات حفيدي : ماتت حفيدتي}. لحمي ودمي...</MyGrandchildDied.stages.my_grandchild_died.description>
   
   <!-- EN: my grandparent {0} died -->
-  <MyGrandparentDied.stages.my_grandparent_died.label>مات جدي/جدتي {0}</MyGrandparentDied.stages.my_grandparent_died.label>
+  <MyGrandparentDied.stages.my_grandparent_died.label>{1_gender ? مات جدي : ماتت جدتي} {0}</MyGrandparentDied.stages.my_grandparent_died.label>
   <!-- EN: My grandparent died. -->
-  <MyGrandparentDied.stages.my_grandparent_died.description>مات جدي/جدتي.</MyGrandparentDied.stages.my_grandparent_died.description>
+  <MyGrandparentDied.stages.my_grandparent_died.description>{OTHERPAWN_gender ? مات جدي : ماتت جدتي}.</MyGrandparentDied.stages.my_grandparent_died.description>
   
   <!-- EN: my half-sibling {0} died -->
-  <MyHalfSiblingDied.stages.my_halfsibling_died.label>مات أخي غير الشقيق {0}</MyHalfSiblingDied.stages.my_halfsibling_died.label>
+  <MyHalfSiblingDied.stages.my_halfsibling_died.label>{1_gender ? مات أخي غير الشقيق : ماتت أختي غير الشقيقة} {0}</MyHalfSiblingDied.stages.my_halfsibling_died.label>
   <!-- EN: My half-sibling died. My own flesh and blood... -->
-  <MyHalfSiblingDied.stages.my_halfsibling_died.description>مات أخي غير الشقيق. لحمي ودمي...</MyHalfSiblingDied.stages.my_halfsibling_died.description>
+  <MyHalfSiblingDied.stages.my_halfsibling_died.description>{OTHERPAWN_gender ? مات أخي غير الشقيق : ماتت أختي غير الشقيقة}. لحمي ودمي...</MyHalfSiblingDied.stages.my_halfsibling_died.description>
   
   <!-- EN: my husband {0} died -->
   <MyHusbandDied.stages.my_husband_died.label>مات زوجي {0}</MyHusbandDied.stages.my_husband_died.label>
   <!-- EN: My husband is dead. I am alone. -->
-  <MyHusbandDied.stages.my_husband_died.description>زوجي ميت. أنا وحيدة.</MyHusbandDied.stages.my_husband_died.description>
+  <MyHusbandDied.stages.my_husband_died.description>زوجي ميت. أنا {PAWN_gender ? وحيد : وحيدة}.</MyHusbandDied.stages.my_husband_died.description>
   
   <!-- EN: my kin {0} died -->
-  <MyKinDied.stages.my_kin_died.label>مات قريبي {0}</MyKinDied.stages.my_kin_died.label>
+  <MyKinDied.stages.my_kin_died.label>{1_gender ? مات قريبي : ماتت قريبتي} {0}</MyKinDied.stages.my_kin_died.label>
   <!-- EN: My kin died. -->
-  <MyKinDied.stages.my_kin_died.description>مات قريبي.</MyKinDied.stages.my_kin_died.description>
+  <MyKinDied.stages.my_kin_died.description>{OTHERPAWN_gender ? مات قريبي : ماتت قريبتي}.</MyKinDied.stages.my_kin_died.description>
   
   <!-- EN: my lover {0} died -->
-  <MyLoverDied.stages.my_lover_died.label>مات حبيبي {0}</MyLoverDied.stages.my_lover_died.label>
+  <MyLoverDied.stages.my_lover_died.label>{1_gender ? مات حبيبي : ماتت حبيبتي} {0}</MyLoverDied.stages.my_lover_died.label>
   <!-- EN: My lover died. I am so alone. -->
-  <MyLoverDied.stages.my_lover_died.description>مات حبيبي. أنا وحيدة جداً.</MyLoverDied.stages.my_lover_died.description>
+  <MyLoverDied.stages.my_lover_died.description>{OTHERPAWN_gender ? مات حبيبي : ماتت حبيبتي}. أنا {PAWN_gender ? وحيد : وحيدة} جداً.</MyLoverDied.stages.my_lover_died.description>
   
   <!-- EN: my mother {0} died -->
   <MyMotherDied.stages.my_mother_died.label>ماتت أمي {0}</MyMotherDied.stages.my_mother_died.label>
@@ -164,16 +164,16 @@
   <!-- EN: my wife {0} died -->
   <MyWifeDied.stages.my_wife_died.label>ماتت زوجتي {0}</MyWifeDied.stages.my_wife_died.label>
   <!-- EN: My wife is dead. I am alone. -->
-  <MyWifeDied.stages.my_wife_died.description>زوجتي ميتة. أنا وحيد.</MyWifeDied.stages.my_wife_died.description>
+  <MyWifeDied.stages.my_wife_died.description>زوجتي ميتة. أنا {PAWN_gender ? وحيد : وحيدة}.</MyWifeDied.stages.my_wife_died.description>
   
   <!-- EN: my rival {0} died -->
-  <PawnWithBadOpinionDied.stages.my_rival_died.label>مات منافسي {0}</PawnWithBadOpinionDied.stages.my_rival_died.label>
+  <PawnWithBadOpinionDied.stages.my_rival_died.label>{1_gender ? مات منافسي : ماتت منافستي} {0}</PawnWithBadOpinionDied.stages.my_rival_died.label>
   <!-- EN: Serves them right. At least there's some justice in this world. -->
-  <PawnWithBadOpinionDied.stages.my_rival_died.description>يستحق ذلك. على الأقل هناك بعض العدالة في هذا العالم.</PawnWithBadOpinionDied.stages.my_rival_died.description>
+  <PawnWithBadOpinionDied.stages.my_rival_died.description>{OTHERPAWN_gender ? يستحق : تستحق} ذلك. على الأقل هناك بعض العدالة في هذا العالم.</PawnWithBadOpinionDied.stages.my_rival_died.description>
   
   <!-- EN: my friend {0} died -->
-  <PawnWithGoodOpinionDied.stages.my_friend_died.label>مات صديقي {0}</PawnWithGoodOpinionDied.stages.my_friend_died.label>
+  <PawnWithGoodOpinionDied.stages.my_friend_died.label>{1_gender ? مات صديقي : ماتت صديقتي} {0}</PawnWithGoodOpinionDied.stages.my_friend_died.label>
   <!-- EN: Such a wonderful person, gone forever. The universe gets darker every day. -->
-  <PawnWithGoodOpinionDied.stages.my_friend_died.description>يا له من شخص رائع، رحل إلى الأبد. الكون يصبح أكثر ظلمة كل يوم.</PawnWithGoodOpinionDied.stages.my_friend_died.description>
+  <PawnWithGoodOpinionDied.stages.my_friend_died.description>{OTHERPAWN_gender ? يا له من شخص رائع، رحل : يا لها من امرأة رائعة، رحلت} إلى الأبد. الكون يصبح أكثر ظلمة كل يوم.</PawnWithGoodOpinionDied.stages.my_friend_died.description>
   
 </LanguageData>

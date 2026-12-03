@@ -15,10 +15,10 @@
   -->
   <SecurityDoor.generalRules.rulesStrings>
     <li>subject->باب أمني</li>
-    <li>subject_story->عمل كطائرة أمنية مسيّرة في منشأة أبحاث مغلقة</li>
-    <li>subject_story->صمم أجهزة أمنية لتاجر نجمي</li>
-    <li>subject_story->بحث في علم المواد لصالح شركة مرتزقة</li>
-    <li>subject_story->عمل في حديقة حيوان في العالم اللامع</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} كطائرة أمنية مسيّرة في منشأة أبحاث مغلقة</li>
+    <li>subject_story->{ANYPAWN_gender ? صمم : صممت} أجهزة أمنية لتاجر نجمي</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في علم المواد لصالح شركة مرتزقة</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في حديقة حيوان في العالم اللامع</li>
     <li>subject_gerund->بناء أبواب أمنية</li>
  </SecurityDoor.generalRules.rulesStrings>
   
@@ -36,10 +36,10 @@
   -->
   <TurretPack.generalRules.rulesStrings>
     <li>subject->أبراج قابلة للنشر</li>
-    <li>subject_story->دافع عن قلعة في عالم متوحش من هجوم</li>
-    <li>subject_story->شغّل مدفعاً خلفياً على سفينة إنزال إمبراطورية</li>
-    <li>subject_story->بحث في التقنية العسكرية القابلة للنشر</li>
-    <li>subject_story->قاتل في معارك الخنادق في حرب [worldname]</li>
+    <li>subject_story->{ANYPAWN_gender ? دافع : دافعت} عن قلعة في عالم متوحش من هجوم</li>
+    <li>subject_story->{ANYPAWN_gender ? شغّل : شغّلت} مدفعاً خلفياً على سفينة إنزال إمبراطورية</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في التقنية العسكرية القابلة للنشر</li>
+    <li>subject_story->{ANYPAWN_gender ? قاتل : قاتلت} في معارك الخنادق في حرب [worldname]</li>
     <li>subject_gerund->صنع أبراج مدفعية قابلة للنشر</li>
  </TurretPack.generalRules.rulesStrings>
   

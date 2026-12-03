@@ -16,11 +16,11 @@
   <!-- EN: {PRECEPT} needs an associated ritual. -->
   <MessageBuildingMissingRitual>{PRECEPT} يحتاج إلى طقس مرتبط.</MessageBuildingMissingRitual>
   <!-- EN: {0_labelShort} refuses to do this because of {0_possessive} ideoligion. -->
-  <MessagePawnUnwillingToDoDueToIdeo>{0_labelShort} يرفض فعل هذا بسبب عقيدتـ{0_possessive}.</MessagePawnUnwillingToDoDueToIdeo>
+  <MessagePawnUnwillingToDoDueToIdeo>{0_labelShort} {0_gender ? يرفض : ترفض} فعل هذا بسبب عقيدتـ{0_possessive}.</MessagePawnUnwillingToDoDueToIdeo>
   <!-- EN: {INITIATOR_nameDef} tried to convert {RECIPIENT_nameDef} to {INITIATOR_possessive} ideoligion. {RECIPIENT_nameDef}'s certainty has fallen from {CERTAINTYBEFORE} to {CERTAINTYAFTER}. {RECIPIENT_pronoun} resents the conversion attempt. -->
-  <MessageFailedConvertIdeoAttempt>حاول {INITIATOR_nameDef} تحويل {RECIPIENT_nameDef} إلى عقيدتـ{INITIATOR_possessive}. انخفض يقين {RECIPIENT_nameDef} من {CERTAINTYBEFORE} إلى {CERTAINTYAFTER}. {RECIPIENT_pronoun} يستاء من محاولة التحويل.</MessageFailedConvertIdeoAttempt>
+  <MessageFailedConvertIdeoAttempt>{INITIATOR_gender ? حاول : حاولت} {INITIATOR_nameDef} تحويل {RECIPIENT_nameDef} إلى عقيدتـ{INITIATOR_possessive}. انخفض يقين {RECIPIENT_nameDef} من {CERTAINTYBEFORE} إلى {CERTAINTYAFTER}. {RECIPIENT_pronoun} {RECIPIENT_gender ? يستاء : تستاء} من محاولة التحويل.</MessageFailedConvertIdeoAttempt>
   <!-- EN: {PAWN1_nameDef} tried to convert {PAWN2_nameDef} to {PAWN1_possessive} ideoligion. This led to a social fight! -->
-  <MessageFailedConvertIdeoAttemptSocialFight>حاول {PAWN1_nameDef} تحويل {PAWN2_nameDef} إلى عقيدتـ{PAWN1_possessive}. أدى هذا إلى شجار اجتماعي!</MessageFailedConvertIdeoAttemptSocialFight>
+  <MessageFailedConvertIdeoAttemptSocialFight>{PAWN1_gender ? حاول : حاولت} {PAWN1_nameDef} تحويل {PAWN2_nameDef} إلى عقيدتـ{PAWN1_possessive}. أدى هذا إلى شجار اجتماعي!</MessageFailedConvertIdeoAttemptSocialFight>
   <!-- EN: You must choose at least {0} memes. -->
   <MessageNotEnoughMemes>يجب أن تختار {0} من المبادئ على الأقل.</MessageNotEnoughMemes>
   <!-- EN: You can't choose more than {0} memes. -->
@@ -41,9 +41,9 @@
   <MessageNeedAtLeastOneParticipantOfIdeo>تحتاج إلى مشارك {0} واحد على الأقل.</MessageNeedAtLeastOneParticipantOfIdeo>
   
   <!-- EN: {0_labelShort} now holds the role of {1}. -->
-  <MessageRoleAssigned>{0_labelShort} يحمل الآن دور {1}.</MessageRoleAssigned>
+  <MessageRoleAssigned>{0_labelShort} {0_gender ? يحمل : تحمل} الآن دور {1}.</MessageRoleAssigned>
   <!-- EN: Since {0_labelShort} became a prisoner, {0_pronoun} no longer can hold the role of {1}. -->
-  <MessageRoleUnassignedPrisoner>بعد أن أصبح {0_labelShort} سجيناً، لم يعد {0_pronoun} قادراً على شغل دور {1}.</MessageRoleUnassignedPrisoner>
+  <MessageRoleUnassignedPrisoner>بعد أن {0_gender ? أصبح : أصبحت} {0_labelShort} {0_gender ? سجيناً : سجينة}، لم {0_gender ? يعد : تعد} {0_pronoun} {0_gender ? قادراً : قادرة} على شغل دور {1}.</MessageRoleUnassignedPrisoner>
   <!-- EN: Warning: {0} will be upset if a tree is cut. -->
   <MessageWarningPlayerDesignatedTreeChopped>تحذير: سينزعج {0} إذا قُطعت شجرة.</MessageWarningPlayerDesignatedTreeChopped>
   <!-- EN: Warning: {0} will be upset if mining occurs. -->
@@ -53,11 +53,11 @@
 
   <!-- Slave interactions -->
   <!-- EN: {0_nameDef} has been emancipated by {1_nameDef}. -->
-  <MessageSlaveEmancipated>حرّر {1_nameDef} {0_nameDef}.</MessageSlaveEmancipated>
+  <MessageSlaveEmancipated>{1_gender ? حرّر : حرّرت} {1_nameDef} {0_nameDef}.</MessageSlaveEmancipated>
   <!-- EN: {0_nameDef} has been enslaved by {1_nameDef}. -->
-  <MessagePrisonerEnslaved>استعبد {1_nameDef} {0_nameDef}.</MessagePrisonerEnslaved>
+  <MessagePrisonerEnslaved>{1_gender ? استعبد : استعبدت} {1_nameDef} {0_nameDef}.</MessagePrisonerEnslaved>
   <!-- EN: Prisoner {1_nameDef}'s will has been broken by {0_nameDef}. -->
-  <MessagePrisonerWillBroken>كسر {0_nameDef} إرادة السجين {1_nameDef}.</MessagePrisonerWillBroken>
+  <MessagePrisonerWillBroken>{0_gender ? كسر : كسرت} {0_nameDef} إرادة {1_gender ? السجين : السجينة} {1_nameDef}.</MessagePrisonerWillBroken>
   <!-- EN: Enslavement will follow. -->
   <MessagePrisonerWillBroken_RecruitAttempsWillBegin>سيتبع ذلك الاستعباد.</MessagePrisonerWillBroken_RecruitAttempsWillBegin>
 
@@ -83,13 +83,13 @@
   <!-- EN: {0} have accepted the requested items and are leaving. -->
   <MessageBeggarsLeavingWithItemsPlural>قبل {0} العناصر المطلوبة وهم يغادرون.</MessageBeggarsLeavingWithItemsPlural>
   <!-- EN: {0_nameDef} died without any treatment. -->
-  <MessageWandererLeftToDie>مات {0_nameDef} دون أي علاج.</MessageWandererLeftToDie>
+  <MessageWandererLeftToDie>{0_gender ? مات : ماتت} {0_nameDef} دون أي علاج.</MessageWandererLeftToDie>
   <!-- EN: {0_nameDef} was left to die. -->
-  <MessageWandererLeftBehind>تُرك {0_nameDef} ليموت.</MessageWandererLeftBehind>
+  <MessageWandererLeftBehind>{0_gender ? تُرك : تُركت} {0_nameDef} {0_gender ? ليموت : لتموت}.</MessageWandererLeftBehind>
   <!-- EN: {0_nameDef} was recruited. -->
-  <MessageWandererRecruited>جُنِّد {0_nameDef}.</MessageWandererRecruited>
+  <MessageWandererRecruited>{0_gender ? جُنِّد : جُنِّدت} {0_nameDef}.</MessageWandererRecruited>
   <!-- EN: {0_nameDef} left healthy. -->
-  <MessageWandererLeftHealthy>غادر {0_nameDef} بصحة جيدة.</MessageWandererLeftHealthy>
+  <MessageWandererLeftHealthy>{0_gender ? غادر : غادرت} {0_nameDef} بصحة جيدة.</MessageWandererLeftHealthy>
   <!-- EN: {0} has been failed. -->
   <MessageCharityQuestEndedFailed>فشلت المهمة {0}.</MessageCharityQuestEndedFailed>
   <!-- EN: {0} has been successfully completed. -->

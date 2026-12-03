@@ -4,14 +4,14 @@
   <!-- EN: Bioferrite generator -->
   <BioferriteGenerator.stages.Bioferrite_generator.label>مولد البايوفيرايت</BioferriteGenerator.stages.Bioferrite_generator.label>
   <!-- EN: The buzz of that blasted machine will make me mad. It's like nails on a chalkboard. -->
-  <BioferriteGenerator.stages.Bioferrite_generator.description>طنين تلك الآلة اللعينة سيجعلني مجنوناً. إنه مثل أظافر على سبورة.</BioferriteGenerator.stages.Bioferrite_generator.description>
+  <BioferriteGenerator.stages.Bioferrite_generator.description>طنين تلك الآلة اللعينة سيجعلني {PAWN_gender ? مجنوناً : مجنونةً}. إنه مثل أظافر على سبورة.</BioferriteGenerator.stages.Bioferrite_generator.description>
   
   <!-- EN: blood rage -->
   <BloodRage.stages.blood_rage-0.label>غضب الدم</BloodRage.stages.blood_rage-0.label>
   <!-- EN: blood rage -->
   <BloodRage.stages.blood_rage-1.label>غضب الدم</BloodRage.stages.blood_rage-1.label>
   <!-- EN: I'm really angry. I feel like I could hit someone. -->
-  <BloodRage.stages.blood_rage-1.description>أنا غاضب حقاً. أشعر أنني قد أضرب أحداً.</BloodRage.stages.blood_rage-1.description>
+  <BloodRage.stages.blood_rage-1.description>أنا {PAWN_gender ? غاضب : غاضبة} حقاً. أشعر أنني قد أضرب أحداً.</BloodRage.stages.blood_rage-1.description>
   <!-- EN: blood rage -->
   <BloodRage.stages.blood_rage-2.label>غضب الدم</BloodRage.stages.blood_rage-2.label>
   <!-- EN: I want to hurt something. I want to hurt something so much. -->
@@ -68,7 +68,7 @@
   <!-- EN: death refusal -->
   <DeathRefusalSickness.stages.death_refusal.label>رفض الموت</DeathRefusalSickness.stages.death_refusal.label>
   <!-- EN: I was dead... I died. It was cold and terrifying. -->
-  <DeathRefusalSickness.stages.death_refusal.description>كنت ميتاً... لقد مت. كان الجو بارداً ومرعباً.</DeathRefusalSickness.stages.death_refusal.description>
+  <DeathRefusalSickness.stages.death_refusal.description>كنت {PAWN_gender ? ميتاً : ميتةً}... لقد مت. كان الجو بارداً ومرعباً.</DeathRefusalSickness.stages.death_refusal.description>
   
   <!-- EN: my cube sculpture destroyed -->
   <DestroyedCubeSculpture.stages.my_cube_sculpture_destroyed.label>تحطمت منحوتة المكعب الخاصة بي</DestroyedCubeSculpture.stages.my_cube_sculpture_destroyed.label>
@@ -126,9 +126,9 @@
   <HateChantDrone.stages.extreme_hate_chanting.description>غضب في رأسي تمزيق قاتل للجلد يستحقونه الرعب الأسود للمحيط عميق...</HateChantDrone.stages.extreme_hate_chanting.description>
   
   <!-- EN: imprisoned with entity -->
-  <ImprisonedWithEntity.stages.imprisoned_with_entity.label>مسجون مع كيان</ImprisonedWithEntity.stages.imprisoned_with_entity.label>
+  <ImprisonedWithEntity.stages.imprisoned_with_entity.label>{PAWN_gender ? مسجون : مسجونة} مع كيان</ImprisonedWithEntity.stages.imprisoned_with_entity.label>
   <!-- EN: I'm trapped in here with that twisted thing! -->
-  <ImprisonedWithEntity.stages.imprisoned_with_entity.description>أنا محاصر هنا مع ذلك الشيء الملتوي!</ImprisonedWithEntity.stages.imprisoned_with_entity.description>
+  <ImprisonedWithEntity.stages.imprisoned_with_entity.description>أنا {PAWN_gender ? محاصر : محاصرة} هنا مع ذلك الشيء الملتوي!</ImprisonedWithEntity.stages.imprisoned_with_entity.description>
   
   <!-- EN: Joyous presence -->
   <JoyousPresence.stages.Joyous_presence.label>حضور مبتهج</JoyousPresence.stages.Joyous_presence.label>
@@ -178,7 +178,7 @@
   <!-- EN: unnatural darkness -->
   <UnnaturalDarkness.stages.unnatural_darkness.label>ظلام غير طبيعي</UnnaturalDarkness.stages.unnatural_darkness.label>
   <!-- EN: I am suffocated under a blanket of darkness. -->
-  <UnnaturalDarkness.stages.unnatural_darkness.description>أنا مختنق تحت غطاء من الظلام.</UnnaturalDarkness.stages.unnatural_darkness.description>
+  <UnnaturalDarkness.stages.unnatural_darkness.description>أنا {PAWN_gender ? مختنق : مختنقة} تحت غطاء من الظلام.</UnnaturalDarkness.stages.unnatural_darkness.description>
   <!-- EN: unnatural sky -->
   <UnnaturalDarkness.stages.unnatural_sky.label>سماء غير طبيعية</UnnaturalDarkness.stages.unnatural_sky.label>
   <!-- EN: The truth finally comes and swallows this false world. -->
@@ -206,14 +206,14 @@
   <!-- EN: dread leather {0} (+1) -->
   <WearingDreadLeather.stages.dread_leather_1.label>جلد الرعب {0} (+1)</WearingDreadLeather.stages.dread_leather_1.label>
   <!-- EN: Two dread leather items. These make me uncomfortable. -->
-  <WearingDreadLeather.stages.dread_leather_1.description>قطعتان من جلد الرعب. تجعلاني غير مرتاح.</WearingDreadLeather.stages.dread_leather_1.description>
+  <WearingDreadLeather.stages.dread_leather_1.description>عنصران من جلد الرعب. يجعلانني {PAWN_gender ? غير مرتاح : غير مرتاحة}.</WearingDreadLeather.stages.dread_leather_1.description>
   <!-- EN: dread leather {0} (+2) -->
   <WearingDreadLeather.stages.dread_leather_2.label>جلد الرعب {0} (+2)</WearingDreadLeather.stages.dread_leather_2.label>
   <!-- EN: These three dread leather items make me squirm. They smell awful. -->
-  <WearingDreadLeather.stages.dread_leather_2.description>ثلاث قطع من جلد الرعب تجعلني أتلوى. رائحتها فظيعة.</WearingDreadLeather.stages.dread_leather_2.description>
+  <WearingDreadLeather.stages.dread_leather_2.description>ثلاثة عناصر من جلد الرعب تجعلني أتلوى. رائحتها فظيعة.</WearingDreadLeather.stages.dread_leather_2.description>
   <!-- EN: dread leather {0} etc -->
   <WearingDreadLeather.stages.dread_leather_etc.label>جلد الرعب {0} إلخ</WearingDreadLeather.stages.dread_leather_etc.label>
   <!-- EN: I'm covered in this horrible stuff. -->
-  <WearingDreadLeather.stages.dread_leather_etc.description>أنا مغطى بهذه الأشياء الفظيعة.</WearingDreadLeather.stages.dread_leather_etc.description>
+  <WearingDreadLeather.stages.dread_leather_etc.description>أنا {PAWN_gender ? مغطى : مغطاة} بهذه الأشياء الفظيعة.</WearingDreadLeather.stages.dread_leather_etc.description>
   
 </LanguageData>

@@ -181,18 +181,18 @@
     <li>lodgersPossessive(lodgerCount>=2)->هم</li>
     <li>lodgersSingularOrPluralDef(lodgerCount==1)->[asker_nameDef]</li>
     <li>lodgersSingularOrPluralDef(lodgerCount>=2)->الـ[lodgersLabelPlural]</li>
-    <li>questDescription->[approachInfo] [claimInfo] [asker_nameDef] يتوسل إليك السماح له بالبقاء في [map_definite] لمدة [questDurationTicks_duration] ليتمكن [lodgersPronoun] من الراحة وإعادة التجمع.\n\nفي المقابل، [lodgersPronoun] [offer] العمل والقتال مجاناً خلال تلك الفترة.\n\n[joinInfo] قد يكافئك [lodgersPronoun] أيضاً لاحقاً لمساعدتـ[lodgersObjective] - لكن لا سبيل لمعرفة نوايا[lodgersPossessive] الحقيقية.\n\n[travelerInfo] ليسوا جزءاً من أي فصيل. إذا رغبت، يمكنك اختيار قتلـ[lodgersObjective] أو اعتقالـ[lodgersObjective] أو بيعـ[lodgersObjective] أو حصاد الأعضاء منـ[lodgersObjective]، دون عواقب دبلوماسية.</li>
+    <li>questDescription->[approachInfo] [claimInfo] [asker_nameDef] {asker_gender ? يتوسل : تتوسل} إليك السماح {asker_gender ? له : لها} بالبقاء في [map_definite] لمدة [questDurationTicks_duration] ليتمكن [lodgersPronoun] من الراحة وإعادة التجمع.\n\nفي المقابل، [lodgersPronoun] [offer] العمل والقتال مجاناً خلال تلك الفترة.\n\n[joinInfo] قد يكافئك [lodgersPronoun] أيضاً لاحقاً لمساعدتـ[lodgersObjective] - لكن لا سبيل لمعرفة نوايا[lodgersPossessive] الحقيقية.\n\n[travelerInfo] ليسوا جزءاً من أي فصيل. إذا رغبت، يمكنك اختيار قتلـ[lodgersObjective] أو اعتقالـ[lodgersObjective] أو بيعـ[lodgersObjective] أو حصاد الأعضاء منـ[lodgersObjective]، دون عواقب دبلوماسية.</li>
     <li>approachInfo(lodgerCount==1)->يقترب [faction_pawnSingular] يائس يدعى [asker_nameDef].</li>
     <li>approachInfo(lodgerCount==2)->يقترب [asker_nameDef] و[faction_pawnSingular] آخر يائس.</li>
-    <li>approachInfo(lodgerCount==2,childCount==1,priority=1)->يقترب [asker_nameDef] ومعه طفل.</li>
+    <li>approachInfo(lodgerCount==2,childCount==1,priority=1)->{asker_gender ? يقترب : تقترب} [asker_nameDef] {asker_gender ? ومعه : ومعها} طفل.</li>
     <li>approachInfo(lodgerCount>=3)->يقترب [lodgerCount] من [faction_pawnsPlural] اليائسين. قائدهم يدعى [asker_nameDef].</li>
     <li>approachInfo(lodgerCount>=3,childCount==1,priority=1)->يقترب [lodgerCount] من [faction_pawnsPlural] اليائسين بينهم طفل. قائدهم يدعى [asker_nameDef].</li>
     <li>approachInfo(lodgerCount>=3,childCount>=2,priority=1)->يقترب [lodgerCount] من [faction_pawnsPlural] اليائسين بينهم بعض الأطفال. قائدهم يدعى [asker_nameDef].</li>
-    <li>approachInfo(lodgerCount>=3,allButOneChildren==true,priority=2)->تقترب مجموعة من [lodgerCount] من [faction_pawnsPlural] اليائسين تتكون من [asker_nameDef] و[lodgersCountMinusOne] من الأطفال أخذهم [asker_pronoun] تحت جناحـ[asker_possessive].</li>
-    <li>claimInfo(lodgerCount==1)->يدّعي [asker_nameDef] أنه فقد منزلـ[asker_possessive] في هجوم وقع مؤخراً.</li>
-    <li>claimInfo(lodgerCount==1)->يدّعي [asker_nameDef] أنه استيقظ من السبات العميق وحيداً بلا أصدقاء.</li>
-    <li>claimInfo(lodgerCount==1)->يدّعي [asker_nameDef] أنه طُرد من منزلـ[asker_possessive] على يد حبيب سابق انتقامي.</li>
-    <li>claimInfo(lodgerCount==1)->يدّعي [asker_nameDef] أنه نُفي بعد جدال مع زعيم قرية.</li>
+    <li>approachInfo(lodgerCount>=3,allButOneChildren==true,priority=2)->تقترب مجموعة من [lodgerCount] من [faction_pawnsPlural] اليائسين تتكون من [asker_nameDef] و[lodgersCountMinusOne] من الأطفال {asker_gender ? أخذهم : أخذتهم} [asker_pronoun] تحت جناحـ[asker_possessive].</li>
+    <li>claimInfo(lodgerCount==1)->{asker_gender ? يدّعي : تدّعي} [asker_nameDef] {asker_gender ? أنه فقد : أنها فقدت} منزلـ[asker_possessive] في هجوم وقع مؤخراً.</li>
+    <li>claimInfo(lodgerCount==1)->{asker_gender ? يدّعي : تدّعي} [asker_nameDef] {asker_gender ? أنه استيقظ : أنها استيقظت} من السبات العميق {asker_gender ? وحيداً : وحيدةً} بلا أصدقاء.</li>
+    <li>claimInfo(lodgerCount==1)->{asker_gender ? يدّعي : تدّعي} [asker_nameDef] {asker_gender ? أنه طُرد : أنها طُردت} من منزلـ[asker_possessive] على يد حبيب سابق انتقامي.</li>
+    <li>claimInfo(lodgerCount==1)->{asker_gender ? يدّعي : تدّعي} [asker_nameDef] {asker_gender ? أنه نُفي : أنها نُفيت} بعد جدال مع زعيم قرية.</li>
     <li>claimInfo(lodgerCount>=2)->يدّعون أنهم فقدوا منزلهم في هجوم وقع مؤخراً.</li>
     <li>claimInfo(lodgerCount>=2)->يدّعون أنهم هربوا من عملية حصاد أعضاء.</li>
     <li>claimInfo(lodgerCount>=2)->يقولون إنهم هربوا من قافلة عبيد.</li>
@@ -200,7 +200,7 @@
     <li>claimInfo(lodgerCount>=2)->يقولون إن عاصفة برق خاطفة عظيمة أحرقت منزلهم.</li>
     <li>claimInfo(lodgerCount>=2)->يقولون إن قافلتهم تعرضت لكمين وسُلب كل شيء.</li>
     <li>claimInfo(lodgerCount>=2)->يقولون إنهم نُفوا من بلدتهم بسبب خلافات أخلاقية.</li>
-    <li>joinInfo(lodgerCount==1)->إذا جعلتـ[asker_objective] سعيداً، فقد يعرض [asker_pronoun] الانضمام إليك.</li>
+    <li>joinInfo(lodgerCount==1)->إذا جعلتـ[asker_objective] {asker_gender ? سعيداً : سعيدةً}، فقد {asker_gender ? يعرض : تعرض} [asker_pronoun] الانضمام إليك.</li>
     <li>joinInfo(lodgerCount>=2)->إذا جعلتهم سعداء، فقد يعرض بعضهم الانضمام إليك.</li>
     <li>travelerInfo(lodgerCount==1)->هذا [faction_pawnSingular] ليس</li>
     <li>travelerInfo(lodgerCount>=2)->هؤلاء [faction_pawnsPlural] ليسوا</li>
@@ -291,11 +291,11 @@
     <li>lodgersLabelSingularOrPlural(lodgerCount==1)->[lodgersLabel]</li>
     <li>lodgersLabelSingularOrPlural(lodgerCount>=2)->[lodgersLabelPlural]</li>
     <li>betrayalOfferRewardLetterLabel->مكافأة الخيانة: [factionOpponent_nameDef]</li>
-    <li>betrayalOfferRewardLetterText->[factionOpponent_nameDef] وعدك بمكافأة إذا قتلت [asker_nameDef] [otherMembers]. سمع [factionOpponent_pronoun] أنباء بأن هذا قد تم، ويرسل لك التالي عبر كبسولة إسقاط (القيمة الإجمالية [betrayalRewardMarketValue_money]):\n\n[betrayalRewards].\n\n[questOver]</li>
+    <li>betrayalOfferRewardLetterText->[factionOpponent_nameDef] {factionOpponent_gender ? وعدك : وعدتك} بمكافأة إذا قتلت [asker_nameDef] [otherMembers]. {factionOpponent_gender ? سمع : سمعت} [factionOpponent_pronoun] أنباء بأن هذا قد تم، ويرسل لك التالي عبر كبسولة إسقاط (القيمة الإجمالية [betrayalRewardMarketValue_money]):\n\n[betrayalRewards].\n\n[questOver]</li>
     <li>betrayalOfferFailedBecauseRecruitedLetterLabel->مكافأة الخيانة سُحبت</li>
-    <li>betrayalOfferFailedBecauseRecruitedLetterText->[factionOpponent_nameDef] علم أن جميع الأعضاء الباقين على قيد الحياة من [faction_name] قد انضموا إلى فصيلك! أراد [factionOpponent_nameDef] أن يموت جميع أعضاء [faction_name] ولذلك سحب عرضـ[factionOpponent_possessive].</li>
+    <li>betrayalOfferFailedBecauseRecruitedLetterText->[factionOpponent_nameDef] {factionOpponent_gender ? علم : علمت} أن جميع الأعضاء الباقين على قيد الحياة من [faction_name] قد انضموا إلى فصيلك! {factionOpponent_gender ? أراد : أرادت} [factionOpponent_nameDef] أن يموت جميع أعضاء [faction_name] ولذلك {factionOpponent_gender ? سحب : سحبت} عرضـ[factionOpponent_possessive].</li>
     <li>betrayalOfferFailedLetterLabel->مكافأة الخيانة سُحبت</li>
-    <li>betrayalOfferFailedLetterText->[factionOpponent_nameDef] علم أن أحد أعضاء [faction_name] لم يعد موجوداً في [map_definite]. أراد [factionOpponent_nameDef] أن يموت جميع أعضاء [faction_name] ولذلك سحب عرضـ[factionOpponent_possessive].</li>
+    <li>betrayalOfferFailedLetterText->[factionOpponent_nameDef] {factionOpponent_gender ? علم : علمت} أن أحد أعضاء [faction_name] لم يعد موجوداً في [map_definite]. {factionOpponent_gender ? أراد : أرادت} [factionOpponent_nameDef] أن يموت جميع أعضاء [faction_name] ولذلك {factionOpponent_gender ? سحب : سحبت} عرضـ[factionOpponent_possessive].</li>
     <li>otherLodgers(lodgerCount==1)-></li>
     <li>otherLodgers(lodgerCount==2)->وآخر [lodgersLabel]</li>
     <li>otherLodgers(lodgerCount>=3)->وعدة [lodgersLabelPlural]</li>
@@ -326,7 +326,7 @@
     <li>areIs(lodgerCount>=2)->are</li>
   -->
   <RefugeeBetrayal.questDescriptionRules.rulesStrings>
-    <li>questDescription->[factionOpponent_nameDef]، [factionOpponent_faction_pawnSingular] من [factionOpponent_faction_name]، علم أن [asker_nameDef] [otherLodgers] [areIs] في [map_definite]. [factionOpponent_pronoun] عدو لـ[asker_nameDef] ويريد رؤيتـ[asker_objective] ميتاً.\n\nسيرسل لك [factionOpponent_pronoun] المكافأة التالية إذا قتلت جميع أعضاء [faction_name] (القيمة الإجمالية [betrayalRewardMarketValue_money]):\n\n[betrayalRewards]</li>
+    <li>questDescription->[factionOpponent_nameDef]، [factionOpponent_faction_pawnSingular] من [factionOpponent_faction_name]، علم أن [asker_nameDef] [otherLodgers] [areIs] في [map_definite]. [factionOpponent_pronoun] {factionOpponent_gender ? عدو : عدوة} لـ[asker_nameDef] و{factionOpponent_gender ? يريد : تريد} رؤيتـ[asker_objective] {asker_gender ? ميتاً : ميتةً}.\n\n{factionOpponent_gender ? سيرسل : سترسل} لك [factionOpponent_pronoun] المكافأة التالية إذا قتلت جميع أعضاء [faction_name] (القيمة الإجمالية [betrayalRewardMarketValue_money]):\n\n[betrayalRewards]</li>
     <li>lodgersLabelSingularOrPlural(lodgerCount==1)->[lodgersLabel]</li>
     <li>lodgersLabelSingularOrPlural(lodgerCount>=2)->[lodgersLabelPlural]</li>
     <li>otherLodgers(lodgerCount==1)-></li>
@@ -351,7 +351,7 @@
   -->
   <RefugeeDelayedReward.questContentRules.rulesStrings>
     <li>rewardLetterLabel->مكافأة الضيافة</li>
-    <li>rewardLetterText->قام [rewardGiver_nameDef] بالاتصال بك. قبل [rewardDelayTicks_duration]، ساعدتـ[rewardGiver_objective] في ظروف يائسة.\n\nمنذ ذلك الحين، وقف [rewardGiver_pronoun] على قدميـ[rewardGiver_possessive] مجدداً، ويريد الآن [rewardGiver_pronoun] مكافأتك بشكل لائق على مساعدتك. يرسل لك [rewardGiver_pronoun] التالي عبر كبسولة الإسقاط:\n\n[listOfRewards]</li>
+    <li>rewardLetterText->{rewardGiver_gender ? قام : قامت} [rewardGiver_nameDef] بالاتصال بك. قبل [rewardDelayTicks_duration]، ساعدتـ[rewardGiver_objective] في ظروف يائسة.\n\nمنذ ذلك الحين، {rewardGiver_gender ? وقف : وقفت} [rewardGiver_pronoun] على قدميـ[rewardGiver_possessive] مجدداً، {rewardGiver_gender ? ويريد : وتريد} الآن [rewardGiver_pronoun] مكافأتك بشكل لائق على مساعدتك. {rewardGiver_gender ? يرسل : ترسل} لك [rewardGiver_pronoun] التالي عبر كبسولة الإسقاط:\n\n[listOfRewards]</li>
  </RefugeeDelayedReward.questContentRules.rulesStrings>
 
   <!-- EN:

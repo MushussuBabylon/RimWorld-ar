@@ -49,26 +49,43 @@
   <DisturbingChat.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef] [disturbed] [RECIPIENT_nameDef] [talkingAbout] [subjectDisturbing].</li>
     <li>r_logentry->[INITIATOR_nameDef] [spoke] [darkSpeechAdverb] مع [RECIPIENT_nameDef] عن [subjectDisturbing].</li>
-    <li>spoke->تحدث</li>
-    <li>spoke->تمتم</li>
-    <li>spoke->تلعثم</li>
-    <li>spoke->تذمر</li>
-    <li>spoke->زمجر</li>
-    <li>spoke->غمغم</li>
+    <li>spoke(INITIATOR_gender==Female)->تحدثت</li>
+    <li>spoke(INITIATOR_gender!=Female)->تحدث</li>
+    <li>spoke(INITIATOR_gender==Female)->تمتمت</li>
+    <li>spoke(INITIATOR_gender!=Female)->تمتم</li>
+    <li>spoke(INITIATOR_gender==Female)->تلعثمت</li>
+    <li>spoke(INITIATOR_gender!=Female)->تلعثم</li>
+    <li>spoke(INITIATOR_gender==Female)->تذمرت</li>
+    <li>spoke(INITIATOR_gender!=Female)->تذمر</li>
+    <li>spoke(INITIATOR_gender==Female)->زمجرت</li>
+    <li>spoke(INITIATOR_gender!=Female)->زمجر</li>
+    <li>spoke(INITIATOR_gender==Female)->غمغمت</li>
+    <li>spoke(INITIATOR_gender!=Female)->غمغم</li>
     <li>spoke(p=5)->[rambled]</li>
     <li>subjectDisturbing->[subjectDarkStudy]</li>
     <li>subjectDisturbing->[subjectInsane]</li>
-    <li>disturbed->أزعج</li>
-    <li>disturbed->أرعب</li>
-    <li>disturbed->أخاف</li>
-    <li>disturbed->أغضب</li>
-    <li>disturbed->أقلق</li>
-    <li>disturbed->زعزع</li>
-    <li>disturbed->أربك</li>
-    <li>disturbed->أفزع</li>
-    <li>disturbed->روّع</li>
-    <li>disturbed->كدّر</li>
-    <li>disturbed->صدم</li>
+    <li>disturbed(INITIATOR_gender==Female)->أزعجت</li>
+    <li>disturbed(INITIATOR_gender!=Female)->أزعج</li>
+    <li>disturbed(INITIATOR_gender==Female)->أرعبت</li>
+    <li>disturbed(INITIATOR_gender!=Female)->أرعب</li>
+    <li>disturbed(INITIATOR_gender==Female)->أخافت</li>
+    <li>disturbed(INITIATOR_gender!=Female)->أخاف</li>
+    <li>disturbed(INITIATOR_gender==Female)->أغضبت</li>
+    <li>disturbed(INITIATOR_gender!=Female)->أغضب</li>
+    <li>disturbed(INITIATOR_gender==Female)->أقلقت</li>
+    <li>disturbed(INITIATOR_gender!=Female)->أقلق</li>
+    <li>disturbed(INITIATOR_gender==Female)->زعزعت</li>
+    <li>disturbed(INITIATOR_gender!=Female)->زعزع</li>
+    <li>disturbed(INITIATOR_gender==Female)->أربكت</li>
+    <li>disturbed(INITIATOR_gender!=Female)->أربك</li>
+    <li>disturbed(INITIATOR_gender==Female)->أفزعت</li>
+    <li>disturbed(INITIATOR_gender!=Female)->أفزع</li>
+    <li>disturbed(INITIATOR_gender==Female)->روّعت</li>
+    <li>disturbed(INITIATOR_gender!=Female)->روّع</li>
+    <li>disturbed(INITIATOR_gender==Female)->كدّرت</li>
+    <li>disturbed(INITIATOR_gender!=Female)->كدّر</li>
+    <li>disturbed(INITIATOR_gender==Female)->صدمت</li>
+    <li>disturbed(INITIATOR_gender!=Female)->صدم</li>
     <li>maybeDarkSpeechAdverb-></li>
     <li>maybeDarkSpeechAdverb->[darkSpeechAdverb]</li>
     <li>talkingAbout->بوصف</li>
@@ -134,19 +151,32 @@
     <li>r_logentry->[INITIATOR_nameDef] [askedAbout] [identityTopic].</li>
   -->
   <InterrogateIdentity.logRulesInitiator.rulesStrings>
-    <li>askedAbout->استجوب [RECIPIENT_nameDef] بشأن</li>
-    <li>askedAbout->سأل [RECIPIENT_nameDef] عن</li>
-    <li>askedAbout->ضغط على [RECIPIENT_nameDef] لمعرفة تفاصيل عن</li>
-    <li>askedAbout->استفسر من [RECIPIENT_nameDef] عن</li>
-    <li>askedAbout->استنطق [RECIPIENT_nameDef] بشأن</li>
-    <li>askedAbout->طالب [RECIPIENT_nameDef] بإجابات عن</li>
-    <li>askedAbout->وجّه إلى [RECIPIENT_nameDef] أسئلة ملتوية عن</li>
-    <li>askedAbout->حاول مباغتة [RECIPIENT_nameDef] بأسئلة عن</li>
-    <li>askedAbout->صرخ في وجه [RECIPIENT_nameDef] مطالباً بمعلومات عن</li>
-    <li>askedAbout->أمطر [RECIPIENT_nameDef] باستفسارات عن</li>
-    <li>askedAbout->واجه [RECIPIENT_nameDef] بخصوص</li>
-    <li>askedAbout->ألحّ على [RECIPIENT_nameDef] بشأن</li>
-    <li>askedAbout->استقصى من [RECIPIENT_nameDef] حول موضوع</li>
+    <li>askedAbout(INITIATOR_gender==Female)->استجوبت [RECIPIENT_nameDef] بشأن</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->استجوب [RECIPIENT_nameDef] بشأن</li>
+    <li>askedAbout(INITIATOR_gender==Female)->سألت [RECIPIENT_nameDef] عن</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->سأل [RECIPIENT_nameDef] عن</li>
+    <li>askedAbout(INITIATOR_gender==Female)->ضغطت على [RECIPIENT_nameDef] لمعرفة تفاصيل عن</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->ضغط على [RECIPIENT_nameDef] لمعرفة تفاصيل عن</li>
+    <li>askedAbout(INITIATOR_gender==Female)->استفسرت من [RECIPIENT_nameDef] عن</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->استفسر من [RECIPIENT_nameDef] عن</li>
+    <li>askedAbout(INITIATOR_gender==Female)->استنطقت [RECIPIENT_nameDef] بشأن</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->استنطق [RECIPIENT_nameDef] بشأن</li>
+    <li>askedAbout(INITIATOR_gender==Female)->طالبت [RECIPIENT_nameDef] بإجابات عن</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->طالب [RECIPIENT_nameDef] بإجابات عن</li>
+    <li>askedAbout(INITIATOR_gender==Female)->وجّهت إلى [RECIPIENT_nameDef] أسئلة ملتوية عن</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->وجّه إلى [RECIPIENT_nameDef] أسئلة ملتوية عن</li>
+    <li>askedAbout(INITIATOR_gender==Female)->حاولت مباغتة [RECIPIENT_nameDef] بأسئلة عن</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->حاول مباغتة [RECIPIENT_nameDef] بأسئلة عن</li>
+    <li>askedAbout(INITIATOR_gender==Female)->صرخت في وجه [RECIPIENT_nameDef] مطالبةً بمعلومات عن</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->صرخ في وجه [RECIPIENT_nameDef] مطالباً بمعلومات عن</li>
+    <li>askedAbout(INITIATOR_gender==Female)->أمطرت [RECIPIENT_nameDef] باستفسارات عن</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->أمطر [RECIPIENT_nameDef] باستفسارات عن</li>
+    <li>askedAbout(INITIATOR_gender==Female)->واجهت [RECIPIENT_nameDef] بخصوص</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->واجه [RECIPIENT_nameDef] بخصوص</li>
+    <li>askedAbout(INITIATOR_gender==Female)->ألحّت على [RECIPIENT_nameDef] بشأن</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->ألحّ على [RECIPIENT_nameDef] بشأن</li>
+    <li>askedAbout(INITIATOR_gender==Female)->استقصت من [RECIPIENT_nameDef] حول موضوع</li>
+    <li>askedAbout(INITIATOR_gender!=Female)->استقصى من [RECIPIENT_nameDef] حول موضوع</li>
     <li>identityTopic->عملـ[RECIPIENT_possessive] السابق</li>
     <li>identityTopic->علاقاتـ[RECIPIENT_possessive] السابقة مع فصائل أخرى</li>
     <li>identityTopic->ولادتـ[RECIPIENT_possessive]</li>
@@ -185,11 +215,16 @@
     <li>r_logentry->[INITIATOR_nameDef] taught a lesson on [subjectDarkStudy].</li>
   -->
   <OccultTeaching.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] شرح نظرياتـ[INITIATOR_possessive] حول [subjectDarkStudy] إلى [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] شارك أفكار[INITIATOR_possessive] حول [subjectDarkStudy] مع [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] تحدث عن [subjectDarkStudy].</li>
-    <li>r_logentry->[INITIATOR_nameDef] استعرض موضوع [subjectDarkStudy].</li>
-    <li>r_logentry->[INITIATOR_nameDef] ألقى درساً عن [subjectDarkStudy].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] شرحت نظرياتـ[INITIATOR_possessive] حول [subjectDarkStudy] إلى [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] شرح نظرياتـ[INITIATOR_possessive] حول [subjectDarkStudy] إلى [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] شاركت أفكار[INITIATOR_possessive] حول [subjectDarkStudy] مع [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] شارك أفكار[INITIATOR_possessive] حول [subjectDarkStudy] مع [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] تحدثت عن [subjectDarkStudy].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] تحدث عن [subjectDarkStudy].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] استعرضت موضوع [subjectDarkStudy].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] استعرض موضوع [subjectDarkStudy].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] ألقت درساً عن [subjectDarkStudy].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] ألقى درساً عن [subjectDarkStudy].</li>
  </OccultTeaching.logRulesInitiator.rulesStrings>
   
   <!-- EN: prisoner study -->
@@ -200,9 +235,12 @@
     <li>r_logentry->[RECIPIENT_nameDef] mumbled about [subjectInsane].</li>
   -->
   <PrisonerStudyAnomaly.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] سأل [RECIPIENT_nameDef] عن [subjectDarkStudy].</li>
-    <li>r_logentry->[INITIATOR_nameDef] استفسر عن [subjectDarkStudy].</li>
-    <li>r_logentry->[RECIPIENT_nameDef] تمتم بشأن [subjectInsane].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] سألت [RECIPIENT_nameDef] عن [subjectDarkStudy].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] سأل [RECIPIENT_nameDef] عن [subjectDarkStudy].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] استفسرت عن [subjectDarkStudy].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] استفسر عن [subjectDarkStudy].</li>
+    <li>r_logentry(RECIPIENT_gender==Female)->[RECIPIENT_nameDef] تمتمت بشأن [subjectInsane].</li>
+    <li>r_logentry(RECIPIENT_gender!=Female)->[RECIPIENT_nameDef] تمتم بشأن [subjectInsane].</li>
  </PrisonerStudyAnomaly.logRulesInitiator.rulesStrings>
   
 </LanguageData>

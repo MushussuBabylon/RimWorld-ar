@@ -5,7 +5,7 @@
   <!-- EN: Conversion -->
   <LetterLabelConvertIdeoAttempt_Success>تحويل العقيدة</LetterLabelConvertIdeoAttempt_Success>
   <!-- EN: {INITIATOR_nameDef} has successfully turned {RECIPIENT_nameDef} away from {OLDIDEO_name} and towards {IDEO_name}. -->
-  <LetterConvertIdeoAttempt_Success>نجح {INITIATOR_nameDef} في تحويل {RECIPIENT_nameDef} من {OLDIDEO_name} إلى {IDEO_name}.</LetterConvertIdeoAttempt_Success>
+  <LetterConvertIdeoAttempt_Success>{INITIATOR_gender ? نجح : نجحت} {INITIATOR_nameDef} في تحويل {RECIPIENT_nameDef} من {OLDIDEO_name} إلى {IDEO_name}.</LetterConvertIdeoAttempt_Success>
 
   <!-- Slave rebellion -->
   <!-- EN: Grand slave rebellion -->
@@ -19,7 +19,7 @@
   <!-- EN: Slave rebellion -->
   <LetterLabelSingleSlaveRebellion>تمرد عبد</LetterLabelSingleSlaveRebellion>
   <!-- EN: {0_nameDef} is rebelling! {0_pronoun} will seek weapons and try to eliminate your colonists. -->
-  <LetterSingleSlaveRebellion>يتمرد {0_nameDef}! سيبحث {0_pronoun} عن الأسلحة ويحاول القضاء على مستعمريك.</LetterSingleSlaveRebellion>
+  <LetterSingleSlaveRebellion>{0_gender ? يتمرد : تتمرد} {0_nameDef}! {0_gender ? سيبحث : ستبحث} {0_pronoun} عن الأسلحة {0_gender ? ويحاول : وتحاول} القضاء على مستعمريك.</LetterSingleSlaveRebellion>
 
   <!-- Slave escape -->
   <!-- EN: Grand slave escape -->
@@ -33,7 +33,7 @@
   <!-- EN: Slave escape -->
   <LetterLabelSingleSlaveEscape>هروب عبد</LetterLabelSingleSlaveEscape>
   <!-- EN: {0_nameDef} is attempting to escape! -->
-  <LetterSingleSlaveEscape>يحاول {0_nameDef} الهرب!</LetterSingleSlaveEscape>
+  <LetterSingleSlaveEscape>{0_gender ? يحاول : تحاول} {0_nameDef} الهرب!</LetterSingleSlaveEscape>
 
   <!-- EN: Slaves are more likely to rebel when their suppression level is low. -->
   <SlaveRebellionSuppressionExplanation>يكون العبيد أكثر عرضة للتمرد عندما يكون مستوى القمع لديهم منخفضاً.</SlaveRebellionSuppressionExplanation>
@@ -50,15 +50,15 @@
   <LetterLabelRoleInactiveDesc>انخفض عدد {0}ون في مستعمرتك إلى {1}. لم يعد دور {ROLE_labelDef} نشطاً. سيصبح هذا الدور متاحاً مرة أخرى عندما يصل عدد {0}ون إلى {2}.</LetterLabelRoleInactiveDesc>
 
   <!-- EN: {PAWN_labelShort}'s {ROLE_labelIndef} role lost -->
-  <LetterLabelRoleLost>فقد {PAWN_labelShort} دور {ROLE_labelIndef}</LetterLabelRoleLost>
+  <LetterLabelRoleLost>{PAWN_gender ? فقد : فقدت} {PAWN_labelShort} دور {ROLE_labelIndef}</LetterLabelRoleLost>
   <!-- EN: {PAWN_labelShort} no longer holds the role of {ROLE_labelIndef}. Reason: -->
-  <LetterRoleLostDesc>لم يعد {PAWN_labelShort} يشغل دور {ROLE_labelIndef}. السبب:</LetterRoleLostDesc>
+  <LetterRoleLostDesc>لم {PAWN_gender ? يعد : تعد} {PAWN_labelShort} {PAWN_gender ? يشغل : تشغل} دور {ROLE_labelIndef}. السبب:</LetterRoleLostDesc>
   <!-- EN: {PAWN_pronoun} was unassigned. -->
-  <LetterRoleLostReasonUnassignedDesc>{PAWN_pronoun} لم يعد معيَّناً في هذا الدور.</LetterRoleLostReasonUnassignedDesc>
+  <LetterRoleLostReasonUnassignedDesc>{PAWN_pronoun} لم {PAWN_gender ? يعد : تعد} {PAWN_gender ? معيَّناً : معيَّنة} في هذا الدور.</LetterRoleLostReasonUnassignedDesc>
   <!-- EN: Role became inactive due to low {0} count. -->
   <LetterRoleLostReasonLowBelieversDesc>أصبح الدور غير نشط بسبب انخفاض عدد {0}ون.</LetterRoleLostReasonLowBelieversDesc>
   <!-- EN: {PAWN_labelShort} has lost {PAWN_possessive} position as {ROLE_labelDef} because {PAWN_pronoun} abandoned the {OLDIDEO_name}. -->
-  <LetterRoleLostLetterIdeoChangedPostfix>فقد {PAWN_labelShort} منصبـ{PAWN_possessive} كـ{ROLE_labelDef} بعد أن تخلى {PAWN_pronoun} عن {OLDIDEO_name}.</LetterRoleLostLetterIdeoChangedPostfix>
+  <LetterRoleLostLetterIdeoChangedPostfix>{PAWN_gender ? فقد : فقدت} {PAWN_labelShort} منصبـ{PAWN_possessive} كـ{ROLE_labelDef} بعد أن {PAWN_gender ? تخلى : تخلت} {PAWN_pronoun} عن {OLDIDEO_name}.</LetterRoleLostLetterIdeoChangedPostfix>
   <!-- EN: {0} skipped -->
   <LetterObligationRoleInactive>تخطي {0}</LetterObligationRoleInactive>
   <!-- EN: {0} is the date of the {1}, but since {ROLE_labelDef} role is inactive, the {2}s will skip the {1}. -->
@@ -82,13 +82,13 @@
   <!-- EN: Bond(s) removed -->
   <LetterBondRemoved>إزالة رابط (روابط)</LetterBondRemoved>
   <!-- EN: {PAWN_nameDef} has converted to {IDEO}. Since {IDEO} disapproves of bonding with animals, {PAWN_pronoun} has renounced {PAWN_possessive} bonds with the following animals:\n\n{BONDS} -->
-  <LetterBondRemovedDesc>اعتنق {PAWN_nameDef} {IDEO}. نظراً لأن {IDEO} لا توافق على الارتباط بالحيوانات، فقد تخلى {PAWN_pronoun} عن روابطـ{PAWN_possessive} مع الحيوانات التالية:\n\n{BONDS}</LetterBondRemovedDesc>
+  <LetterBondRemovedDesc>{PAWN_gender ? اعتنق : اعتنقت} {PAWN_nameDef} {IDEO}. نظراً لأن {IDEO} لا توافق على الارتباط بالحيوانات، فقد {PAWN_gender ? تخلى : تخلت} {PAWN_pronoun} عن روابطـ{PAWN_possessive} مع الحيوانات التالية:\n\n{BONDS}</LetterBondRemovedDesc>
 
   <!-- Slave will -->
   <!-- EN: Enslaved -->
   <LetterLabelEnslavementSuccess>نجاح الاستعباد</LetterLabelEnslavementSuccess>
   <!-- EN: {0_nameDef} successfully enslaved {1_nameDef}. -->
-  <LetterEnslavementSuccess>نجح {0_nameDef} في استعباد {1_nameDef}.</LetterEnslavementSuccess>
+  <LetterEnslavementSuccess>{0_gender ? نجح : نجحت} {0_nameDef} في استعباد {1_nameDef}.</LetterEnslavementSuccess>
 
   <!-- Primary ideo changed -->
   <!-- EN: Primary ideoligion changed -->
@@ -106,19 +106,19 @@
 
   <!-- Change ideo mental state -->
   <!-- EN: {PAWN_pronoun} decided that {PAWN_possessive} belief in {OLDIDEO_name} no longer made any sense.\n\n{PAWN_pronoun} now believes in {NEWIDEO_name}. -->
-  <LetterIdeoChangeConverted>قرر {PAWN_pronoun} أن إيمانـ{PAWN_possessive} بـ{OLDIDEO_name} لم يعد منطقياً.\n\nيؤمن {PAWN_pronoun} الآن بـ{NEWIDEO_name}.</LetterIdeoChangeConverted>
+  <LetterIdeoChangeConverted>{PAWN_gender ? قرر : قررت} {PAWN_pronoun} أن إيمانـ{PAWN_possessive} بـ{OLDIDEO_name} لم يعد منطقياً.\n\n{PAWN_gender ? يؤمن : تؤمن} {PAWN_pronoun} الآن بـ{NEWIDEO_name}.</LetterIdeoChangeConverted>
   <!-- EN: {PAWN_nameDef}'s certainty with {PAWN_possessive} belief in {OLDIDEO_name} has been reduced to {NEWCERTAINTY}. -->
   <LetterIdeoChangeNotConverted>انخفض يقين {PAWN_nameDef} في إيمانـ{PAWN_possessive} بـ{OLDIDEO_name} إلى {NEWCERTAINTY}.</LetterIdeoChangeNotConverted>
   <!-- EN: To come to terms with {PAWN_possessive} beliefs, {PAWN_nameDef} is now hiding in {PAWN_possessive} room. -->
-  <LetterIdeoChangedWanderOwnRoom>للتصالح مع معتقداتـ{PAWN_possessive}، يختبئ {PAWN_nameDef} الآن في غرفتـ{PAWN_possessive}.</LetterIdeoChangedWanderOwnRoom>
+  <LetterIdeoChangedWanderOwnRoom>للتصالح مع معتقداتـ{PAWN_possessive}، {PAWN_gender ? يختبئ : تختبئ} {PAWN_nameDef} الآن في غرفتـ{PAWN_possessive}.</LetterIdeoChangedWanderOwnRoom>
   <!-- EN: {PAWN_nameDef} is now wandering in shock while grappling with {PAWN_possessive} beliefs. -->
-  <LetterIdeoChangedSadWander>يتجول {PAWN_nameDef} الآن في حالة صدمة بينما يتصارع مع معتقداتـ{PAWN_possessive}.</LetterIdeoChangedSadWander>
+  <LetterIdeoChangedSadWander>{PAWN_gender ? يتجول : تتجول} {PAWN_nameDef} الآن في حالة صدمة بينما {PAWN_gender ? يتصارع : تتصارع} مع معتقداتـ{PAWN_possessive}.</LetterIdeoChangedSadWander>
 
   <!-- Change ideo divorces -->
   <!-- EN: Divorce -->
   <LetterIdeoChangedDivorce>طلاق</LetterIdeoChangedDivorce>
   <!-- EN: {PAWN_nameDef}'s new beliefs forbid {PAWN_possessive} current number of spouses.\n\n{PAWN_nameDef} has decided to divorce these people:\n{1} -->
-  <LetterIdeoChangedDivorcedPawns>تمنع معتقدات {PAWN_nameDef} الجديدة عدد أزواجـ{PAWN_possessive} الحالي.\n\nقرر {PAWN_nameDef} تطليق هؤلاء الأشخاص:\n{1}</LetterIdeoChangedDivorcedPawns>
+  <LetterIdeoChangedDivorcedPawns>تمنع معتقدات {PAWN_nameDef} الجديدة عدد أزواجـ{PAWN_possessive} الحالي.\n\n{PAWN_gender ? قرر : قررت} {PAWN_nameDef} تطليق هؤلاء الأشخاص:\n{1}</LetterIdeoChangedDivorcedPawns>
 
   <!-- Surprise reinforcement -->
   <!-- EN: Surprise reinforcements! -->
@@ -130,7 +130,7 @@
   <!-- EN: Look change desired -->
   <LetterWantLookChange>رغبة في تغيير المظهر</LetterWantLookChange>
   <!-- EN: {PAWN_nameDef} wishes to change {PAWN_possessive} look, as it no longer matches what {PAWN_pronoun} believes.\n\n{PAWN_pronoun} will automatically use an available styling station and choose a look. If you want to customize {PAWN_possessive} look, select {PAWN_objective} and right-click the styling station. -->
-  <LetterWantLookChangeDesc>يرغب {PAWN_nameDef} في تغيير مظهر{PAWN_possessive}، لأنه لم يعد يتطابق مع ما يعتقده {PAWN_pronoun}.\n\nسيستخدم {PAWN_pronoun} محطة التصفيف المتاحة تلقائياً ويختار مظهراً. إذا كنت تريد تخصيص مظهر{PAWN_possessive}، فحدد{PAWN_objective} وانقر بزر الماوس الأيمن على محطة التصفيف.</LetterWantLookChangeDesc>
+  <LetterWantLookChangeDesc>{PAWN_gender ? يرغب : ترغب} {PAWN_nameDef} في تغيير مظهر{PAWN_possessive}، لأنه لم يعد يتطابق مع ما {PAWN_gender ? يعتقده : تعتقده} {PAWN_pronoun}.\n\n{PAWN_gender ? سيستخدم : ستستخدم} {PAWN_pronoun} محطة التصفيف المتاحة تلقائياً {PAWN_gender ? ويختار : وتختار} مظهراً. إذا كنت تريد تخصيص مظهر{PAWN_possessive}، فحدد{PAWN_objective} وانقر بزر الماوس الأيمن على محطة التصفيف.</LetterWantLookChangeDesc>
 
   <!-- Spacedrone incoming -->
   <!-- EN: Spacedrone incoming -->
@@ -186,7 +186,7 @@
   <!-- EN: {TREE_label} connection -->
   <LetterLabelPawnConnected>اتصال {TREE_label}</LetterLabelPawnConnected>
   <!-- EN: {CONNECTOR_nameDef} has connected with {TREE_definite}.\n\n{TREE_definite} will produce small animals called dryads by growing them in pods at its base. These dryads can specialize into different castes. You can choose which caste of dryads you want the tree to produce.\n\nThe stronger the connection between tree and human, the more dryads {TREE_definite} can sustain. {CONNECTOR_nameDef} can strengthen the connection by pruning {TREE_definite}. Maintaining a higher connection strength requires more frequent pruning. -->
-  <LetterTextPawnConnected>اتصل {CONNECTOR_nameDef} بـ{TREE_definite}.\n\nستنتج {TREE_definite} حيوانات صغيرة تسمى درايد بتنميتها في أجربة عند قاعدتها. يمكن لهذه الدرايد أن تتخصص في طبقات مختلفة. يمكنك اختيار أي طبقة من الدرايد تريد للشجرة أن تنتجها.\n\nكلما كان الاتصال بين الشجرة والإنسان أقوى، زاد عدد الدرايد التي تستطيع {TREE_definite} دعمها. يمكن لـ{CONNECTOR_nameDef} تقوية الاتصال بتقليم {TREE_definite}. والحفاظ على قوة اتصال أعلى يتطلب تقليماً أكثر تكراراً.</LetterTextPawnConnected>
+  <LetterTextPawnConnected>{CONNECTOR_gender ? اتصل : اتصلت} {CONNECTOR_nameDef} بـ{TREE_definite}.\n\nستنتج {TREE_definite} حيوانات صغيرة تسمى درايد بتنميتها في أجربة عند قاعدتها. يمكن لهذه الدرايد أن تتخصص في طبقات مختلفة. يمكنك اختيار أي طبقة من الدرايد تريد للشجرة أن تنتجها.\n\nكلما كان الاتصال بين الشجرة والإنسان أقوى، زاد عدد الدرايد التي تستطيع {TREE_definite} دعمها. يمكن لـ{CONNECTOR_nameDef} تقوية الاتصال بتقليم {TREE_definite}. والحفاظ على قوة اتصال أعلى يتطلب تقليماً أكثر تكراراً.</LetterTextPawnConnected>
   <!-- EN: Connected {TREE_label} destroyed -->
   <LetterLabelConnectedTreeDestroyed>دُمّرت {TREE_label} المتصلة</LetterLabelConnectedTreeDestroyed>
   <!-- EN: A {TREE_label} connected to {CONNECTEDPAWN_nameDef} has been destroyed, killing the dryad queen housed inside.\n\nWithout a queen, the dryad brood-mind has collapsed. All dryads from that tree have died. -->

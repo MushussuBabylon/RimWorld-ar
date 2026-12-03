@@ -115,13 +115,13 @@
   <!-- EN: {0} of {1} -->
   <TitleOfFaction>{0} الخاص بـ{1}</TitleOfFaction>
   <!-- EN: This action will make {PAWN_nameDef} lose {PAWN_possessive} {TITLE} title. You will receive no compensation for renouncing the title.\n\nThis will have the following effects:\n\n{EFFECTS} -->
-  <RenounceTitleDescription>سيؤدي هذا الإجراء إلى جعل {PAWN_nameDef} يفقد لقبـ{PAWN_possessive} {TITLE}. لن تتلقى أي تعويض عن التنازل عن اللقب.\n\nسيكون لهذا التأثيرات التالية:\n\n{EFFECTS}</RenounceTitleDescription>
+  <RenounceTitleDescription>سيؤدي هذا الإجراء إلى جعل {PAWN_nameDef} {PAWN_gender ? يفقد : تفقد} لقبـ{PAWN_possessive} {TITLE}. لن تتلقى أي تعويض عن التنازل عن اللقب.\n\nسيكون لهذا التأثيرات التالية:\n\n{EFFECTS}</RenounceTitleDescription>
   <!-- EN: {PAWN_pronoun} will lose these permissions -->
-  <RenounceTitleWillLoosePermits>سيفقد {PAWN_pronoun} هذه التصاريح</RenounceTitleWillLoosePermits>
+  <RenounceTitleWillLoosePermits>{PAWN_gender ? سيفقد : ستفقد} {PAWN_pronoun} هذه التصاريح</RenounceTitleWillLoosePermits>
   <!-- EN: {PAWN_nameDef} will lose {POINTS} unspent permit points with {FACTION_name}. -->
-  <RenounceTitleWillLosePermitPoints>سيفقد {PAWN_nameDef} عدد {POINTS} من نقاط التصاريح غير المستخدمة لدى {FACTION_name}.</RenounceTitleWillLosePermitPoints>
+  <RenounceTitleWillLosePermitPoints>{PAWN_gender ? سيفقد : ستفقد} {PAWN_nameDef} عدد {POINTS} من نقاط التصاريح غير المستخدمة لدى {FACTION_name}.</RenounceTitleWillLosePermitPoints>
   <!-- EN: {PAWN_pronoun} will keep all {PAWN_possessive} psylink levels and psycasts. -->
-  <RenounceTitleWillKeepPsylinkLevels>سيحتفظ {PAWN_pronoun} بجميع مستويات وصلتـ{PAWN_possessive} النفسية وبكل القدرات النفسية.</RenounceTitleWillKeepPsylinkLevels>
+  <RenounceTitleWillKeepPsylinkLevels>{PAWN_gender ? سيحتفظ : ستحتفظ} {PAWN_pronoun} بجميع مستويات وصلتـ{PAWN_possessive} النفسية وبكل القدرات النفسية.</RenounceTitleWillKeepPsylinkLevels>
   <!-- EN: unknown -->
   <UnknownLower>مجهول</UnknownLower>
   <!-- EN: On -->
@@ -317,7 +317,7 @@
   <!-- EN: Closed -->
   <VentClosed>مغلق</VentClosed>
   <!-- EN: worn by {1_labelShort} -->
-  <WornBy>يرتديه {1_labelShort}</WornBy>
+  <WornBy>{1_gender ? يرتديه : ترتديه} {1_labelShort}</WornBy>
   <!-- EN: equipped by {1_labelShort} -->
   <EquippedBy>مجهز بواسطة {1_labelShort}</EquippedBy>
   <!-- EN: {0} wants this destroyed.\n    Reward: {1} ({2}) -->
@@ -833,11 +833,11 @@
   <!-- EN: Cannot order characters you do not control. -->
   <CannotOrderNonControlled>لا يمكنك إصدار أوامر لشخصيات لا تتحكم بها.</CannotOrderNonControlled>
   <!-- EN: {1_labelShort} is incapable of violence. -->
-  <IsIncapableOfViolence>{1_labelShort} غير قادر على العنف.</IsIncapableOfViolence>
+  <IsIncapableOfViolence>{1_labelShort} غير {1_gender ? قادر : قادرة} على العنف.</IsIncapableOfViolence>
   <!-- EN: incapable of violence -->
   <IsIncapableOfViolenceShort>غير قادر على العنف</IsIncapableOfViolenceShort>
   <!-- EN: {1_labelShort} is not drafted. -->
-  <IsNotDrafted>{1_labelShort} ليس مجنداً.</IsNotDrafted>
+  <IsNotDrafted>{1_labelShort} {1_gender ? ليس : ليست} {1_gender ? مجنداً : مجندة}.</IsNotDrafted>
   <!-- EN: {PAWN_nameDef} cannot use ranged weapons due to {PAWN_possessive} {APPAREL_label}. -->
   <ApparelPreventsShooting>لا يمكن لـ{PAWN_nameDef} استخدام أسلحة المدى بسبب ارتداء{PAWN_possessive} {APPAREL_label}.</ApparelPreventsShooting>
   <!-- EN: Cannot use in {0} -->
@@ -1375,7 +1375,7 @@
   <!-- EN: Contains -->
   <CasketContains>يحتوي على</CasketContains>
   <!-- EN: Warning!\n\n{PAWN_nameDef} is your last free-standing colonist! If you let {PAWN_objective} step into that casket, you may not be able to continue playing. Are you sure you want to proceed? -->
-  <CasketWarning>تحذير!\n\n{PAWN_nameDef} هو آخر مستعمر حر لديك! إذا سمحت لـ{PAWN_objective} بالدخول إلى تلك التابوت، فقد لا تتمكن من متابعة اللعب. هل أنت متأكد أنك تريد المتابعة؟</CasketWarning>
+  <CasketWarning>تحذير!\n\n{PAWN_nameDef} {PAWN_gender ? هو : هي} آخر {PAWN_gender ? مستعمر حر : مستعمرة حرة} لديك! إذا سمحت لـ{PAWN_objective} بالدخول إلى تلك التابوت، فقد لا تتمكن من متابعة اللعب. هل أنت متأكد أنك تريد المتابعة؟</CasketWarning>
 
   <!-- Ship launch report -->
   <!-- EN: Cannot launch. -->
@@ -1677,11 +1677,11 @@
 
   <!-- Rewards -->
   <!-- EN: a {0_age}-year-old {0_title} named {0_nameDef} will arrive in a transport pod {0_relationInfoInParentheses} -->
-  <Reward_Pawn_DropPod>{0_title} يبلغ من العمر {0_age} سنةً يدعى {0_nameDef} سيصل في كبسولة نقل {0_relationInfoInParentheses}</Reward_Pawn_DropPod>
+  <Reward_Pawn_DropPod>{0_title} {0_gender ? يبلغ : تبلغ} من العمر {0_age} سنةً {0_gender ? يدعى : تدعى} {0_nameDef} {0_gender ? سيصل : ستصل} في كبسولة نقل {0_relationInfoInParentheses}</Reward_Pawn_DropPod>
   <!-- EN: a {0_age}-year-old {0_title} named {0_nameDef} will arrive and join you {0_relationInfoInParentheses} -->
-  <Reward_Pawn_WalkIn>{0_title} يبلغ من العمر {0_age} سنةً يدعى {0_nameDef} سيصل وينضم إليك {0_relationInfoInParentheses}</Reward_Pawn_WalkIn>
+  <Reward_Pawn_WalkIn>{0_title} {0_gender ? يبلغ : تبلغ} من العمر {0_age} سنةً {0_gender ? يدعى : تدعى} {0_nameDef} {0_gender ? سيصل : ستصل} {0_gender ? وينضم : وتنضم} إليك {0_relationInfoInParentheses}</Reward_Pawn_WalkIn>
   <!-- EN: a {0_age}-year-old {0_title} named {0_nameDef} will join you {0_relationInfoInParentheses} -->
-  <Reward_Pawn_Caravan>{0_title} يبلغ من العمر {0_age} سنةً يدعى {0_nameDef} سينضم إليك {0_relationInfoInParentheses}</Reward_Pawn_Caravan>
+  <Reward_Pawn_Caravan>{0_title} {0_gender ? يبلغ : تبلغ} من العمر {0_age} سنةً {0_gender ? يدعى : تدعى} {0_nameDef} {0_gender ? سينضم : ستنضم} إليك {0_relationInfoInParentheses}</Reward_Pawn_Caravan>
   <!-- EN: transport pods with the following resources will arrive (total value {1}):\n\n{0} -->
   <Reward_Items>ستصل كبسولات نقل تحتوي على الموارد التالية (القيمة الإجمالية {1}):\n\n{0}</Reward_Items>
   <!-- EN: you will receive (total value {1}):\n\n{0} -->
@@ -1735,7 +1735,7 @@
   <!-- EN: A person can only bond with one persona weapon at a time.\n\nTo equip and bond with {WEAPON_labelShort}, {PAWN_nameDef}'s currently bonded weapon {BONDEDWEAPON_labelShort} must first be destroyed. -->
   <BladelinkAlreadyBondedDialog>لا يمكن للشخص الارتباط إلا بسلاح شخصي واحد في كل مرة.\n\nلتجهيز والارتباط بـ{WEAPON_labelShort}، يجب أولاً تدمير سلاح {PAWN_nameDef} المرتبط حالياً {BONDEDWEAPON_labelShort}.</BladelinkAlreadyBondedDialog>
   <!-- EN: {PAWN_nameDef} is already bonded to {BONDEDWEAPON_labelShort} -->
-  <BladelinkAlreadyBondedMessage>{PAWN_nameDef} مرتبط بالفعل بـ{BONDEDWEAPON_labelShort}</BladelinkAlreadyBondedMessage>
+  <BladelinkAlreadyBondedMessage>{PAWN_nameDef} {PAWN_gender ? مرتبط : مرتبطة} بالفعل بـ{BONDEDWEAPON_labelShort}</BladelinkAlreadyBondedMessage>
 
   <!-- Biocoded weapons -->
   <!-- EN: biocoded {0} -->
@@ -1835,7 +1835,7 @@
   <!-- EN: A slave. The human property of others. -->
   <RitualBeginSlaveDesc>عبد. ممتلكات بشرية للآخرين.</RitualBeginSlaveDesc>
   <!-- EN: {0_labelShort} is sleeping. If included in the event, {0_pronoun} will wake up to participate. -->
-  <RitualBeginSleepingDesc>{0_labelShort} نائم. إذا أُدرج في الحدث، فسوف يستيقظ {0_pronoun} للمشاركة.</RitualBeginSleepingDesc>
+  <RitualBeginSleepingDesc>{0_labelShort} {0_gender ? نائم : نائمة}. إذا أُدرج في الحدث، فسوف {0_gender ? يستيقظ : تستيقظ} {0_pronoun} للمشاركة.</RitualBeginSleepingDesc>
   <!-- EN: Some of the selected participants are sleeping. They will wake up once you start the event. -->
   <RitualBeginSleepingWarning>بعض المشاركين المختارين نائمون. سيستيقظون بمجرد بدء الحدث.</RitualBeginSleepingWarning>
   <!-- EN: This position is best done by a colonist holding the social role of {0}.\n\nIf someone without this role fills this position, you won't get the following bonus(es) -->
@@ -1859,7 +1859,7 @@
   <!-- EN: No reachable appropriate place to speak. -->
   <AbilitySpeechDisabledNoSpot>لا يوجد مكان مناسب يمكن الوصول إليه للتحدث.</AbilitySpeechDisabledNoSpot>
   <!-- EN: {0_labelShort} is incapable of {1}. -->
-  <AbilityDisabledNoCapacity>{0_labelShort} غير قادر على {1}.</AbilityDisabledNoCapacity>
+  <AbilityDisabledNoCapacity>{0_labelShort} غير {0_gender ? قادر : قادرة} على {1}.</AbilityDisabledNoCapacity>
   <!-- EN: Everyone participating in the ritual gains {0} mood for {1} days. -->
   <RitualOutcomeExtraDesc_Mood>يكتسب كل مشارك في الطقس {0} من المزاج لمدة {1} يوماً.</RitualOutcomeExtraDesc_Mood>
   <!-- EN: This ritual has no quality offsets, so the best outcome is always expected -->
@@ -1893,7 +1893,7 @@
   <!-- EN: Loved one present -->
   <RitualOutcomeLovedOnePresentLabel>وجود شخص عزيز</RitualOutcomeLovedOnePresentLabel>
   <!-- EN: Any person that {PAWN_labelShort} considers their friend or more. -->
-  <RitualOutcomeLovedOnePresentTip>أي شخص يعتبره {PAWN_labelShort} صديقاً له أو أكثر.</RitualOutcomeLovedOnePresentTip>
+  <RitualOutcomeLovedOnePresentTip>أي شخص يعتبره {PAWN_labelShort} صديقاً {PAWN_gender ? له : لها} أو أكثر.</RitualOutcomeLovedOnePresentTip>
 
   <!-- EN: Any of these -->
   <RitualOutcomeLabelAnyOfThese>أي من هؤلاء</RitualOutcomeLabelAnyOfThese>
@@ -1947,9 +1947,9 @@
   <!-- EN: Abilities ready for {PAWN_nameDef}: {0} -->
   <AbilitiesReadyLabel>القدرات جاهزة لـ{PAWN_nameDef}: {0}</AbilitiesReadyLabel>
   <!-- EN: {0_nameDef} is ready to use {1}. -->
-  <AbilityReadyText>{0_nameDef} جاهز لاستخدام {1}.</AbilityReadyText>
+  <AbilityReadyText>{0_nameDef} {0_gender ? جاهز : جاهزة} لاستخدام {1}.</AbilityReadyText>
   <!-- EN: {0_labelShort} is participating in {1}. -->
-  <AbilityDisabledInRitual>{0_labelShort} يشارك في {1}.</AbilityDisabledInRitual>
+  <AbilityDisabledInRitual>{0_labelShort} {0_gender ? يشارك : تشارك} في {1}.</AbilityDisabledInRitual>
   <!-- EN: Charges -->
   <Charges>الشحنات</Charges>
 
@@ -1976,7 +1976,7 @@
   <ShieldPersonalTip>درع شخصي سيحاول إيقاف القذائف أو الشظايا القادمة. يمنع من يرتديه من إطلاق النار للخارج، ويتوقف فوراً إذا أصيب بنبضة كهرومغناطيسية (EMP).</ShieldPersonalTip>
 
   <!-- EN: {PAWN_nameDef} is so loyal to {PAWN_possessive} home that {PAWN_pronoun} will refuse to be recruited if taken prisoner. -->
-  <UnrecruitableDesc>{PAWN_nameDef} مخلص جداً لوطنـ{PAWN_possessive} لدرجة أنه سيرفض {PAWN_pronoun} التجنيد إذا أُسر.</UnrecruitableDesc>
+  <UnrecruitableDesc>{PAWN_nameDef} {PAWN_gender ? مخلص : مخلصة} جداً لوطنـ{PAWN_possessive} لدرجة {PAWN_gender ? أنه : أنها} {PAWN_gender ? سيرفض : سترفض} {PAWN_pronoun} التجنيد إذا {PAWN_gender ? أُسر : أُسرت}.</UnrecruitableDesc>
 
   <!-- EN: Random -->
   <Random>عشوائي</Random>
@@ -2021,11 +2021,11 @@
   <!-- EN: {BOOK_labelShort} is not readable -->
   <BookNotReadable>{BOOK_labelShort} غير قابلة للقراءة</BookNotReadable>
   <!-- EN: {PAWN_nameDef} can't read -->
-  <BookCantRead>{PAWN_nameDef} لا يستطيع القراءة</BookCantRead>
+  <BookCantRead>{PAWN_nameDef} لا {PAWN_gender ? يستطيع : تستطيع} القراءة</BookCantRead>
   <!-- EN: {PAWN_nameDef} must be a {STAGES} -->
-  <BookCantBeStage>يجب أن يكون {PAWN_nameDef} {STAGES}</BookCantBeStage>
+  <BookCantBeStage>يجب أن {PAWN_gender ? يكون : تكون} {PAWN_nameDef} {STAGES}</BookCantBeStage>
   <!-- EN: {PAWN_nameDef} is blind -->
-  <BookBlind>{PAWN_nameDef} كفيف</BookBlind>
+  <BookBlind>{PAWN_nameDef} {PAWN_gender ? كفيف : كفيفة}</BookBlind>
   
   <!-- EN: max level {0} -->
   <BookMaxLevel>الحد الأقصى للمستوى {0}</BookMaxLevel>
@@ -2171,7 +2171,7 @@
   <MaxOf>الحد الأقصى {0}</MaxOf>
 
   <!-- EN: Cannot use {TARGETABLE_label}: {TARGET_nameDef} already has {2}. -->
-  <CannotUseDueToHediff>لا يمكن استخدام {TARGETABLE_label}: {TARGET_nameDef} لديه بالفعل {2}.</CannotUseDueToHediff>
+  <CannotUseDueToHediff>لا يمكن استخدام {TARGETABLE_label}: {TARGET_nameDef} {TARGET_gender ? لديه : لديها} بالفعل {2}.</CannotUseDueToHediff>
 
   <!-- Scanner -->
   <!-- EN: Blocked by roof -->

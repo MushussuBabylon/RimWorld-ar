@@ -36,30 +36,51 @@
     <li>babyGame->fingerpuppets</li>
   -->
   <BabyPlay.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] جعل [RECIPIENT_nameDef] [reaction].</li>
+    <li>r_logentry->[INITIATOR_nameDef] {INITIATOR_gender ? جعل : جعلت} [RECIPIENT_nameDef] [reaction].</li>
     <li>r_logentry->[INITIATOR_nameDef] [interaction] [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] لعب [babyGame] مع [RECIPIENT_nameDef].</li>
-    <li>reaction->يقهقه</li>
-    <li>reaction->يبتسم</li>
-    <li>reaction->يتلوّى فرحاً</li>
-    <li>reaction->يضحك</li>
-    <li>reaction->يسيل منه اللعاب بدلال</li>
-    <li>reaction->يقرقر</li>
-    <li>reaction->يصرخ فرحاً</li>
-    <li>reaction->يتجشأ</li>
-    <li>reaction->يحدّق بانبهار</li>
-    <li>interaction->أسعد</li>
-    <li>interaction->لعب مع</li>
-    <li>interaction->سلّى</li>
-    <li>interaction->أضحك</li>
-    <li>interaction->دغدغ</li>
-    <li>interaction->داعب</li>
-    <li>interaction->شمشم</li>
-    <li>interaction->عانق</li>
-    <li>interaction->هدهد</li>
-    <li>interaction->غنّى على مسمع</li>
-    <li>interaction->حكى قصة إلى</li>
-    <li>interaction->أدّى خدعة سحرية أمام</li>
+    <li>r_logentry->[INITIATOR_nameDef] {INITIATOR_gender ? لعب : لعبت} [babyGame] مع [RECIPIENT_nameDef].</li>
+    <li>reaction(RECIPIENT_gender==Female)->تقهقه</li>
+    <li>reaction(RECIPIENT_gender!=Female)->يقهقه</li>
+    <li>reaction(RECIPIENT_gender==Female)->تبتسم</li>
+    <li>reaction(RECIPIENT_gender!=Female)->يبتسم</li>
+    <li>reaction(RECIPIENT_gender==Female)->تتلوّى فرحاً</li>
+    <li>reaction(RECIPIENT_gender!=Female)->يتلوّى فرحاً</li>
+    <li>reaction(RECIPIENT_gender==Female)->تضحك</li>
+    <li>reaction(RECIPIENT_gender!=Female)->يضحك</li>
+    <li>reaction(RECIPIENT_gender==Female)->يسيل منها اللعاب بدلال</li>
+    <li>reaction(RECIPIENT_gender!=Female)->يسيل منه اللعاب بدلال</li>
+    <li>reaction(RECIPIENT_gender==Female)->تقرقر</li>
+    <li>reaction(RECIPIENT_gender!=Female)->يقرقر</li>
+    <li>reaction(RECIPIENT_gender==Female)->تصرخ فرحاً</li>
+    <li>reaction(RECIPIENT_gender!=Female)->يصرخ فرحاً</li>
+    <li>reaction(RECIPIENT_gender==Female)->تتجشأ</li>
+    <li>reaction(RECIPIENT_gender!=Female)->يتجشأ</li>
+    <li>reaction(RECIPIENT_gender==Female)->تحدّق بانبهار</li>
+    <li>reaction(RECIPIENT_gender!=Female)->يحدّق بانبهار</li>
+    <li>interaction(INITIATOR_gender==Female)->أسعدت</li>
+    <li>interaction(INITIATOR_gender!=Female)->أسعد</li>
+    <li>interaction(INITIATOR_gender==Female)->لعبت مع</li>
+    <li>interaction(INITIATOR_gender!=Female)->لعب مع</li>
+    <li>interaction(INITIATOR_gender==Female)->سلّت</li>
+    <li>interaction(INITIATOR_gender!=Female)->سلّى</li>
+    <li>interaction(INITIATOR_gender==Female)->أضحكت</li>
+    <li>interaction(INITIATOR_gender!=Female)->أضحك</li>
+    <li>interaction(INITIATOR_gender==Female)->دغدغت</li>
+    <li>interaction(INITIATOR_gender!=Female)->دغدغ</li>
+    <li>interaction(INITIATOR_gender==Female)->داعبت</li>
+    <li>interaction(INITIATOR_gender!=Female)->داعب</li>
+    <li>interaction(INITIATOR_gender==Female)->شمشمت</li>
+    <li>interaction(INITIATOR_gender!=Female)->شمشم</li>
+    <li>interaction(INITIATOR_gender==Female)->عانقت</li>
+    <li>interaction(INITIATOR_gender!=Female)->عانق</li>
+    <li>interaction(INITIATOR_gender==Female)->هدهدت</li>
+    <li>interaction(INITIATOR_gender!=Female)->هدهد</li>
+    <li>interaction(INITIATOR_gender==Female)->غنّت على مسمع</li>
+    <li>interaction(INITIATOR_gender!=Female)->غنّى على مسمع</li>
+    <li>interaction(INITIATOR_gender==Female)->حكت قصة إلى</li>
+    <li>interaction(INITIATOR_gender!=Female)->حكى قصة إلى</li>
+    <li>interaction(INITIATOR_gender==Female)->أدّت خدعة سحرية أمام</li>
+    <li>interaction(INITIATOR_gender!=Female)->أدّى خدعة سحرية أمام</li>
     <li>babyGame->الغميضة</li>
     <li>babyGame->الاختفاء والظهور</li>
     <li>babyGame->البحث عن الإصبع</li>
@@ -319,7 +340,7 @@
     <li>r_logentry->[INITIATOR_nameDef] taught a lesson to [RECIPIENT_nameDef]</li>
   -->
   <LessonGeneric.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] ألقى درساً على [RECIPIENT_nameDef]</li>
+    <li>r_logentry->[INITIATOR_nameDef] {INITIATOR_gender ? ألقى : ألقت} درساً على [RECIPIENT_nameDef]</li>
  </LessonGeneric.logRulesInitiator.rulesStrings>
   
   <!-- EN: intellectual lesson -->
@@ -710,19 +731,32 @@
   <SanguophageChat.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef] مع [RECIPIENT_nameDef] [talkedabout] [subject].</li>
     <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [subject] مع [RECIPIENT_nameDef].</li>
-    <li>talkedabout->تحدث عن</li>
-    <li>talkedabout->تكلم عن</li>
-    <li>talkedabout->همس بشأن</li>
-    <li>talkedabout(p=0.5)->تحدث [adverb] عن</li>
-    <li>talkedabout(p=0.5)->تكلم [adverb] عن</li>
-    <li>talkedabout(p=0.5)->همس [adverb] بشأن</li>
-    <li>talkedabout->تبادل حديثاً قصيراً حول</li>
-    <li>talkedabout->تبادل الخواطر حول</li>
-    <li>talkedabout->تبادل الأفكار حول</li>
-    <li>talkedabout->أعرب عن اهتمام مشترك تجاه</li>
-    <li>talkedabout->تناقش حول</li>
-    <li>talkedabout->تجادل حول</li>
-    <li>talkedabout->شارك قصصاً عن</li>
+    <li>talkedabout(INITIATOR_gender==Female)->تحدثت عن</li>
+    <li>talkedabout(INITIATOR_gender!=Female)->تحدث عن</li>
+    <li>talkedabout(INITIATOR_gender==Female)->تكلمت عن</li>
+    <li>talkedabout(INITIATOR_gender!=Female)->تكلم عن</li>
+    <li>talkedabout(INITIATOR_gender==Female)->همست بشأن</li>
+    <li>talkedabout(INITIATOR_gender!=Female)->همس بشأن</li>
+    <li>talkedabout(0.5, INITIATOR_gender==Female)->تحدثت [adverb] عن</li>
+    <li>talkedabout(0.5, INITIATOR_gender!=Female)->تحدث [adverb] عن</li>
+    <li>talkedabout(0.5, INITIATOR_gender==Female)->تكلمت [adverb] عن</li>
+    <li>talkedabout(0.5, INITIATOR_gender!=Female)->تكلم [adverb] عن</li>
+    <li>talkedabout(0.5, INITIATOR_gender==Female)->همست [adverb] بشأن</li>
+    <li>talkedabout(0.5, INITIATOR_gender!=Female)->همس [adverb] بشأن</li>
+    <li>talkedabout(INITIATOR_gender==Female)->تبادلت حديثاً قصيراً حول</li>
+    <li>talkedabout(INITIATOR_gender!=Female)->تبادل حديثاً قصيراً حول</li>
+    <li>talkedabout(INITIATOR_gender==Female)->تبادلت الخواطر حول</li>
+    <li>talkedabout(INITIATOR_gender!=Female)->تبادل الخواطر حول</li>
+    <li>talkedabout(INITIATOR_gender==Female)->تبادلت الأفكار حول</li>
+    <li>talkedabout(INITIATOR_gender!=Female)->تبادل الأفكار حول</li>
+    <li>talkedabout(INITIATOR_gender==Female)->أعربت عن اهتمام مشترك تجاه</li>
+    <li>talkedabout(INITIATOR_gender!=Female)->أعرب عن اهتمام مشترك تجاه</li>
+    <li>talkedabout(INITIATOR_gender==Female)->تناقشت حول</li>
+    <li>talkedabout(INITIATOR_gender!=Female)->تناقش حول</li>
+    <li>talkedabout(INITIATOR_gender==Female)->تجادلت حول</li>
+    <li>talkedabout(INITIATOR_gender!=Female)->تجادل حول</li>
+    <li>talkedabout(INITIATOR_gender==Female)->شاركت قصصاً عن</li>
+    <li>talkedabout(INITIATOR_gender!=Female)->شارك قصصاً عن</li>
     <li>adverb->بشكل ودي</li>
     <li>adverb->بهدوء</li>
     <li>adverb->بصوت خافت</li>

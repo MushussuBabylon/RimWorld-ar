@@ -45,9 +45,9 @@
     <li>ground_circumstance->مغمورة في غطاء من الأرض المتشققة</li>
     <li>ground_circumstance->منتشرة عبر المنظر الطبيعي</li>
     <li>ground_circumstance->منقطة وسط حقل من الفوهات الصغيرة</li>
-    <li>desc_sentence->[PAWN_nameDef] يشاهد الوابل بذهول.</li>
-    <li>desc_sentence->[PAWN_nameDef] ينظر إلى الأعلى بدهشة.</li>
-    <li>desc_sentence->[PAWN_nameDef] يرتاع من القصف المتواصل.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشاهد : تشاهد} الوابل بذهول.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينظر : تنظر} إلى الأعلى بدهشة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرتاع : ترتاع} من القصف المتواصل.</li>
     <li>desc_sentence->[Quantity_adjphrase] أشخاص يخرجون من [TerrainFeature] قريب للاحتماء.</li>
     <li>desc_sentence->[Quantity_adjphrase] أشخاص يسارعون لتأمين ممتلكاتهم.</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal] تهرع بحثاً عن غطاء.</li>

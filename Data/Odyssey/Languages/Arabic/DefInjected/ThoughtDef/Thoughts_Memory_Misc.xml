@@ -12,7 +12,7 @@
   <DestroyedMechhive.stages.destroyed_mechhive.description>لقد هزمناهم! نحن أحرار منهم الآن.</DestroyedMechhive.stages.destroyed_mechhive.description>
   
   <!-- EN: destroyed mechhive -->
-  <DestroyedMechhiveMainPawn.stages.destroyed_mechhive.label>دمرت خلية الميكانويدات</DestroyedMechhiveMainPawn.stages.destroyed_mechhive.label>
+  <DestroyedMechhiveMainPawn.stages.destroyed_mechhive.label>{PAWN_gender ? دمر : دمرت} خلية الميكانويدات</DestroyedMechhiveMainPawn.stages.destroyed_mechhive.label>
   <!-- EN: I destroyed the cerebrex core. We're finally free of the mechanoid threat. -->
   <DestroyedMechhiveMainPawn.stages.destroyed_mechhive.description>دمرت نواة السيريبريكس. تحررنا أخيراً من تهديد الميكانويدات.</DestroyedMechhiveMainPawn.stages.destroyed_mechhive.description>
   
@@ -24,6 +24,6 @@
   <!-- EN: tox water -->
   <ToxWater.stages.tox_water.label>مياه سامة</ToxWater.stages.tox_water.label>
   <!-- EN: I'm soaked in this disgusting stuff. It itches and burns. -->
-  <ToxWater.stages.tox_water.description>أنا غارق في هذه المادة المقرفة. إنها تسبب الحكة والحرقان.</ToxWater.stages.tox_water.description>
+  <ToxWater.stages.tox_water.description>أنا {PAWN_gender ? غارق : غارقة} في هذه المادة المقرفة. إنها تسبب الحكة والحرقان.</ToxWater.stages.tox_water.description>
   
 </LanguageData>

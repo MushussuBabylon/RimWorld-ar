@@ -29,7 +29,7 @@
   <MedGroupGhoulsDesc>الغيلان التابعة لمستعمرتك.</MedGroupGhoulsDesc>
 
   <!-- EN: Turning {PAWN_nameDef} into a ghoul is irreversible. {PAWN_pronoun} will be left in a half-conscious stupor and be incapable of work.\n\nAre you sure you want to turn {PAWN_nameDef} into a ghoul? -->
-  <GhoulConfirmation>تحويل {PAWN_nameDef} إلى غول أمر لا رجعة فيه. وسيبقى {PAWN_pronoun} في ذهول شبه واعٍ، عاجزاً عن العمل.\n\nهل أنت متأكد من تحويل {PAWN_nameDef} إلى غول؟</GhoulConfirmation>
+  <GhoulConfirmation>تحويل {PAWN_nameDef} إلى غول أمر لا رجعة فيه. {PAWN_gender ? وسيبقى : وستبقى} {PAWN_pronoun} في ذهول شبه واعٍ، {PAWN_gender ? عاجزاً : عاجزة} عن العمل.\n\nهل أنت متأكد من تحويل {PAWN_nameDef} إلى غول؟</GhoulConfirmation>
 
   <!-- EN: no anomaly buildings allowed -->
   <RoomRequirementNoAnomalyBuildings>لا يُسمح بوجود مبانٍ شاذة</RoomRequirementNoAnomalyBuildings>

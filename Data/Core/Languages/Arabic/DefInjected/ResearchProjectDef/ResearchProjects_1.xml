@@ -79,7 +79,7 @@
     <li>subject->الخياطة المعقدة</li>
     <li>subject_story->خاط ملابس متينة لسكان المدن الحضرية</li>
     <li>subject_story->كان يسترخي بالخياطة ورواية القصص لأطفال القرية</li>
-    <li>subject_story->تعلم صناعة الملابس لترتديها فرقتـ[ANYPAWN_possessive] في العروض الكبرى</li>
+    <li>subject_story->{ANYPAWN_gender ? تعلم : تعلمت} صناعة الملابس لترتديها فرقتـ[ANYPAWN_possessive] في العروض الكبرى</li>
     <li>subject_gerund->خياطة الملابس المعقدة</li>
  </ComplexClothing.generalRules.rulesStrings>
   
@@ -117,7 +117,7 @@
     <li>subject->زراعة خيط الشيطان</li>
     <li>subject_story->استخدم خيط الشيطان كمانع طبيعي للحريق</li>
     <li>subject_story->أسس تقنيات زراعة خيط الشيطان بسهولة</li>
-    <li>subject_story->أصبح مهووساً بالفطر وأعلن نفسه أميرة مملكتـ[ANYPAWN_possessive]</li>
+    <li>subject_story->{ANYPAWN_gender ? أصبح : أصبحت} {ANYPAWN_gender ? مهووساً : مهووسة} بالفطر {ANYPAWN_gender ? وأعلن : وأعلنت} {ANYPAWN_gender ? نفسه : نفسها} أميرة مملكتـ[ANYPAWN_possessive]</li>
     <li>subject_gerund->زراعة خيط الشيطان</li>
  </Devilstrand.generalRules.rulesStrings>
   
@@ -139,7 +139,7 @@
     <li>subject->تخليق العقاقير</li>
     <li>subject_story->عمل في مختبر على كويكب على حافة الفضاء المأهول</li>
     <li>subject_story->تعلم كيفية صنع العقاقير من المواد الكيميائية المعاد تدويرها، مما أدى إلى قضاء سنوات عديدة في السجن</li>
-    <li>subject_story->عمل ككيميائي، لكنه انزلق إلى بيع المخدرات غير القانونية على الجانب</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل ككيميائي، لكنه انزلق : عملت ككيميائية، لكنها انزلقت} إلى بيع المخدرات غير القانونية على الجانب</li>
     <li>subject_gerund->بناء مختبرات العقاقير</li>
     <li>subject_gerund->إنتاج العقاقير</li>
  </DrugProduction.generalRules.rulesStrings>
@@ -196,7 +196,7 @@
   <LongBlades.generalRules.rulesStrings>
     <li>subject->الأسلحة في العصور الوسطى</li>
     <li>subject_story->ركب مع سلاح الفرسان الخامس الخفيف للدوق بيتا أثناء غزوهم للقطاع</li>
-    <li>subject_story->استُعبد كصانع أسلحة تحت الساحة على كوكب من العصر الحديدي</li>
+    <li>subject_story->{ANYPAWN_gender ? استُعبد كصانع : استُعبدت كصانعة} أسلحة تحت الساحة على كوكب من العصر الحديدي</li>
     <li>subject_story->درّب جنود الهوبليت على عالم حرب لاستخدام مدى أسلحتهم</li>
     <li>subject_gerund->صناعة أسلحة العصور الوسطى</li>
  </LongBlades.generalRules.rulesStrings>
@@ -255,7 +255,7 @@
   <PenoxycylineProduction.generalRules.rulesStrings>
     <li>subject->إنتاج البينوكسيسايكلين</li>
     <li>subject_story->ألقى محاضرة أمام الكواكب المتحدة حول الطب الوقائي</li>
-    <li>subject_story->طُرد من شلالات الفجر كدجال، لبيعه دواء "لا يفعل شيئاً"</li>
+    <li>subject_story->{ANYPAWN_gender ? طُرد : طُردت} من شلالات الفجر {ANYPAWN_gender ? كدجال، لبيعه : كدجالة، لبيعها} دواء "لا يفعل شيئاً"</li>
     <li>subject_story->منع انتشار وباء الملاريا من خلال جرعات دقيقة من البينوكسيسايكلين</li>
     <li>subject_gerund->تخليق البينوكسيسايكلين</li>
  </PenoxycylineProduction.generalRules.rulesStrings>
@@ -273,8 +273,8 @@
   -->
   <PlateArmor.generalRules.rulesStrings>
     <li>subject->الدرع الصفائحي</li>
-    <li>subject_story->صنع درعاً من الخردة، عندما حاصرت السلطات كوخ عائلتـ[ANYPAWN_possessive]</li>
-    <li>subject_story->اشتهر باسم الحداد الأخضر، عندما نمت الطحالب على الدرع الخشبي</li>
+    <li>subject_story->{ANYPAWN_gender ? صنع : صنعت} درعاً من الخردة، عندما حاصرت السلطات كوخ عائلتـ[ANYPAWN_possessive]</li>
+    <li>subject_story->{ANYPAWN_gender ? اشتهر باسم الحداد الأخضر : اشتهرت باسم الحدادة الخضراء}، عندما نمت الطحالب على الدرع الخشبي</li>
     <li>subject_story->بدأ أول تعاونية لصانعي الدروع على عالم حضري</li>
     <li>subject_gerund->صناعة الدروع الصفائحية</li>
  </PlateArmor.generalRules.rulesStrings>
@@ -292,7 +292,7 @@
   -->
   <PsychiteRefining.generalRules.rulesStrings>
     <li>subject->إنتاج السايكيت</li>
-    <li>subject_story->استخدم وظيفتـ[ANYPAWN_possessive] الجامعية كغطاء لتجارتـ[ANYPAWN_possessive] في المخدرات</li>
+    <li>subject_story->{ANYPAWN_gender ? استخدم : استخدمت} وظيفتـ[ANYPAWN_possessive] الجامعية كغطاء لتجارتـ[ANYPAWN_possessive] في المخدرات</li>
     <li>subject_story->أنشأ جماعة مشتركة حيث كانت تُخلط جرعات منخفضة من الرقائق بالطعام</li>
     <li>subject_story->قام بحملة لتشريع اليَايُو على عالم حضري قريب</li>
     <li>subject_gerund->تكرير السايكيت</li>
@@ -313,7 +313,7 @@
     <li>subject->السايكويد</li>
     <li>subject_story->انضم إلى جماعة سايكويد لم تدم طويلاً على عالم طائفي</li>
     <li>subject_story->جرّب السايكويد لمساعدة الجنود المصابين بصدمات</li>
-    <li>subject_story->شرّع السايكويد للإنتاج بالجملة عبر عدة عوالم لب، عندما امتلك [ANYPAWN_pronoun] القدرة على فعل ذلك</li>
+    <li>subject_story->{ANYPAWN_gender ? شرّع : شرّعت} السايكويد للإنتاج بالجملة عبر عدة عوالم لب، عندما {ANYPAWN_gender ? امتلك : امتلكت} [ANYPAWN_pronoun] القدرة على فعل ذلك</li>
     <li>subject_gerund->تخمير السايكويد</li>
  </PsychoidBrewing.generalRules.rulesStrings>
   
@@ -369,7 +369,7 @@
   -->
   <Stonecutting.generalRules.rulesStrings>
     <li>subject->البناء الحجري</li>
-    <li>subject_story->كان الأول في سلسلة من مصممي المعابد، جميعهم يشاركون نفس الاسم</li>
+    <li>subject_story->{ANYPAWN_gender ? كان الأول : كانت الأولى} في سلسلة من مصممي المعابد، جميعهم يشاركون نفس الاسم</li>
     <li>subject_story->طور تقنيات فريدة لقطع أصلب الصخور بأدوات بسيطة</li>
     <li>subject_story->بلّط قصر نائب الملك بالكامل على عالم من العصور الوسطى</li>
     <li>subject_gerund->نحت الحجر</li>

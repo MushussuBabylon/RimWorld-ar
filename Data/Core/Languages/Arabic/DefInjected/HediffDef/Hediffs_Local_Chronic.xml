@@ -5,6 +5,7 @@
   <Alzheimers.label>زهايمر</Alzheimers.label>
   <!-- EN: A brain disease usually associated with aging. Alzheimer's disease causes progressive degradation in the ability to think and remember. Patients are known to forget close relatives and sometimes wander around in confusion. -->
   <Alzheimers.description>مرض دماغي يرتبط عادة بالشيخوخة. يسبب مرض الزهايمر تدهوراً تدريجياً في القدرة على التفكير والتذكر. من المعروف أن المرضى ينسون أقاربهم المقربين وأحيانا يتجولون في حيرة.</Alzheimers.description>
+  <Alzheimers.labelNoun>مرض الزهايمر</Alzheimers.labelNoun>
   <!-- EN: minor -->
   <Alzheimers.stages.minor-0.label>طفيف</Alzheimers.stages.minor-0.label>
   <!-- EN: minor -->
@@ -18,6 +19,7 @@
   <Asthma.label>ربو</Asthma.label>
   <!-- EN: A long-term inflammatory disease of the airways in the lungs. It requires regular tending to prevent symptoms. -->
   <Asthma.description>مرض التهابي طويل الأمد للممرات الهوائية في الرئتين. يتطلب عناية منتظمة لمنع الأعراض.</Asthma.description>
+  <Asthma.labelNoun>ربو</Asthma.labelNoun>
   <!-- EN: minor -->
   <Asthma.stages.minor.label>طفيف</Asthma.stages.minor.label>
   <!-- EN: major -->
@@ -67,6 +69,7 @@
   <Dementia.label>خرف</Dementia.label>
   <!-- EN: Neural degradation which causes deficits in the ability to think and remember. Dementia has various causes including aging, specific illnesses, and toxins. -->
   <Dementia.description>تدهور عصبي يسبب عجزاً في القدرة على التفكير والتذكر. للخرف أسباب مختلفة تشمل الشيخوخة وأمراض محددة وسموم.</Dementia.description>
+  <Dementia.labelNoun>خرف</Dementia.labelNoun>
   
   <!-- EN: frail -->
   <Frail.label>ضعف</Frail.label>
@@ -79,6 +82,7 @@
   <HearingLoss.label>فقدان سمع</HearingLoss.label>
   <!-- EN: Inability to hear quiet sounds due to degradation of hair cells in the cochlea. -->
   <HearingLoss.description>عدم القدرة على سماع الأصوات الهادئة بسبب تدهور الخلايا الشعيرية في القوقعة.</HearingLoss.description>
+  <HearingLoss.labelNoun>فقدان سمع</HearingLoss.labelNoun>
   
   <!-- EN: artery blockage -->
   <HeartArteryBlockage.label>انسداد شريان</HeartArteryBlockage.label>

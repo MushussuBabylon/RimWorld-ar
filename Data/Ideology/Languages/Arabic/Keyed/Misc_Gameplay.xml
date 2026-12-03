@@ -108,7 +108,7 @@
   <!-- EN: Not enough dye. -->
   <NotEnoughDye>لا توجد صبغة كافية.</NotEnoughDye>
   <!-- EN: {PAWN_nameDef} is unwilling to recolor {PAWN_possessive} {APPAREL_labelShort}. -->
-  <ApparelLockedCannotRecolor>{PAWN_nameDef} غير مستعد لإعادة تلوين {APPAREL_labelShort} الخاص بـ{PAWN_possessive}.</ApparelLockedCannotRecolor>
+  <ApparelLockedCannotRecolor>{PAWN_nameDef} غير {PAWN_gender ? مستعد : مستعدة} لإعادة تلوين {APPAREL_labelShort} الخاص بـ{PAWN_possessive}.</ApparelLockedCannotRecolor>
   <!-- EN: The colonist will recolor the apparel when dye becomes available. -->
   <NotEnoughDyeWillRecolorApparel>سيعيد المستعمر تلوين الملابس عندما تتوفر الصبغة.</NotEnoughDyeWillRecolorApparel>
   <!-- EN: The colonist will recolor their hair when dye becomes available. -->
@@ -214,11 +214,11 @@
   <!-- EN: Accuse -->
   <Accuse>اتهام</Accuse>
   <!-- EN: {PAWN_labelShort} does not believe in ideoligious scarification and will not like being scarified. -->
-  <RitualScarificationWarnNonScarificationIdeo>لا يؤمن {PAWN_labelShort} بالخدش العقائدي ولن يعجبه خدشه.</RitualScarificationWarnNonScarificationIdeo>
+  <RitualScarificationWarnNonScarificationIdeo>لا {PAWN_gender ? يؤمن : تؤمن} {PAWN_labelShort} بالخدش العقائدي ولن {PAWN_gender ? يعجبه : يعجبها} {PAWN_gender ? خدشه : خدشها}.</RitualScarificationWarnNonScarificationIdeo>
   <!-- EN: {PAWN_labelShort} is a wimp and will not like being scarified. -->
-  <RitualScarificationWarnWimp>{PAWN_labelShort} جبان ولن يعجبه خدشه.</RitualScarificationWarnWimp>
+  <RitualScarificationWarnWimp>{PAWN_labelShort} {PAWN_gender ? جبان : جبانة} ولن {PAWN_gender ? يعجبه : يعجبها} {PAWN_gender ? خدشه : خدشها}.</RitualScarificationWarnWimp>
   <!-- EN: {PAWN_labelShort} is a wimp and will not like being blinded. -->
-  <RitualBlindingWarnWimp>{PAWN_labelShort} جبان ولن يعجبه تعميته.</RitualBlindingWarnWimp>
+  <RitualBlindingWarnWimp>{PAWN_labelShort} {PAWN_gender ? جبان : جبانة} ولن {PAWN_gender ? يعجبه : يعجبها} {PAWN_gender ? تعميته : تعميتها}.</RitualBlindingWarnWimp>
   <!-- EN: Scarification is expected for {IDEOMEMBERPLURAL} as long as there are fewer than {0} scarified {IDEOMEMBERPLURAL}. -->
   <RitualScarificationTriggerExtraDesc>يُتوقع الخدش لدى {IDEOMEMBERPLURAL} ما دام عدد {IDEOMEMBERPLURAL} المخدوشين أقل من {0}.</RitualScarificationTriggerExtraDesc>
   <!-- EN: Blinding is expected for each current and joining {IDEOMEMBER} colonist. -->
@@ -227,11 +227,11 @@
   <!-- EN: Everyone participating in the ritual gained a one-day work focus buff ({PERCENTAGE} global work speed)! -->
   <RitualOutcomeExtraDesc_DancePartyWorkFocus>حصل جميع المشاركين في الطقس على تعزيز لتركيز العمل ليوم واحد (سرعة العمل العامة: {PERCENTAGE})!</RitualOutcomeExtraDesc_DancePartyWorkFocus>
   <!-- EN: Thanks to a satisfying blinding ritual, {PAWN_labelShort} gained a psylink level! -->
-  <RitualOutcomeExtraDesc_BlindingPsylink>بفضل طقس تعمية مُرضٍ، اكتسب {PAWN_labelShort} مستوى وصلة نفسية!</RitualOutcomeExtraDesc_BlindingPsylink>
+  <RitualOutcomeExtraDesc_BlindingPsylink>بفضل طقس تعمية مُرضٍ، {PAWN_gender ? اكتسب : اكتسبت} {PAWN_labelShort} مستوى وصلة نفسية!</RitualOutcomeExtraDesc_BlindingPsylink>
   <!-- EN: With a new pyslink level {PAWN_pronoun} gained a {0} psycast. -->
-  <RitualOutcomeExtraDesc_BlindingPsylinkAbility>ومع مستوى وصلة نفسية جديد، اكتسب {PAWN_pronoun} القدرة النفسية {0}.</RitualOutcomeExtraDesc_BlindingPsylinkAbility>
+  <RitualOutcomeExtraDesc_BlindingPsylinkAbility>ومع مستوى وصلة نفسية جديد، {PAWN_gender ? اكتسب : اكتسبت} {PAWN_pronoun} القدرة النفسية {0}.</RitualOutcomeExtraDesc_BlindingPsylinkAbility>
   <!-- EN: Thanks to a satisfying {RITUAL}, {PAWN_labelShort} gained {INSPIRATION}! -->
-  <RitualOutcomeExtraDesc_ConsumableInspiration>بفضل {RITUAL} مُرضٍ، اكتسب {PAWN_labelShort} {INSPIRATION}!</RitualOutcomeExtraDesc_ConsumableInspiration>
+  <RitualOutcomeExtraDesc_ConsumableInspiration>بفضل {RITUAL} مُرضٍ، {PAWN_gender ? اكتسب : اكتسبت} {PAWN_labelShort} {INSPIRATION}!</RitualOutcomeExtraDesc_ConsumableInspiration>
   <!-- EN: Your skylanterns have attracted some friendly travelers. They will visit and leave a gift. -->
   <RitualOutcomeExtraDesc_SkylanternWanderers>جذبت فوانيسكم السماوية بعض المسافرين الودودين. سيزورونكم ويتركون هدية.</RitualOutcomeExtraDesc_SkylanternWanderers>
   <!-- EN: All participating slaves were shaken by the sight of death. Their suppression has been raised to its maximum level. -->
@@ -345,7 +345,7 @@
   <!-- EN: Led by {0} -->
   <IdeoLeaderDifferentIdeoThoughtLabel>بقيادة {0}</IdeoLeaderDifferentIdeoThoughtLabel>
   <!-- EN: {PAWN_nameDef} will not do {1} work. -->
-  <AbilityDisabled_IncapableOfWorkTag>لن يقوم {PAWN_nameDef} بعمل {1}.</AbilityDisabled_IncapableOfWorkTag>
+  <AbilityDisabled_IncapableOfWorkTag>لن {PAWN_gender ? يقوم : تقوم} {PAWN_nameDef} بعمل {1}.</AbilityDisabled_IncapableOfWorkTag>
   <!-- EN: No reachable altar or ritual spot. -->
   <AbilityDisabledNoAltarOrRitualsSpot>لا يوجد مذبح أو مكان طقس يمكن الوصول إليه.</AbilityDisabledNoAltarOrRitualsSpot>
   <!-- EN: No reachable altar, ideogram or ritual spot. -->
@@ -448,7 +448,7 @@
   <!-- EN: Connection torn. Can connect in {0}. -->
   <ConnectionTorn>انقطع الاتصال. يمكن الاتصال مجدداً بعد {0}.</ConnectionTorn>
   <!-- EN: {PAWN_nameDef} is too far away -->
-  <ConnectedPawnAway>{PAWN_nameDef} بعيد جداً</ConnectedPawnAway>
+  <ConnectedPawnAway>{PAWN_nameDef} {PAWN_gender ? بعيد : بعيدة} جداً</ConnectedPawnAway>
   <!-- EN: Planting {PLANT_definite} near artificial buildings will cause its connection strength to decay over time. Connection strength determines the maximum number of dryads {PLANT_definite} can support at once.\n\nAre you sure you wish to plant here? -->
   <TreeBlockedByNearbyBuildingsDesc>زراعة {PLANT_definite} بالقرب من المباني الاصطناعية ستضعف قوة اتصالها تدريجياً بمرور الوقت. تحدد قوة الاتصال الحد الأقصى لعدد الدرايد الذي تستطيع {PLANT_definite} دعمه في آن واحد.\n\nهل أنت متأكد من رغبتك في الزراعة هنا؟</TreeBlockedByNearbyBuildingsDesc>
   <!-- EN: Changing {TREE_definite}'s dryad caste takes time and energy.\n\nAfter the connected person interacts with the tree, all dryads will spend {DURATION} days inside cocoons while they morph to the selected caste.\n\nExisting cocoons will cancel their transformation so they can morph to the current caste. -->
@@ -476,9 +476,9 @@
   <!-- EN: Desired -->
   <DesiredConnectionStrength>مرغوب</DesiredConnectionStrength>
   <!-- EN: {CONNECTEDPAWN_nameDef} will prune {TREE_definite} often enough to keep connection strength above this level.\n\nHigher connection strength allows supporting more dryads, but also falls faster and thus takes more frequent pruning to maintain.\n\nYou can click on the bar to adjust the desired target connection strength.\n\nConnection strength fall per day: {FALL}\n\nConnection strength is affected by nearby buildings. -->
-  <DesiredConnectionStrengthDesc>سيقلّم {CONNECTEDPAWN_nameDef} {TREE_definite} بقدر كافٍ للإبقاء على قوة الاتصال فوق هذا المستوى.\n\nتتيح قوة الاتصال الأعلى دعم المزيد من الدرايد، لكنها تنخفض أيضاً بوتيرة أسرع، فتتطلب تقليماً أكثر تكراراً للحفاظ عليها.\n\nانقر على الشريط لضبط قوة الاتصال المستهدفة.\n\nانخفاض قوة الاتصال في اليوم: {FALL}\n\nتتأثر قوة الاتصال بالمباني القريبة.</DesiredConnectionStrengthDesc>
+  <DesiredConnectionStrengthDesc>{CONNECTEDPAWN_gender ? سيقلّم : ستقلّم} {CONNECTEDPAWN_nameDef} {TREE_definite} بقدر كافٍ للإبقاء على قوة الاتصال فوق هذا المستوى.\n\nتتيح قوة الاتصال الأعلى دعم المزيد من الدرايد، لكنها تنخفض أيضاً بوتيرة أسرع، فتتطلب تقليماً أكثر تكراراً للحفاظ عليها.\n\nانقر على الشريط لضبط قوة الاتصال المستهدفة.\n\nانخفاض قوة الاتصال في اليوم: {FALL}\n\nتتأثر قوة الاتصال بالمباني القريبة.</DesiredConnectionStrengthDesc>
   <!-- EN: Waiting for {CONNECTEDPAWN_nameDef} to change dryad caste. -->
-  <WaitingForConnectorToChangeCaste>بانتظار أن يغيّر {CONNECTEDPAWN_nameDef} طبقة الدرايد.</WaitingForConnectorToChangeCaste>
+  <WaitingForConnectorToChangeCaste>بانتظار أن {CONNECTEDPAWN_gender ? يغيّر : تغيّر} {CONNECTEDPAWN_nameDef} طبقة الدرايد.</WaitingForConnectorToChangeCaste>
   <!-- EN: Dryad caste -->
   <GauranlenTreeMode>طبقة الدرايد</GauranlenTreeMode>
   <!-- EN: no caste -->
@@ -496,7 +496,7 @@
   <!-- EN: {DRYAD_labelPlural} produce {RESOURCES} every {DURATION}. -->
   <DryadProducesResourcesDesc>تنتج {DRYAD_labelPlural} {RESOURCES} كل {DURATION}.</DryadProducesResourcesDesc>
   <!-- EN: {ANIMAL_nameDef} is connected to {MASTER_nameDef} through {ANIMAL_possessive} Gauranlen tree. {ANIMAL_possessive} master cannot be changed. -->
-  <DryadCannotChangeMaster>{ANIMAL_nameDef} متصل بـ{MASTER_nameDef} من خلال شجرة غورانلين الخاصة بـ{ANIMAL_possessive}. لا يمكن تغيير مالكـ{ANIMAL_possessive}.</DryadCannotChangeMaster>
+  <DryadCannotChangeMaster>{ANIMAL_nameDef} {ANIMAL_gender ? متصل : متصلة} بـ{MASTER_nameDef} من خلال شجرة غورانلين الخاصة بـ{ANIMAL_possessive}. لا يمكن تغيير مالكـ{ANIMAL_possessive}.</DryadCannotChangeMaster>
   <!-- EN: Connection strength too low to create Gauranlen pod. -->
   <ConnectionStrengthTooWeakForGaumakerPod>قوة الاتصال أقل من اللازم لإنشاء جراب غورانلين.</ConnectionStrengthTooWeakForGaumakerPod>
   <!-- EN: Unconnected -->
@@ -612,23 +612,23 @@
   <!-- EN: Interrupt the current cycle. The occupant will be ejected without benefiting from the effects of the cycle, and will suffer from short-term biosculpter sickness. -->
   <BiosculpterInteruptCycleDesc>مقاطعة الدورة الحالية. سيُخرَج الشخص الموجود بالداخل دون الاستفادة من تأثيرات الدورة، وسيُصاب بمرض النحت الحيوي قصير المدى.</BiosculpterInteruptCycleDesc>
   <!-- EN: {PAWN_labelShort} will enter biosculpter and begin a {CYCLE} cycle. -->
-  <BiosculpterEnteringMessage>سيدخل {PAWN_labelShort} كبسولة النحت الحيوي ويبدأ دورة {CYCLE}.</BiosculpterEnteringMessage>
+  <BiosculpterEnteringMessage>{PAWN_gender ? سيدخل : ستدخل} {PAWN_labelShort} كبسولة النحت الحيوي {PAWN_gender ? ويبدأ : وتبدأ} دورة {CYCLE}.</BiosculpterEnteringMessage>
   <!-- EN: {PAWN_labelShort} will collect {INGREDIENTS}, and begin a {CYCLE} cycle. -->
-  <BiosculpterLoadingStartedMessage>سيجمع {PAWN_labelShort} {INGREDIENTS}، ويبدأ دورة {CYCLE}.</BiosculpterLoadingStartedMessage>
+  <BiosculpterLoadingStartedMessage>{PAWN_gender ? سيجمع : ستجمع} {PAWN_labelShort} {INGREDIENTS}، {PAWN_gender ? ويبدأ : وتبدأ} دورة {CYCLE}.</BiosculpterLoadingStartedMessage>
   <!-- EN: {PAWN_labelShort} will collect {INGREDIENTS}, place {DOWNED_labelShort} inside the biosculpter, and begin a {CYCLE} cycle. -->
-  <BiosculpterCarryStartedMessage>سيجمع {PAWN_labelShort} {INGREDIENTS}، ويضع {DOWNED_labelShort} داخل كبسولة النحت الحيوي، ويبدأ دورة {CYCLE}.</BiosculpterCarryStartedMessage>
+  <BiosculpterCarryStartedMessage>{PAWN_gender ? سيجمع : ستجمع} {PAWN_labelShort} {INGREDIENTS}، {PAWN_gender ? ويضع : وتضع} {DOWNED_labelShort} داخل كبسولة النحت الحيوي، {PAWN_gender ? ويبدأ : وتبدأ} دورة {CYCLE}.</BiosculpterCarryStartedMessage>
   <!-- EN: {0} nutrition -->
   <NumNutrition>{0} تغذية</NumNutrition>
   <!-- EN: {PAWN_labelShort} was ejected from a biosculpter pod due to lack of power. -->
   <BiosculpterNoPowerEjectedMessage>أُخرج {PAWN_labelShort} من كبسولة النحت الحيوي بسبب نقص الطاقة.</BiosculpterNoPowerEjectedMessage>
   <!-- EN: {PAWN_labelShort} completed healing cycle. -->
-  <BiosculpterHealCompletedMessage>أكمل {PAWN_labelShort} دورة الشفاء.</BiosculpterHealCompletedMessage>
+  <BiosculpterHealCompletedMessage>{PAWN_gender ? أكمل : أكملت} {PAWN_labelShort} دورة الشفاء.</BiosculpterHealCompletedMessage>
   <!-- EN: {PAWN_labelShort} completed healing cycle, and {PAWN_possessive} {HEDIFF_label} was cured. -->
-  <BiosculpterHealCompletedWithCureMessage>أكمل {PAWN_labelShort} دورة الشفاء، وشُفي {HEDIFF_label} لديـ{PAWN_possessive}.</BiosculpterHealCompletedWithCureMessage>
+  <BiosculpterHealCompletedWithCureMessage>{PAWN_gender ? أكمل : أكملت} {PAWN_labelShort} دورة الشفاء، وشُفي {HEDIFF_label} لديـ{PAWN_possessive}.</BiosculpterHealCompletedWithCureMessage>
   <!-- EN: {PAWN_labelShort} completed {PAWN_possessive} age reversal cycle. -->
-  <BiosculpterAgeReversalCompletedMessage>أكمل {PAWN_labelShort} دورة عكس عمر{PAWN_possessive}.</BiosculpterAgeReversalCompletedMessage>
+  <BiosculpterAgeReversalCompletedMessage>{PAWN_gender ? أكمل : أكملت} {PAWN_labelShort} دورة عكس عمر{PAWN_possessive}.</BiosculpterAgeReversalCompletedMessage>
   <!-- EN: {PAWN_pronoun} expects the next age reversal in {DEADLINE} days. -->
-  <AgeReversalExpectationDeadline>{PAWN_pronoun} يتوقع عكس العمر التالي بعد {DEADLINE} من الأيام.</AgeReversalExpectationDeadline>
+  <AgeReversalExpectationDeadline>{PAWN_pronoun} {PAWN_gender ? يتوقع : تتوقع} عكس العمر التالي بعد {DEADLINE} من الأيام.</AgeReversalExpectationDeadline>
   <!-- EN: {PAWN_labelShort}'s pleasure cycle is complete. -->
   <BiosculpterPleasureCompletedMessage>اكتملت دورة المتعة لـ{PAWN_labelShort}.</BiosculpterPleasureCompletedMessage>
   <!-- EN: Cleanliness speed factor -->
@@ -646,7 +646,7 @@
   <!-- EN: On completion of the {CYCLE} cycle, the following will occur -->
   <OnCompletionOfCycle>عند اكتمال دورة {CYCLE}، سيحدث ما يلي</OnCompletionOfCycle>
   <!-- EN: {PAWN_nameDef} does not have any conditions that can be healed by a {CYCLE} cycle.\n\nDo you want to continue? -->
-  <BiosculpterNoCoditionsToHeal>{PAWN_nameDef} ليس لديه أي حالات يمكن شفاؤها بدورة {CYCLE}.\n\nهل تريد المتابعة؟</BiosculpterNoCoditionsToHeal>
+  <BiosculpterNoCoditionsToHeal>{PAWN_nameDef} ليس {PAWN_gender ? لديه : لديها} أي حالات يمكن شفاؤها بدورة {CYCLE}.\n\nهل تريد المتابعة؟</BiosculpterNoCoditionsToHeal>
 
   <!-- EN: basic -->
   <Basic>أساسي</Basic>

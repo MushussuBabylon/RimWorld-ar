@@ -3,9 +3,9 @@
   
   <!-- Everywhere: Thought_Situational, ThoughtWorker_Hediff. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: high on smokeleaf -->
-  <SmokeleafHigh.stages.high_on_smokeleaf.label>منتشي بورق الدخان</SmokeleafHigh.stages.high_on_smokeleaf.label>
+  <SmokeleafHigh.stages.high_on_smokeleaf.label>{PAWN_gender ? منتشي : منتشية} بورق الدخان</SmokeleafHigh.stages.high_on_smokeleaf.label>
   <!-- EN: I'm, like, stoned, man. -->
-  <SmokeleafHigh.stages.high_on_smokeleaf.description>أنا، مثل، منتشي، يا رجل.</SmokeleafHigh.stages.high_on_smokeleaf.description>
+  <SmokeleafHigh.stages.high_on_smokeleaf.description>أنا، مثل، {PAWN_gender ? منتشي : منتشية}، يا رجل.</SmokeleafHigh.stages.high_on_smokeleaf.description>
   
   <!-- EN: smokeleaf withdrawal -->
   <SmokeleafWithdrawal.stages.smokeleaf_withdrawal.label>انسحاب ورق الدخان</SmokeleafWithdrawal.stages.smokeleaf_withdrawal.label>

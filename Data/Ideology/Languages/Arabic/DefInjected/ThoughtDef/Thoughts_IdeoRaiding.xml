@@ -3,13 +3,13 @@
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: participated in raid -->
-  <ParticipatedInRaid_Required.stages.participated_in_raid.label>شارك في غارة</ParticipatedInRaid_Required.stages.participated_in_raid.label>
+  <ParticipatedInRaid_Required.stages.participated_in_raid.label>{PAWN_gender ? شارك : شاركت} في غارة</ParticipatedInRaid_Required.stages.participated_in_raid.label>
   <!-- EN: I participated in a raid! Now they'll all know me! -->
   <ParticipatedInRaid_Required.stages.participated_in_raid.description>لقد شاركت في غارة! الآن سيعرفونني جميعاً!</ParticipatedInRaid_Required.stages.participated_in_raid.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: participated in raid -->
-  <ParticipatedInRaid_Respected.stages.participated_in_raid.label>شارك في غارة</ParticipatedInRaid_Respected.stages.participated_in_raid.label>
+  <ParticipatedInRaid_Respected.stages.participated_in_raid.label>{PAWN_gender ? شارك : شاركت} في غارة</ParticipatedInRaid_Respected.stages.participated_in_raid.label>
   <!-- EN: I participated in a raid! That's how we do it! -->
   <ParticipatedInRaid_Respected.stages.participated_in_raid.description>لقد شاركت في غارة! هكذا نفعلها!</ParticipatedInRaid_Respected.stages.participated_in_raid.description>
   

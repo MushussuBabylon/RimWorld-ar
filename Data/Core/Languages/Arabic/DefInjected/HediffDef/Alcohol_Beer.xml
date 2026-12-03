@@ -5,6 +5,7 @@
   <AlcoholAddiction.label>إدمان الكحول</AlcoholAddiction.label>
   <!-- EN: A chemical addiction to alcohol. Long-term presence of alcohol has caused neurological adaptations at the cellular level, so the brain can no longer function properly without the drug.\n\nWithout regular doses of alcohol, withdrawal symptoms will begin. However, extended abstinence will force the brain to adapt back to its normal state, resolving the addiction. -->
   <AlcoholAddiction.description>إدمان كيميائي على الكحول. تسبب الوجود طويل الأمد للكحول في تكيفات عصبية على المستوى الخلوي، مما يجعل الدماغ غير قادر على العمل بشكل سليم بدون العقار.\n\nبدون جرعات منتظمة من الكحول، تبدأ أعراض الانسحاب. لكن الامتناع المطول سيجبر الدماغ على التكيف من جديد مع حالته الطبيعية، مما ينهي الإدمان.</AlcoholAddiction.description>
+  <AlcoholAddiction.labelNoun>إدمان الكحول</AlcoholAddiction.labelNoun>
   <!-- EN: withdrawal -->
   <AlcoholAddiction.stages.withdrawal.label>انسحاب</AlcoholAddiction.stages.withdrawal.label>
   
@@ -29,6 +30,7 @@
   <AlcoholTolerance.label>تحمل الكحول</AlcoholTolerance.label>
   <!-- EN: A built-up tolerance to alcohol. The more severe this tolerance is, the more alcohol it takes to get the same effect. -->
   <AlcoholTolerance.description>تحمل متراكم للكحول. كلما زاد هذا التحمل، زادت كمية الكحول اللازمة للحصول على نفس التأثير.</AlcoholTolerance.description>
+  <AlcoholTolerance.labelNoun>تحمل الكحول</AlcoholTolerance.labelNoun>
   <!-- EN: small -->
   <AlcoholTolerance.stages.small.label>صغير</AlcoholTolerance.stages.small.label>
   <!-- EN: large -->

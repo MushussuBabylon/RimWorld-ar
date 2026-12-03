@@ -499,12 +499,15 @@
     <li>maybe_authorInfo-></li>
     <li>maybe_authorInfo->\n\n[authorInfo]</li>
     <li>authorInfo->ليس واضحاً من صمم هذه الخريطة.</li>
-    <li>authorInfo->الخريطة صممها [ANYPAWN_nameFull]، عضو بارز من فصيل '[ANYPAWN_factionName]'.</li>
+    <li>authorInfo(ANYPAWN_gender==Female)->الخريطة صممتها [ANYPAWN_nameFull]، عضوة بارزة من فصيل '[ANYPAWN_factionName]'.</li>
+    <li>authorInfo(ANYPAWN_gender!=Female)->الخريطة صممها [ANYPAWN_nameFull]، عضو بارز من فصيل '[ANYPAWN_factionName]'.</li>
     <li>authorInfo(ANYPAWN_gender!=Female)->[noteLocation]، وقّع الخريطة '[ANYPAWN_nameIndef] الـ[PersonJob]'.</li>
     <li>authorInfo(ANYPAWN_gender==Female)->[noteLocation]، وقّعت الخريطة '[ANYPAWN_nameIndef] الـ[PersonJobFem]'.</li>
     <li>authorInfo->مُرفق مع الخريطة سيرة ذاتية قصيرة لمؤلفها، [ANYPAWN_nameIndef].</li>
-    <li>authorInfo->يبدو أن المالك السابق للخريطة كان {ANYPAWN_gender ? رجلاً : امرأة} يُدعى [ANYPAWN_nameIndef].</li>
-    <li>authorInfo->المالك السابق للخريطة مجهول، لكن العلامات تشير إلى أنه كان عضواً في فصيل '[ANYPAWN_factionName]'.</li>
+    <li>authorInfo(ANYPAWN_gender==Female)->يبدو أن المالكة السابقة للخريطة كانت امرأةً تُدعى [ANYPAWN_nameIndef].</li>
+    <li>authorInfo(ANYPAWN_gender!=Female)->يبدو أن المالك السابق للخريطة كان رجلاً يُدعى [ANYPAWN_nameIndef].</li>
+    <li>authorInfo(ANYPAWN_gender==Female)->المالكة السابقة للخريطة مجهولة، لكن العلامات تشير إلى أنها كانت عضوةً في فصيل '[ANYPAWN_factionName]'.</li>
+    <li>authorInfo(ANYPAWN_gender!=Female)->المالك السابق للخريطة مجهول، لكن العلامات تشير إلى أنه كان عضواً في فصيل '[ANYPAWN_factionName]'.</li>
     <li>has->لديها</li>
     <li>has->تحتوي على</li>
     <li>emotionalState->سعيد</li>
@@ -572,7 +575,8 @@
     <li>mapText->قافلتنا الأخيرة</li>
     <li>mapText->لا ناجين</li>
     <li>mapText->إنه هنا</li>
-    <li>mapText->هنا يرقد [ANYPAWN_nameIndef]</li>
+    <li>mapText(ANYPAWN_gender==Female)->هنا ترقد [ANYPAWN_nameIndef]</li>
+    <li>mapText(ANYPAWN_gender!=Female)->هنا يرقد [ANYPAWN_nameIndef]</li>
     <li>mapText->قبر [ANYPAWN_nameIndef]</li>
     <li>mapText->مُلك [ANYPAWN_factionName]</li>
     <li>mapFeature(p=8)->[questMapFeature]</li>

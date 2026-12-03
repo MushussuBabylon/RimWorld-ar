@@ -5,7 +5,7 @@
   <!-- EN: Gauranlen connection -->
   <GauranlenConnectionDesired.stages.Gauranlen_connection.label>ارتباط غورانلين</GauranlenConnectionDesired.stages.Gauranlen_connection.label>
   <!-- EN: I am happily connected to a Gauranlen tree. -->
-  <GauranlenConnectionDesired.stages.Gauranlen_connection.description>أنا مرتبط بسعادة بشجرة غورانلين.</GauranlenConnectionDesired.stages.Gauranlen_connection.description>
+  <GauranlenConnectionDesired.stages.Gauranlen_connection.description>أنا {PAWN_gender ? مرتبط : مرتبطة} بسعادة بشجرة غورانلين.</GauranlenConnectionDesired.stages.Gauranlen_connection.description>
   <!-- EN: want Gauranlen connection -->
   <GauranlenConnectionDesired.stages.want_Gauranlen_connection-0.label>أريد ارتباط غورانلين</GauranlenConnectionDesired.stages.want_Gauranlen_connection-0.label>
   <!-- EN: Without a connection to a Gauranlen tree, I feel disconnected from nature. -->
@@ -65,7 +65,7 @@
   <!-- EN: amazing trees -->
   <TreesDesired.stages.amazing_trees.label>أشجار مذهلة</TreesDesired.stages.amazing_trees.label>
   <!-- EN: I am surrounded by several massive, beautiful trees. The glory of nature astounds me! -->
-  <TreesDesired.stages.amazing_trees.description>أنا محاط بعدة أشجار ضخمة وجميلة. عظمة الطبيعة تذهلني!</TreesDesired.stages.amazing_trees.description>
+  <TreesDesired.stages.amazing_trees.description>أنا {PAWN_gender ? محاط : محاطة} بعدة أشجار ضخمة وجميلة. عظمة الطبيعة تذهلني!</TreesDesired.stages.amazing_trees.description>
   <!-- EN: amazing tree -->
   <TreesDesired.stages.amazing_tree-0.label>شجرة مذهلة</TreesDesired.stages.amazing_tree-0.label>
   <!-- EN: I very recently encountered a massive, beautiful tree - a physical seat of morality! -->
@@ -73,7 +73,7 @@
   <!-- EN: remarkable trees -->
   <TreesDesired.stages.remarkable_trees.label>أشجار رائعة</TreesDesired.stages.remarkable_trees.label>
   <!-- EN: I am surrounded by a lush forest. -->
-  <TreesDesired.stages.remarkable_trees.description>أنا محاط بغابة يانعة.</TreesDesired.stages.remarkable_trees.description>
+  <TreesDesired.stages.remarkable_trees.description>أنا {PAWN_gender ? محاط : محاطة} بغابة يانعة.</TreesDesired.stages.remarkable_trees.description>
   <!-- EN: amazing tree -->
   <TreesDesired.stages.amazing_tree-1.label>شجرة مذهلة</TreesDesired.stages.amazing_tree-1.label>
   <!-- EN: I recently encountered a massive, beautiful tree. -->
@@ -81,7 +81,7 @@
   <!-- EN: rich forest -->
   <TreesDesired.stages.rich_forest.label>غابة غنية</TreesDesired.stages.rich_forest.label>
   <!-- EN: I was recently surrounded by a lush forest. -->
-  <TreesDesired.stages.rich_forest.description>كنت محاطاً مؤخراً بغابة يانعة.</TreesDesired.stages.rich_forest.description>
+  <TreesDesired.stages.rich_forest.description>كنت {PAWN_gender ? محاطاً : محاطةً} مؤخراً بغابة يانعة.</TreesDesired.stages.rich_forest.description>
   <!-- EN: full trees -->
   <TreesDesired.stages.full_trees.label>أشجار كاملة الحجم</TreesDesired.stages.full_trees.label>
   <!-- EN: I recently walked among many full trees. -->
@@ -97,7 +97,7 @@
   <!-- EN: mini trees -->
   <TreesDesired.stages.mini_trees.label>أشجار مصغرة</TreesDesired.stages.mini_trees.label>
   <!-- EN: I was recently surrounded by plenty of miniature trees. -->
-  <TreesDesired.stages.mini_trees.description>كنت محاطاً مؤخراً بالكثير من الأشجار المصغرة.</TreesDesired.stages.mini_trees.description>
+  <TreesDesired.stages.mini_trees.description>كنت {PAWN_gender ? محاطاً : محاطةً} مؤخراً بالكثير من الأشجار المصغرة.</TreesDesired.stages.mini_trees.description>
   <!-- EN: mini tree -->
   <TreesDesired.stages.mini_tree.label>شجرة مصغرة</TreesDesired.stages.mini_tree.label>
   <!-- EN: I recently got to enjoy the company of a miniature tree. -->

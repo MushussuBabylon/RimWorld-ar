@@ -59,7 +59,7 @@
   -->
   <Fishing.generalRules.rulesStrings>
     <li>subject->صيد السمك</li>
-    <li>subject_story->كان يصطاد السمك كسباً للعيش</li>
+    <li>subject_story->{ANYPAWN_gender ? كان يصطاد : كانت تصطاد} السمك كسباً للعيش</li>
     <li>subject_gerund->صيد السمك</li>
  </Fishing.generalRules.rulesStrings>
   

@@ -9,13 +9,13 @@
   
   <!-- Thought_Situational, ThoughtWorker_MasochistWearingBodyStrap. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: masochist body strapped -->
-  <MasochistWearingBodyStrap.stages.masochist_body_strapped.label>مازوخي مربوط</MasochistWearingBodyStrap.stages.masochist_body_strapped.label>
+  <MasochistWearingBodyStrap.stages.masochist_body_strapped.label>{PAWN_gender ? مازوخي مربوط : مازوخية مربوطة}</MasochistWearingBodyStrap.stages.masochist_body_strapped.label>
   <!-- EN: The straps press in and calm my soul. -->
   <MasochistWearingBodyStrap.stages.masochist_body_strapped.description>الأحزمة تضغط وتهدئ روحي.</MasochistWearingBodyStrap.stages.masochist_body_strapped.description>
   
   <!-- Thought_Situational, ThoughtWorker_MasochistWearingCollar. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: masochist collared -->
-  <MasochistWearingCollar.stages.masochist_collared.label>مازوخي مطوق</MasochistWearingCollar.stages.masochist_collared.label>
+  <MasochistWearingCollar.stages.masochist_collared.label>{PAWN_gender ? مازوخي مطوق : مازوخية مطوقة}</MasochistWearingCollar.stages.masochist_collared.label>
   <!-- EN: Such restrictive discomfort... Delightful. -->
   <MasochistWearingCollar.stages.masochist_collared.description>يا له من انزعاج مقيد... مبهج.</MasochistWearingCollar.stages.masochist_collared.description>
   

@@ -10,10 +10,10 @@
   <!-- EN: high life missing -->
   <HighLife.stages.high_life_missing-0.label>حياة النشوة مفقودة</HighLife.stages.high_life_missing-0.label>
   <!-- EN: I should be altering my consciousness. It's not right to be sober so long. -->
-  <HighLife.stages.high_life_missing-0.description>يجب أن أغير وعيي. ليس من الصحيح أن أبقى يقظاً طويلاً.</HighLife.stages.high_life_missing-0.description>
+  <HighLife.stages.high_life_missing-0.description>يجب أن أغير وعيي. ليس من الصحيح أن أبقى {PAWN_gender ? يقظاً : يقظةً} طويلاً.</HighLife.stages.high_life_missing-0.description>
   <!-- EN: high life missing -->
   <HighLife.stages.high_life_missing-1.label>حياة النشوة مفقودة</HighLife.stages.high_life_missing-1.label>
   <!-- EN: I should be altering my consciousness. It's not right to be sober so long. -->
-  <HighLife.stages.high_life_missing-1.description>يجب أن أغير وعيي. ليس من الصحيح أن أبقى يقظاً طويلاً.</HighLife.stages.high_life_missing-1.description>
+  <HighLife.stages.high_life_missing-1.description>يجب أن أغير وعيي. ليس من الصحيح أن أبقى {PAWN_gender ? يقظاً : يقظةً} طويلاً.</HighLife.stages.high_life_missing-1.description>
   
 </LanguageData>

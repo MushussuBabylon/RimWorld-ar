@@ -16,9 +16,9 @@
   <!-- EN: attending {RITUALNAME} psychic ritual -->
   <PsychicRitualAttending>يحضر الطقس النفسي {RITUALNAME}</PsychicRitualAttending>
   <!-- EN: {0_labelShort} is participating in the {1} psychic ritual. -->
-  <ParticipatingInPsychicRitual>{0_labelShort} يشارك في الطقس النفسي {1}.</ParticipatingInPsychicRitual>
+  <ParticipatingInPsychicRitual>{0_labelShort} {0_gender ? يشارك : تشارك} في الطقس النفسي {1}.</ParticipatingInPsychicRitual>
   <!-- EN: {0_labelShort} is participating in the {1} psychic ritual. -->
-  <AbilityDisabledInPsychicRitual>{0_labelShort} يشارك في الطقس النفسي {1}.</AbilityDisabledInPsychicRitual>
+  <AbilityDisabledInPsychicRitual>{0_labelShort} {0_gender ? يشارك : تشارك} في الطقس النفسي {1}.</AbilityDisabledInPsychicRitual>
   <!-- EN: choose a location -->
   <PsychicRitual_LocationTargetting>اختر موقعاً</PsychicRitual_LocationTargetting>
   <!-- EN: total quality -->
@@ -58,9 +58,9 @@
   <PsychicRitualUndraftPawnsWarning>{0} مجندون حالياً وسيُلغى تجنيدهم عندما يبدأ الطقس النفسي.</PsychicRitualUndraftPawnsWarning>
 
   <!-- EN: {0_labelShort} left the {1} psychic ritual. -->
-  <PsychicRitualLeft>غادر {0_labelShort} الطقس النفسي {1}.</PsychicRitualLeft>
+  <PsychicRitualLeft>{0_gender ? غادر : غادرت} {0_labelShort} الطقس النفسي {1}.</PsychicRitualLeft>
   <!-- EN: {0_labelShort} left the {1} psychic ritual because {2}. -->
-  <PsychicRitualLeftBecause>غادر {0_labelShort} الطقس النفسي {1} لأن {2}.</PsychicRitualLeftBecause>
+  <PsychicRitualLeftBecause>{0_gender ? غادر : غادرت} {0_labelShort} الطقس النفسي {1} لأن {2}.</PsychicRitualLeftBecause>
   <!-- EN: The {0} psychic ritual has been canceled. -->
   <PsychicRitualCanceled>تم إلغاء الطقس النفسي {0}.</PsychicRitualCanceled>
   <!-- EN: The {0} psychic ritual has been canceled because {1}. -->
@@ -84,15 +84,15 @@
   <CommandCancelPsychicRitualConfirm>هل أنت متأكد أنك تريد إلغاء الطقس النفسي {0}؟</CommandCancelPsychicRitualConfirm>
 
   <!-- EN: {PAWN_labelShort} vanished -->
-  <PsychicRitualLeaveReason_Vanished>اختفى {PAWN_labelShort}</PsychicRitualLeaveReason_Vanished>
+  <PsychicRitualLeaveReason_Vanished>{PAWN_gender ? اختفى : اختفت} {PAWN_labelShort}</PsychicRitualLeaveReason_Vanished>
   <!-- EN: {PAWN_labelShort} is incapacitated -->
   <PsychicRitualLeaveReason_Incapped>{PAWN_labelShort} عاجز</PsychicRitualLeaveReason_Incapped>
   <!-- EN: {PAWN_labelShort} is dead -->
   <PsychicRitualLeaveReason_Killed>{PAWN_labelShort} ميت</PsychicRitualLeaveReason_Killed>
   <!-- EN: {PAWN_labelShort} is not part of {FACTION_name} -->
-  <PsychicRitualLeaveReason_WrongFaction>{PAWN_labelShort} ليس جزءاً من {FACTION_name}</PsychicRitualLeaveReason_WrongFaction>
+  <PsychicRitualLeaveReason_WrongFaction>{PAWN_labelShort} {PAWN_gender ? ليس : ليست} جزءاً من {FACTION_name}</PsychicRitualLeaveReason_WrongFaction>
   <!-- EN: {PAWN_labelShort} is no longer on the map -->
-  <PsychicRitualLeaveReason_ExitedMap>{PAWN_labelShort} لم يعد على الخريطة</PsychicRitualLeaveReason_ExitedMap>
+  <PsychicRitualLeaveReason_ExitedMap>{PAWN_labelShort} لم {PAWN_gender ? يعد : تعد} على الخريطة</PsychicRitualLeaveReason_ExitedMap>
   <!-- EN: {PAWN_labelShort} had better things to do -->
   <PsychicRitualLeaveReason_LeftVoluntarily>لدى {PAWN_labelShort} ما هو أهم لفعله</PsychicRitualLeaveReason_LeftVoluntarily>
   <!-- EN: {PAWN_labelShort} is drafted -->
@@ -100,7 +100,7 @@
   <!-- EN: {PAWN_labelShort} is in a mental state -->
   <PsychicRitualLeaveReason_InMentalState>{PAWN_labelShort} في حالة عقلية</PsychicRitualLeaveReason_InMentalState>
   <!-- EN: {PAWN_labelShort} is bleeding -->
-  <PsychicRitualLeaveReason_Bleeding>{PAWN_labelShort} ينزف</PsychicRitualLeaveReason_Bleeding>
+  <PsychicRitualLeaveReason_Bleeding>{PAWN_labelShort} {PAWN_gender ? ينزف : تنزف}</PsychicRitualLeaveReason_Bleeding>
   <!-- EN: {PAWN_labelShort} is on fire -->
   <PsychicRitualLeaveReason_Burning>{PAWN_labelShort} مشتعل بالنار</PsychicRitualLeaveReason_Burning>
   <!-- EN: the temperature near the target is not safe for {PAWN_labelShort} -->
@@ -110,11 +110,11 @@
   <!-- EN: {PAWN_labelShort} is humanlike -->
   <PsychicRitualLeaveReason_Humanlike>{PAWN_labelShort} شبه بشري</PsychicRitualLeaveReason_Humanlike>
   <!-- EN: {PAWN_labelShort} is not humanlike -->
-  <PsychicRitualLeaveReason_NonHumanlike>{PAWN_labelShort} ليس شبه بشري</PsychicRitualLeaveReason_NonHumanlike>
+  <PsychicRitualLeaveReason_NonHumanlike>{PAWN_labelShort} {PAWN_gender ? ليس : ليست} شبه {PAWN_gender ? بشري : بشرية}</PsychicRitualLeaveReason_NonHumanlike>
   <!-- EN: {PAWN_labelShort} is a prisoner -->
-  <PsychicRitualLeaveReason_Prisoner>{PAWN_labelShort} سجين</PsychicRitualLeaveReason_Prisoner>
+  <PsychicRitualLeaveReason_Prisoner>{PAWN_labelShort} {PAWN_gender ? سجين : سجينة}</PsychicRitualLeaveReason_Prisoner>
   <!-- EN: {PAWN_labelShort} is a slave -->
-  <PsychicRitualLeaveReason_Slave>{PAWN_labelShort} عبد</PsychicRitualLeaveReason_Slave>
+  <PsychicRitualLeaveReason_Slave>{PAWN_labelShort} {PAWN_gender ? عبد : عبدة}</PsychicRitualLeaveReason_Slave>
   <!-- EN: {PAWN_labelShort} is free -->
   <PsychicRitualLeaveReason_Freeman>{PAWN_labelShort} حر</PsychicRitualLeaveReason_Freeman>
   <!-- EN: {PAWN_labelShort} is a {STAGE} -->
@@ -122,19 +122,19 @@
   <!-- EN: {PAWN_labelShort} cannot reach the target location -->
   <PsychicRitualLeaveReason_CannotReachTarget>لا يمكن لـ{PAWN_labelShort} الوصول إلى الموقع المستهدف</PsychicRitualLeaveReason_CannotReachTarget>
   <!-- EN: {PAWN_labelShort} is asleep -->
-  <PsychicRitualLeaveReason_Sleeping>{PAWN_labelShort} نائم</PsychicRitualLeaveReason_Sleeping>
+  <PsychicRitualLeaveReason_Sleeping>{PAWN_labelShort} {PAWN_gender ? نائم : نائمة}</PsychicRitualLeaveReason_Sleeping>
   <!-- EN: {PAWN_labelShort} is not a human -->
-  <PsychicRitualLeaveReason_Mutant>{PAWN_labelShort} ليس بشرياً</PsychicRitualLeaveReason_Mutant>
+  <PsychicRitualLeaveReason_Mutant>{PAWN_labelShort} {PAWN_gender ? ليس : ليست} {PAWN_gender ? بشرياً : بشرية}</PsychicRitualLeaveReason_Mutant>
   <!-- EN: {PAWN_labelShort}'s belief in {IDEO_name} prevents participation -->
   <PsychicRitualLeaveReason_IdeoUnwilling>اعتقاد {PAWN_labelShort} في {IDEO_name} يمنع المشاركة</PsychicRitualLeaveReason_IdeoUnwilling> 
   <!-- EN: {PAWN_labelShort} is not psychically sensitive -->
-  <PsychicRitualLeaveReason_NoPsychicSensitivity>{PAWN_labelShort} ليس حساساً نفسياً</PsychicRitualLeaveReason_NoPsychicSensitivity>
+  <PsychicRitualLeaveReason_NoPsychicSensitivity>{PAWN_labelShort} {PAWN_gender ? ليس : ليست} {PAWN_gender ? حساساً : حساسة} نفسياً</PsychicRitualLeaveReason_NoPsychicSensitivity>
   <!-- EN: {PAWN_labelShort} is a temporary faction member -->
-  <PsychicRitualLeaveReason_TemporaryFactionMember>{PAWN_labelShort} عضو فصيل مؤقت</PsychicRitualLeaveReason_TemporaryFactionMember>
+  <PsychicRitualLeaveReason_TemporaryFactionMember>{PAWN_labelShort} {PAWN_gender ? عضو فصيل مؤقت : عضوة فصيل مؤقتة}</PsychicRitualLeaveReason_TemporaryFactionMember>
   <!-- EN: {PAWN_labelShort} has other duties to attend to -->
-  <PsychicRitualLeaveReason_PawnBusyWithLord>لدى {PAWN_labelShort} واجبات أخرى ليقوم بها</PsychicRitualLeaveReason_PawnBusyWithLord>
+  <PsychicRitualLeaveReason_PawnBusyWithLord>لدى {PAWN_labelShort} واجبات أخرى {PAWN_gender ? ليقوم : لتقوم} بها</PsychicRitualLeaveReason_PawnBusyWithLord>
   <!-- EN: {PAWN_labelShort} has other duties to attend to -->
-  <PsychicRitualLeaveReason_ForcedByQuest>لدى {PAWN_labelShort} واجبات أخرى ليقوم بها</PsychicRitualLeaveReason_ForcedByQuest>
+  <PsychicRitualLeaveReason_ForcedByQuest>لدى {PAWN_labelShort} واجبات أخرى {PAWN_gender ? ليقوم : لتقوم} بها</PsychicRitualLeaveReason_ForcedByQuest>
 
   <!-- PsychicRitualToils-->
   <!-- EN: moving into position -->
@@ -143,7 +143,7 @@
   <PsychicRitualToil_Goto_JobReport_Waiting>ينتظر الجميع ليأخذوا مواضعهم</PsychicRitualToil_Goto_JobReport_Waiting>
 
   <!-- EN: {PAWN_labelShort} was unable to find enough {1} -->
-  <PsychicRitualToil_GatherOfferings_OfferingUnavailable>لم يتمكن {PAWN_labelShort} من العثور على ما يكفي من {1}</PsychicRitualToil_GatherOfferings_OfferingUnavailable>
+  <PsychicRitualToil_GatherOfferings_OfferingUnavailable>لم {PAWN_gender ? يتمكن : تتمكن} {PAWN_labelShort} من العثور على ما يكفي من {1}</PsychicRitualToil_GatherOfferings_OfferingUnavailable>
   <!-- EN: gathering offering -->
   <PsychicRitualToil_GatherOfferings_JobReport>يجمع القربان</PsychicRitualToil_GatherOfferings_JobReport>
 
@@ -156,7 +156,7 @@
   <!-- EN: {0} doesn't have enough {1} -->
   <PsychicRitualToil_InvokeHorax_MissingRequiredOffering>لا يمتلك {0} ما يكفي من {1}</PsychicRitualToil_InvokeHorax_MissingRequiredOffering>
   <!-- EN: {PAWN_labelShort} is out of position -->
-  <PsychicRitualToil_InvokeHorax_PawnIsOutOfPosition>{PAWN_labelShort} خارج موضعه</PsychicRitualToil_InvokeHorax_PawnIsOutOfPosition>
+  <PsychicRitualToil_InvokeHorax_PawnIsOutOfPosition>{PAWN_labelShort} خارج {PAWN_gender ? موضعه : موضعها}</PsychicRitualToil_InvokeHorax_PawnIsOutOfPosition>
   <!-- EN: defending psychic ritual -->
   <PsychicRitualToil_InvokeHorax_JobReport_Defender>يدافع عن الطقس النفسي</PsychicRitualToil_InvokeHorax_JobReport_Defender> 
 

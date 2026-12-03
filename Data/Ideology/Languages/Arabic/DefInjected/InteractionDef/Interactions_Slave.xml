@@ -11,11 +11,11 @@
     <li>r_logentry->[INITIATOR_nameDef] whispered that security was lax and now would be a good time to escape.</li>
   -->
   <SparkSlaveRebellion.logRulesInitiator.rulesStrings>
-    <li>r_logentry->اقترح [INITIATOR_nameDef] أن يحاولوا الهرب.</li>
-    <li>r_logentry->شجع [INITIATOR_nameDef] [RECIPIENT_nameDef] على استعادة حريتـ[RECIPIENT_possessive].</li>
-    <li>r_logentry->تحدث [INITIATOR_nameDef] عن إنهاء استعبادهم والهرب.</li>
-    <li>r_logentry->تحدث [INITIATOR_nameDef] عن حياة تتجاوز العبودية وشجع [RECIPIENT_nameDef] على الهرب.</li>
-    <li>r_logentry->همس [INITIATOR_nameDef] بأن الحراسة متراخية وأن الوقت مناسب للهرب.</li>
+    <li>r_logentry->{INITIATOR_gender ? اقترح : اقترحت} [INITIATOR_nameDef] أن يحاولوا الهرب.</li>
+    <li>r_logentry->{INITIATOR_gender ? شجع : شجعت} [INITIATOR_nameDef] [RECIPIENT_nameDef] على استعادة حريتـ[RECIPIENT_possessive].</li>
+    <li>r_logentry->{INITIATOR_gender ? تحدث : تحدثت} [INITIATOR_nameDef] عن إنهاء استعبادهم والهرب.</li>
+    <li>r_logentry->{INITIATOR_gender ? تحدث : تحدثت} [INITIATOR_nameDef] عن حياة تتجاوز العبودية {INITIATOR_gender ? وشجع : وشجعت} [RECIPIENT_nameDef] على الهرب.</li>
+    <li>r_logentry->{INITIATOR_gender ? همس : همست} [INITIATOR_nameDef] بأن الحراسة متراخية وأن الوقت مناسب للهرب.</li>
  </SparkSlaveRebellion.logRulesInitiator.rulesStrings>
   
   <!-- EN: suppress -->
@@ -27,10 +27,10 @@
     <li>r_logentry->[INITIATOR_nameDef] suggested that [RECIPIENT_nameDef] follow orders and not ask questions.</li>
   -->
   <Suppress.logRulesInitiator.rulesStrings>
-    <li>r_logentry->أخبر [INITIATOR_nameDef] [RECIPIENT_nameDef] أنه ستكون هناك عقوبات على التمرد.</li>
-    <li>r_logentry->حذر [INITIATOR_nameDef] [RECIPIENT_nameDef] من أن العصيان سيُعاقَب عليه.</li>
-    <li>r_logentry->حذر [INITIATOR_nameDef] [RECIPIENT_nameDef] من ارتكاب أي نوع من المخالفات.</li>
-    <li>r_logentry->اقترح [INITIATOR_nameDef] أن يتبع [RECIPIENT_nameDef] الأوامر ولا يسأل.</li>
+    <li>r_logentry->{INITIATOR_gender ? أخبر : أخبرت} [INITIATOR_nameDef] [RECIPIENT_nameDef] أنه ستكون هناك عقوبات على التمرد.</li>
+    <li>r_logentry->{INITIATOR_gender ? حذر : حذرت} [INITIATOR_nameDef] [RECIPIENT_nameDef] من أن العصيان سيُعاقَب عليه.</li>
+    <li>r_logentry->{INITIATOR_gender ? حذر : حذرت} [INITIATOR_nameDef] [RECIPIENT_nameDef] من ارتكاب أي نوع من المخالفات.</li>
+    <li>r_logentry->{INITIATOR_gender ? اقترح : اقترحت} [INITIATOR_nameDef] أن {RECIPIENT_gender ? يتبع : تتبع} [RECIPIENT_nameDef] الأوامر {RECIPIENT_gender ? ولا يسأل : ولا تسأل}.</li>
  </Suppress.logRulesInitiator.rulesStrings>
   
 </LanguageData>

@@ -10,7 +10,9 @@
   
   <!-- EN: payment demand -->
   <CaravanDemand.label>طلب دفع</CaravanDemand.label>
+  <!-- EN: Caravan ambushed -->
   <CaravanDemand.letterLabel>قافلة تعرضت لكمين</CaravanDemand.letterLabel>
+  <!-- EN: {0} was ambushed by {1} from the {2} faction! They are demanding a toll for passage. -->
   <CaravanDemand.letterText>{0} تعرضت لكمين من {1} من فصيل {2}! يطالبون بدفع رسوم المرور.</CaravanDemand.letterText>
   
   <!-- EN: caravan meeting -->

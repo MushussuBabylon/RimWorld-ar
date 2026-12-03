@@ -10,10 +10,14 @@
     <li>r_logentry->[INITIATOR_nameDef] told [RECIPIENT_nameDef] that it would be best to see other people.</li>
   -->
   <Breakup.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] طلب من [RECIPIENT_nameDef] استراحة.</li>
-    <li>r_logentry->[INITIATOR_nameDef] طلب من [RECIPIENT_nameDef] بعض المساحة.</li>
-    <li>r_logentry->[INITIATOR_nameDef] أخبر [RECIPIENT_nameDef] أن العلاقة لا تنجح.</li>
-    <li>r_logentry->[INITIATOR_nameDef] أخبر [RECIPIENT_nameDef] أنه من الأفضل رؤية أشخاص آخرين.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] طلبت من [RECIPIENT_nameDef] استراحة.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] طلب من [RECIPIENT_nameDef] استراحة.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] طلبت من [RECIPIENT_nameDef] بعض المساحة.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] طلب من [RECIPIENT_nameDef] بعض المساحة.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] أخبرت [RECIPIENT_nameDef] أن العلاقة لا تنجح.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] أخبر [RECIPIENT_nameDef] أن العلاقة لا تنجح.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] أخبرت [RECIPIENT_nameDef] أنه من الأفضل رؤية أشخاص آخرين.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] أخبر [RECIPIENT_nameDef] أنه من الأفضل رؤية أشخاص آخرين.</li>
  </Breakup.logRulesInitiator.rulesStrings>
   
   <!-- EN: marriage proposal -->
@@ -24,9 +28,11 @@
     <li>r_logentry->[INITIATOR_nameDef] told [RECIPIENT_nameDef] that [INITIATOR_pronoun] wants to spend [INITIATOR_possessive] life with [RECIPIENT_objective].</li>
   -->
   <MarriageProposal.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] طلب الزواج من [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] عرض التزاماً مدى الحياة على [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] أخبر [RECIPIENT_nameDef] أنه يريد [INITIATOR_pronoun] قضاء حياتـ[INITIATOR_possessive] معـ[RECIPIENT_objective].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] طلبت الزواج من [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] طلب الزواج من [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] عرضت التزاماً مدى الحياة على [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] عرض التزاماً مدى الحياة على [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] أخبر [RECIPIENT_nameDef] {INITIATOR_gender ? أنه يريد : أنها تريد} قضاء حياتـ[INITIATOR_possessive] معـ[RECIPIENT_objective].</li>
  </MarriageProposal.logRulesInitiator.rulesStrings>
   
   <!-- EN: romance attempt -->
@@ -95,15 +101,24 @@
   -->
   <RomanceAttempt.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef] [wooed] بـ[wootactic].</li>
-    <li>wooed->حاول مغازلة</li>
-    <li>wooed->غازل</li>
-    <li>wooed->حاول جذب</li>
-    <li>wooed->حاول التودد إلى</li>
-    <li>wooed->حاول استمالة</li>
-    <li>wooed->استمال</li>
-    <li>wooed->لاحق</li>
-    <li>wooed->سحر</li>
-    <li>wooed->تودد إلى</li>
+    <li>wooed(INITIATOR_gender==Female)->حاولت مغازلة</li>
+    <li>wooed(INITIATOR_gender!=Female)->حاول مغازلة</li>
+    <li>wooed(INITIATOR_gender==Female)->غازلت</li>
+    <li>wooed(INITIATOR_gender!=Female)->غازل</li>
+    <li>wooed(INITIATOR_gender==Female)->حاولت جذب</li>
+    <li>wooed(INITIATOR_gender!=Female)->حاول جذب</li>
+    <li>wooed(INITIATOR_gender==Female)->حاولت التودد إلى</li>
+    <li>wooed(INITIATOR_gender!=Female)->حاول التودد إلى</li>
+    <li>wooed(INITIATOR_gender==Female)->حاولت استمالة</li>
+    <li>wooed(INITIATOR_gender!=Female)->حاول استمالة</li>
+    <li>wooed(INITIATOR_gender==Female)->استمالت</li>
+    <li>wooed(INITIATOR_gender!=Female)->استمال</li>
+    <li>wooed(INITIATOR_gender==Female)->لاحقت</li>
+    <li>wooed(INITIATOR_gender!=Female)->لاحق</li>
+    <li>wooed(INITIATOR_gender==Female)->سحرت</li>
+    <li>wooed(INITIATOR_gender!=Female)->سحر</li>
+    <li>wooed(INITIATOR_gender==Female)->توددت إلى</li>
+    <li>wooed(INITIATOR_gender!=Female)->تودد إلى</li>
     <li>wootactic(p=4)->[complimenting] [PersonalCharacteristic] الخاصة بـ[RECIPIENT_possessive]</li>
     <li>wootactic->بإخبار قصة عن [TalkTopicAny]</li>
     <li>wootactic->برواية حكاية عن [TalkTopicAny]</li>
@@ -112,22 +127,22 @@
     <li>wootactic(p=2)->[boasting] [PersonalCharacteristic] الخاصة بـ[INITIATOR_possessive]</li>
     <li>wootactic->بمقارنتـ[RECIPIENT_objective] بـ[romantic_adj] [romantic_noun]</li>
     <li>wootactic->بوصفـ[RECIPIENT_objective] كـ[romantic_adj] [romantic_noun]</li>
-    <li>boasting->متفاخراً بـ</li>
-    <li>boasting->مشيراً إلى</li>
-    <li>boasting->ملوحاً بأشياء جيدة عن</li>
-    <li>boasting->مبالغاً في</li>
-    <li>boasting->متحدثاً عن</li>
-    <li>boasting->ملفتاً الانتباه إلى</li>
-    <li>complimenting(p=3)->مادحاً</li>
-    <li>complimenting->مادحاً بمهارة</li>
-    <li>complimenting->مثنياً على</li>
-    <li>complimenting->مشيداً بـ</li>
-    <li>complimenting->قائلاً أشياء جيدة عن</li>
-    <li>complimenting(p=2)->مازحاً</li>
-    <li>complimenting->مداعباً</li>
-    <li>complimenting->نصف مازحاً ونصف مادحاً</li>
-    <li>complimenting->مستفسراً بشكل مؤذ</li>
-    <li>complimenting->مازحاً بمرح</li>
+    <li>boasting->{INITIATOR_gender ? متفاخراً : متفاخرةً} بـ</li>
+    <li>boasting->{INITIATOR_gender ? مشيراً : مشيرةً} إلى</li>
+    <li>boasting->{INITIATOR_gender ? ملوحاً : ملوحةً} بأشياء جيدة عن</li>
+    <li>boasting->{INITIATOR_gender ? مبالغاً : مبالغةً} في</li>
+    <li>boasting->{INITIATOR_gender ? متحدثاً : متحدثةً} عن</li>
+    <li>boasting->{INITIATOR_gender ? ملفتاً : ملفتةً} الانتباه إلى</li>
+    <li>complimenting(p=3)->{INITIATOR_gender ? مادحاً : مادحةً}</li>
+    <li>complimenting->{INITIATOR_gender ? مادحاً : مادحةً} بمهارة</li>
+    <li>complimenting->{INITIATOR_gender ? مثنياً : مثنيةً} على</li>
+    <li>complimenting->{INITIATOR_gender ? مشيداً : مشيدةً} بـ</li>
+    <li>complimenting->{INITIATOR_gender ? قائلاً : قائلةً} أشياء جيدة عن</li>
+    <li>complimenting(p=2)->{INITIATOR_gender ? مازحاً : مازحةً}</li>
+    <li>complimenting->{INITIATOR_gender ? مداعباً : مداعبةً}</li>
+    <li>complimenting->نصف {INITIATOR_gender ? مازحاً : مازحةً} ونصف {INITIATOR_gender ? مادحاً : مادحةً}</li>
+    <li>complimenting->{INITIATOR_gender ? مستفسراً : مستفسرةً} بشكل مؤذ</li>
+    <li>complimenting->{INITIATOR_gender ? مازحاً : مازحةً} بمرح</li>
     <li>romantic_adj->جميلة/جميل</li>
     <li>romantic_adj->مشرقة/مشرق</li>
     <li>romantic_adj->متلألئة/متلألئ</li>

@@ -3,30 +3,32 @@
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: enslaved prisoner -->
-  <EnslavedPrisoner_Disapproved.stages.enslaved_prisoner.label>استعبد سجيناً</EnslavedPrisoner_Disapproved.stages.enslaved_prisoner.label>
+  <EnslavedPrisoner_Disapproved.stages.enslaved_prisoner.label>{PAWN_gender ? استعبد : استعبدت} سجيناً</EnslavedPrisoner_Disapproved.stages.enslaved_prisoner.label>
   <!-- EN: I enslaved a person. It's hard to justify such actions. -->
   <EnslavedPrisoner_Disapproved.stages.enslaved_prisoner.description>لقد استعبدت شخصاً. من الصعب تبرير مثل هذه الأفعال.</EnslavedPrisoner_Disapproved.stages.enslaved_prisoner.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: enslaved prisoner -->
-  <EnslavedPrisoner_Honorable.stages.enslaved_prisoner.label>استعبد سجيناً</EnslavedPrisoner_Honorable.stages.enslaved_prisoner.label>
+  <EnslavedPrisoner_Honorable.stages.enslaved_prisoner.label>{PAWN_gender ? استعبد : استعبدت} سجيناً</EnslavedPrisoner_Honorable.stages.enslaved_prisoner.label>
   <!-- EN: I took someone into slavery. With no choice, they had to submit to me. -->
   <EnslavedPrisoner_Honorable.stages.enslaved_prisoner.description>أخذت شخصاً إلى العبودية. بدون خيار، كان عليهم الخضوع لي.</EnslavedPrisoner_Honorable.stages.enslaved_prisoner.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: enslaved prisoner -->
-  <EnslavedPrisoner_Horrible.stages.enslaved_prisoner.label>استعبد سجيناً</EnslavedPrisoner_Horrible.stages.enslaved_prisoner.label>
+  <EnslavedPrisoner_Horrible.stages.enslaved_prisoner.label>{PAWN_gender ? استعبد : استعبدت} سجيناً</EnslavedPrisoner_Horrible.stages.enslaved_prisoner.label>
   <!-- EN: I forced someone into slavery. How can I justify that? -->
   <EnslavedPrisoner_Horrible.stages.enslaved_prisoner.description>أجبرت شخصاً على العبودية. كيف يمكنني تبرير ذلك؟</EnslavedPrisoner_Horrible.stages.enslaved_prisoner.description>
   
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: enslaved prisoner -->
   <EnslavedPrisoner_Know_Abhorrent.stages.enslaved_prisoner.label>استعبد سجيناً</EnslavedPrisoner_Know_Abhorrent.stages.enslaved_prisoner.label>
+  <!-- EN: enslaved prisoner (social) -->
   <EnslavedPrisoner_Know_Abhorrent.stages.enslaved_prisoner.labelSocial>{OTHERPAWN_gender ? استعبد : استعبدت} سجيناً</EnslavedPrisoner_Know_Abhorrent.stages.enslaved_prisoner.labelSocial>
   
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: enslaved prisoner -->
   <EnslavedPrisoner_Know_Disapproved.stages.enslaved_prisoner.label>استعبد سجيناً</EnslavedPrisoner_Know_Disapproved.stages.enslaved_prisoner.label>
+  <!-- EN: enslaved prisoner (social) -->
   <EnslavedPrisoner_Know_Disapproved.stages.enslaved_prisoner.labelSocial>{OTHERPAWN_gender ? استعبد : استعبدت} سجيناً</EnslavedPrisoner_Know_Disapproved.stages.enslaved_prisoner.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -38,6 +40,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: enslaved prisoner -->
   <EnslavedPrisoner_Know_Honorable.stages.enslaved_prisoner.label>استعبد سجيناً</EnslavedPrisoner_Know_Honorable.stages.enslaved_prisoner.label>
+  <!-- EN: enslaved prisoner (social) -->
   <EnslavedPrisoner_Know_Honorable.stages.enslaved_prisoner.labelSocial>{OTHERPAWN_gender ? استعبد : استعبدت} سجيناً</EnslavedPrisoner_Know_Honorable.stages.enslaved_prisoner.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -49,6 +52,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: enslaved prisoner -->
   <EnslavedPrisoner_Know_Horrible.stages.enslaved_prisoner.label>استعبد سجيناً</EnslavedPrisoner_Know_Horrible.stages.enslaved_prisoner.label>
+  <!-- EN: enslaved prisoner (social) -->
   <EnslavedPrisoner_Know_Horrible.stages.enslaved_prisoner.labelSocial>{OTHERPAWN_gender ? استعبد : استعبدت} سجيناً</EnslavedPrisoner_Know_Horrible.stages.enslaved_prisoner.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -89,25 +93,26 @@
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: sold slave -->
-  <SoldSlave_Disapproved.stages.sold_slave.label>باع عبداً</SoldSlave_Disapproved.stages.sold_slave.label>
+  <SoldSlave_Disapproved.stages.sold_slave.label>{PAWN_gender ? باع : باعت} عبداً</SoldSlave_Disapproved.stages.sold_slave.label>
   <!-- EN: I sold a person into slavery. I hope nothing terrible happens to them. -->
   <SoldSlave_Disapproved.stages.sold_slave.description>بعت شخصاً إلى العبودية. آمل ألا يحدث له شيء مريع.</SoldSlave_Disapproved.stages.sold_slave.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: sold slave -->
-  <SoldSlave_Honorable.stages.sold_slave.label>باع عبداً</SoldSlave_Honorable.stages.sold_slave.label>
+  <SoldSlave_Honorable.stages.sold_slave.label>{PAWN_gender ? باع : باعت} عبداً</SoldSlave_Honorable.stages.sold_slave.label>
   <!-- EN: I sold someone into slavery. It'll make people notice my stature. -->
   <SoldSlave_Honorable.stages.sold_slave.description>بعت شخصاً إلى العبودية. سيجعل الناس يلاحظون مقامي.</SoldSlave_Honorable.stages.sold_slave.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: sold slave -->
-  <SoldSlave_Horrible.stages.sold_slave.label>باع عبداً</SoldSlave_Horrible.stages.sold_slave.label>
+  <SoldSlave_Horrible.stages.sold_slave.label>{PAWN_gender ? باع : باعت} عبداً</SoldSlave_Horrible.stages.sold_slave.label>
   <!-- EN: I sold a person into slavery. I'm not sure I can forgive myself. -->
-  <SoldSlave_Horrible.stages.sold_slave.description>بعت شخصاً إلى العبودية. لست متأكداً من أنني أستطيع مسامحة نفسي.</SoldSlave_Horrible.stages.sold_slave.description>
+  <SoldSlave_Horrible.stages.sold_slave.description>بعت شخصاً إلى العبودية. لست {PAWN_gender ? متأكداً : متأكدةً} من أنني أستطيع مسامحة نفسي.</SoldSlave_Horrible.stages.sold_slave.description>
   
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: sold slave -->
   <SoldSlave_Know_Abhorrent.stages.sold_slave.label>باع عبداً</SoldSlave_Know_Abhorrent.stages.sold_slave.label>
+  <!-- EN: sold slave (social) -->
   <SoldSlave_Know_Abhorrent.stages.sold_slave.labelSocial>{OTHERPAWN_gender ? باع : باعت} عبداً</SoldSlave_Know_Abhorrent.stages.sold_slave.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -119,6 +124,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: sold slave -->
   <SoldSlave_Know_Disapproved.stages.sold_slave.label>باع عبداً</SoldSlave_Know_Disapproved.stages.sold_slave.label>
+  <!-- EN: sold slave (social) -->
   <SoldSlave_Know_Disapproved.stages.sold_slave.labelSocial>{OTHERPAWN_gender ? باع : باعت} عبداً</SoldSlave_Know_Disapproved.stages.sold_slave.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -130,6 +136,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: sold slave -->
   <SoldSlave_Know_Honorable.stages.sold_slave.label>باع عبداً</SoldSlave_Know_Honorable.stages.sold_slave.label>
+  <!-- EN: sold slave (social) -->
   <SoldSlave_Know_Honorable.stages.sold_slave.labelSocial>{OTHERPAWN_gender ? باع : باعت} عبداً</SoldSlave_Know_Honorable.stages.sold_slave.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -141,6 +148,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: sold slave -->
   <SoldSlave_Know_Horrible.stages.sold_slave.label>باع عبداً</SoldSlave_Know_Horrible.stages.sold_slave.label>
+  <!-- EN: sold slave (social) -->
   <SoldSlave_Know_Horrible.stages.sold_slave.labelSocial>{OTHERPAWN_gender ? باع : باعت} عبداً</SoldSlave_Know_Horrible.stages.sold_slave.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->

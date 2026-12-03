@@ -8,7 +8,7 @@
   <GhoulPositive.stages.ghoul.label>غول</GhoulPositive.stages.ghoul.label>
   
   <!-- EN: joyous -->
-  <Joyous.stages.joyous.label>مبتهج</Joyous.stages.joyous.label>
+  <Joyous.stages.joyous.label>{PAWN_gender ? مبتهج : مبتهجة}</Joyous.stages.joyous.label>
   
   <!-- EN: unsettling conversation -->
   <SpokeToDisturbing.stages.unsettling_conversation.label>محادثة مزعجة</SpokeToDisturbing.stages.unsettling_conversation.label>

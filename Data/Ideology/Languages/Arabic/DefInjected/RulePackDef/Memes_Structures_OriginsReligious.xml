@@ -12,14 +12,19 @@
     <li>adj->universal</li>
   -->
   <DietyTypeMakerAbrahamic.rulePack.rulesStrings>
-    <li>r_deityType->خالق [all]</li>
-    <li>r_deityType->إله [adj]</li>
+    <li>r_deityType(gender!=Female)->خالق [all]</li>
+    <li>r_deityType(gender==Female)->خالقة [all]</li>
+    <li>r_deityType(gender!=Female)->إله [adj]</li>
+    <li>r_deityType(gender==Female)->إلهة [adj]</li>
     <li>all->كل شيء</li>
     <li>all->الكل</li>
     <li>all->الكون</li>
-    <li>adj->قادر على كل شيء</li>
-    <li>adj->كلي القدرة</li>
-    <li>adj->كوني</li>
+    <li>adj(gender!=Female)->قادر على كل شيء</li>
+    <li>adj(gender==Female)->قادرة على كل شيء</li>
+    <li>adj(gender!=Female)->كلي القدرة</li>
+    <li>adj(gender==Female)->كلية القدرة</li>
+    <li>adj(gender!=Female)->كوني</li>
+    <li>adj(gender==Female)->كونية</li>
  </DietyTypeMakerAbrahamic.rulePack.rulesStrings>
   
   <!-- EN:

@@ -85,7 +85,7 @@
   <!-- EN: Rare catch -->
   <LetterLabelRareCatch>صيد نادر</LetterLabelRareCatch>
   <!-- EN: While fishing, {PAWN_nameDef} made an unusual catch -->
-  <LetterTextRareCatch>أثناء صيد السمك، حصل {PAWN_nameDef} على صيد غير معتاد</LetterTextRareCatch>
+  <LetterTextRareCatch>أثناء صيد السمك، {PAWN_gender ? حصل : حصلت} {PAWN_nameDef} على صيد غير معتاد</LetterTextRareCatch>
 
   <!-- Pursuing Mechanoids -->
   <!-- EN: Incoming mechanoids -->
@@ -122,7 +122,7 @@
   <!-- EN: Mechanoids deactivated -->
   <CerebrexCoreDestroyedLetterLabel>عُطّلت الميكانويدات</CerebrexCoreDestroyedLetterLabel>
   <!-- EN: By destroying the cerebrex core, {PAWN_nameDef} has deactivated mechanoids across the planet.\n\nThe mechanoid threat is over. -->
-  <CerebrexCoreDestroyedLetterText>بتدمير نواة سيريبريكس، عطّل {PAWN_nameDef} الميكانويدات في أنحاء الكوكب.\n\nانتهى تهديد الميكانويدات.</CerebrexCoreDestroyedLetterText>
+  <CerebrexCoreDestroyedLetterText>بتدمير نواة سيريبريكس، {PAWN_gender ? عطّل : عطّلت} {PAWN_nameDef} الميكانويدات في أنحاء الكوكب.\n\nانتهى تهديد الميكانويدات.</CerebrexCoreDestroyedLetterText>
 
   <!-- EN: Cerebrex node -->
   <CerebrexCoreScavengedLetterLabel>عقدة سيريبريكس</CerebrexCoreScavengedLetterLabel>
@@ -150,7 +150,7 @@
   <!-- EN: Insect lair -->
   <EnteredMegahiveLabel>وكر الحشرات</EnteredMegahiveLabel>
   <!-- EN: {PAWN_nameDef} has arrived in the depths of a massive underground insect lair. The air is heavy with the stench of insect secretions. -->
-  <EnteredMegahiveText>وصل {PAWN_nameDef} إلى أعماق وكر حشرات ضخم تحت الأرض. الهواء مثقل برائحة إفرازات الحشرات.</EnteredMegahiveText>
+  <EnteredMegahiveText>{PAWN_gender ? وصل : وصلت} {PAWN_nameDef} إلى أعماق وكر حشرات ضخم تحت الأرض. الهواء مثقل برائحة إفرازات الحشرات.</EnteredMegahiveText>
   <!-- EN: The gravcore signal is coming from somewhere behind the burrow walls. Attack the burrow walls to explore further. -->
   <EnteredMegahiveGravcoreExtra>تأتي إشارة نواة الجاذبية من مكان ما خلف جدران الجحر. هاجم جدران الجحر لاستكشاف المزيد.</EnteredMegahiveGravcoreExtra>
 

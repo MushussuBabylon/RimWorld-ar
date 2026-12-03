@@ -5,7 +5,7 @@
   <!-- EN: Rehumanized -->
   <ReHumanizedLabel>استعادة الإنسانية</ReHumanizedLabel>
   <!-- EN: {0_nameDef} has regained {0_possessive} connection to humanity. {0_nameDef}'s 'inhumanized' health condition has been removed. -->
-  <ReHumanizedText>استعاد {0_nameDef} صلتـ{0_possessive} بالإنسانية، وأُزيلت حالة 'اللاإنسانية' الصحية عن {0_nameDef}.</ReHumanizedText>
+  <ReHumanizedText>{0_gender ? استعاد : استعادت} {0_nameDef} صلتـ{0_possessive} بالإنسانية، وأُزيلت حالة 'اللاإنسانية' الصحية عن {0_nameDef}.</ReHumanizedText>
   <!-- EN: Warning from {0_nameDef} -->
   <WarningFromLabel>تحذير من {0_nameDef}</WarningFromLabel>
 
@@ -24,19 +24,19 @@
   <PsychicRitualCompleteLabel>اكتمل {0}</PsychicRitualCompleteLabel>
 
   <!-- EN: {INVOKER_nameDef} has finished performing {RITUAL_definite} ritual, sending out a psychic pulse that will attract entities. -->
-  <VoidProvocationCompletedText>أنهى {INVOKER_nameDef} أداء طقس {RITUAL_definite}، مرسلاً نبضة نفسية ستجذب الكيانات.</VoidProvocationCompletedText>
+  <VoidProvocationCompletedText>{INVOKER_gender ? أنهى : أنهت} {INVOKER_nameDef} أداء طقس {RITUAL_definite}، {INVOKER_gender ? مرسلاً : مرسلة} نبضة نفسية ستجذب الكيانات.</VoidProvocationCompletedText>
   <!-- EN: Prepare for what comes next. -->
   <VoidProvocationSucceeded>استعد لما هو آتٍ.</VoidProvocationSucceeded>
   <!-- EN: Unfortunately, your call has been left unanswered. -->
   <VoidProvocationFailed>للأسف، لم يُستجب لندائك.</VoidProvocationFailed>
   <!-- EN: In the process, {INVOKER_nameDef} glimpsed something horrifying beyond human understanding. The psychic darkness shocked {INVOKER_objective} into a short-term coma. -->
-  <VoidProvocationDarkPsychicShock>أثناء ذلك، لمح {INVOKER_nameDef} شيئاً مرعباً يفوق الإدراك البشري. فأدخلـ{INVOKER_objective} الظلام النفسي في غيبوبة قصيرة من شدة الصدمة.</VoidProvocationDarkPsychicShock>
+  <VoidProvocationDarkPsychicShock>أثناء ذلك، {INVOKER_gender ? لمح : لمحت} {INVOKER_nameDef} شيئاً مرعباً يفوق الإدراك البشري. فأدخلـ{INVOKER_objective} الظلام النفسي في غيبوبة قصيرة من شدة الصدمة.</VoidProvocationDarkPsychicShock>
   <!-- EN: {INVOKER_nameDef} has completed {RITUAL_definite} ritual, absorbing skills and memories of {TARGET_nameDef}. -->
-  <PhilophagyCompleteText>أكمل {INVOKER_nameDef} طقس {RITUAL_definite}، ممتصاً مهارات وذكريات {TARGET_nameDef}.</PhilophagyCompleteText>
+  <PhilophagyCompleteText>{INVOKER_gender ? أكمل : أكملت} {INVOKER_nameDef} طقس {RITUAL_definite}، {INVOKER_gender ? ممتصاً : ممتصة} مهارات وذكريات {TARGET_nameDef}.</PhilophagyCompleteText>
   <!-- EN: {0_nameDef} gained {1} XP in {2_label} -->
-  <PawnGainedXPInSkill>اكتسب {0_nameDef} {1} نقطة خبرة في {2_label}</PawnGainedXPInSkill>
+  <PawnGainedXPInSkill>{0_gender ? اكتسب : اكتسبت} {0_nameDef} {1} نقطة خبرة في {2_label}</PawnGainedXPInSkill>
   <!-- EN: {0_nameDef} lost {1} XP in {2_label} -->
-  <PawnLostXPInSkill>فقد {0_nameDef} {1} نقطة خبرة في {2_label}</PawnLostXPInSkill>
+  <PawnLostXPInSkill>{0_gender ? فقد : فقدت} {0_nameDef} {1} نقطة خبرة في {2_label}</PawnLostXPInSkill>
   <!-- EN: rising from skill level {0} to {1}. -->
   <PhilophagySkillLevelGained>مرتفعاً من مستوى المهارة {0} إلى {1}.</PhilophagySkillLevelGained>
   <!-- EN: falling from skill level {0} to {1}. -->
@@ -47,71 +47,71 @@
   <PhilophagyDamagedTarget>ألحقت العملية ضرراً بدماغ {TARGET_nameDef}، وأدخلتـ{TARGET_objective} في غيبوبة.</PhilophagyDamagedTarget>
 
   <!-- EN: {0_nameDef} has been imbued with death refusal. {0_pronoun} can now self-resurrect after dying.\n\nThe process has atrophied {0_nameDef}'s brain, causing {0_objective} to lose a total of {1} XP in {0_possessive} skills. -->
-  <ImbueDeathRefuralCompleteText>مُنح {0_nameDef} رفض الموت، و{0_pronoun} يستطيع الآن الإحياء الذاتي بعد الموت.\n\nتسببت العملية في ضمور دماغ {0_nameDef}، مما أدى إلى فقدانـ{0_objective} ما مجموعه {1} نقطة خبرة من مهاراتـ{0_possessive}.</ImbueDeathRefuralCompleteText>
+  <ImbueDeathRefuralCompleteText>{0_gender ? مُنح : مُنحت} {0_nameDef} رفض الموت، و{0_pronoun} {0_gender ? يستطيع : تستطيع} الآن الإحياء الذاتي بعد الموت.\n\nتسببت العملية في ضمور دماغ {0_nameDef}، مما أدى إلى فقدانـ{0_objective} ما مجموعه {1} نقطة خبرة من مهاراتـ{0_possessive}.</ImbueDeathRefuralCompleteText>
 
   <!-- EN: {0_nameDef} has completed {RITUAL_definite} ritual. Expect a herd of animals shortly. -->
-  <SummonAnimalsSuccessText>أكمل {0_nameDef} طقس {RITUAL_definite}. توقع وصول قطيع من الحيوانات قريباً.</SummonAnimalsSuccessText>
+  <SummonAnimalsSuccessText>{0_gender ? أكمل : أكملت} {0_nameDef} طقس {RITUAL_definite}. توقع وصول قطيع من الحيوانات قريباً.</SummonAnimalsSuccessText>
   <!-- EN: {0_nameDef} has completed {RITUAL_definite} ritual but something has gone terribly wrong! The ritual has attracted scaria-infected manhunting animals. Prepare for their arrival! -->
-  <SummonAnimalsFailureText>أكمل {0_nameDef} طقس {RITUAL_definite} ولكن حدث خطأ فادح! اجتذب الطقس حيوانات صائدة للبشر مصابة بالسكاريا. استعد لوصولها!</SummonAnimalsFailureText>
+  <SummonAnimalsFailureText>{0_gender ? أكمل : أكملت} {0_nameDef} طقس {RITUAL_definite} ولكن حدث خطأ فادح! اجتذب الطقس حيوانات صائدة للبشر مصابة بالسكاريا. استعد لوصولها!</SummonAnimalsFailureText>
   
   <!-- EN: {0_nameDef} has successfully completed {RITUAL_definite} ritual. Prepare for their arrival. -->
-  <SummonShamblersCompleteText>أكمل {0_nameDef} بنجاح طقس {RITUAL_definite}. استعد لوصولهم.</SummonShamblersCompleteText>
+  <SummonShamblersCompleteText>{0_gender ? أكمل : أكملت} {0_nameDef} بنجاح طقس {RITUAL_definite}. استعد لوصولهم.</SummonShamblersCompleteText>
 
   <!-- EN: They are attacking from multiple directions. -->
   <AttackingFromMultipleDirections>إنهم يهاجمون من اتجاهات متعددة.</AttackingFromMultipleDirections> 
 
   <!-- EN: {0_nameDef} has successfully completed {RITUAL_definite} ritual. The ritual had the following effects: -->
-  <ChronophagyCompleteText>أكمل {0_nameDef} بنجاح طقس {RITUAL_definite}. كانت للطقس التأثيرات التالية:</ChronophagyCompleteText>
+  <ChronophagyCompleteText>{0_gender ? أكمل : أكملت} {0_nameDef} بنجاح طقس {RITUAL_definite}. كانت للطقس التأثيرات التالية:</ChronophagyCompleteText>
   <!-- EN: {0_nameDef} aged {1} years -->
-  <ChronophagyTargetAged>تقدم {0_nameDef} في العمر {1} سنة</ChronophagyTargetAged>
+  <ChronophagyTargetAged>{0_gender ? تقدم : تقدمت} {0_nameDef} في العمر {1} سنة</ChronophagyTargetAged>
   <!-- EN: {0_nameDef} became {1} years younger -->
-  <ChronophagyInvokerRejuvenated>أصبح {0_nameDef} أصغر بـ{1} سنة</ChronophagyInvokerRejuvenated>
+  <ChronophagyInvokerRejuvenated>{0_gender ? أصبح : أصبحت} {0_nameDef} أصغر بـ{1} سنة</ChronophagyInvokerRejuvenated>
   <!-- EN: {0_nameDef} could not take the strain of the aging from the chronophagy ritual and died due to old age. -->
-  <ChronophagyTargetDiedOfOldAge>لم يتحمل {0_nameDef} وطأة الشيخوخة الناتجة عن طقس أكل الزمن، ومات بسبب تقدم العمر.</ChronophagyTargetDiedOfOldAge>
+  <ChronophagyTargetDiedOfOldAge>لم {0_gender ? يتحمل : تتحمل} {0_nameDef} وطأة الشيخوخة الناتجة عن طقس أكل الزمن، {0_gender ? ومات : وماتت} بسبب تقدم العمر.</ChronophagyTargetDiedOfOldAge>
   <!-- EN: While {0_nameDef} survived the chronophagy ritual, {0_pronoun} developed the following conditions -->
-  <ChronophagyTargetOldAgeDiseases>بينما نجا {0_nameDef} من طقس أكل الزمن، فقد أصيب {0_pronoun} بالحالات التالية</ChronophagyTargetOldAgeDiseases>
+  <ChronophagyTargetOldAgeDiseases>بينما {0_gender ? نجا : نجت} {0_nameDef} من طقس أكل الزمن، فقد {0_gender ? أصيب : أصيبت} {0_pronoun} بالحالات التالية</ChronophagyTargetOldAgeDiseases>
   <!-- EN: Additionally, the process has cured {0_nameDef} of the following ailments: -->
   <ChronophagyInvokerCuredDiseases>بالإضافة إلى ذلك، عالجت العملية {0_nameDef} من الأمراض التالية:</ChronophagyInvokerCuredDiseases>
   <!-- EN: and is now {0} years old -->
   <ChronophagyCurrentAge>ويبلغ الآن من العمر {0} سنة</ChronophagyCurrentAge>
 
   <!-- EN: {0_nameDef} has finished performing {RITUAL_definite} ritual. For the next {1}, everyone impacted by {RITUAL_definite} will be happier but work slower. -->
-  <PleasurePulseCompleteText>أنهى {0_nameDef} أداء طقس {RITUAL_definite}. ولمدة {1}، سيصبح جميع المتأثرين بـ{RITUAL_definite} أكثر سعادة ولكن أبطأ في العمل.</PleasurePulseCompleteText>
+  <PleasurePulseCompleteText>{0_gender ? أنهى : أنهت} {0_nameDef} أداء طقس {RITUAL_definite}. ولمدة {1}، سيصبح جميع المتأثرين بـ{RITUAL_definite} أكثر سعادة ولكن أبطأ في العمل.</PleasurePulseCompleteText>
 
   <!-- EN: {0_nameDef} has finished performing {RITUAL_definite} ritual. For the next {1}, everyone who heard the pulse will work faster but be more irritable. -->
-  <NeurosisPulseCompleteText>أنهى {0_nameDef} أداء طقس {RITUAL_definite}. ولمدة {1}، سيعمل كل من سمع النبضة بسرعة أكبر ولكنه سيكون أكثر انفعالاً.</NeurosisPulseCompleteText>
+  <NeurosisPulseCompleteText>{0_gender ? أنهى : أنهت} {0_nameDef} أداء طقس {RITUAL_definite}. ولمدة {1}، سيعمل كل من سمع النبضة بسرعة أكبر ولكنه سيكون أكثر انفعالاً.</NeurosisPulseCompleteText>
 
   <!-- EN: {0_nameDef} has finished performing {RITUAL_definite} ritual. Thick red droplets have begun to fall from the sky. Keep everyone indoors to prevent them from being driven berserk. -->
-  <BloodRainCompleteText>أنهى {0_nameDef} أداء طقس {RITUAL_definite}. بدأت قطرات حمراء كثيفة بالتساقط من السماء. أبقِ الجميع في الداخل لمنعهم من الهياج.</BloodRainCompleteText>
+  <BloodRainCompleteText>{0_gender ? أنهى : أنهت} {0_nameDef} أداء طقس {RITUAL_definite}. بدأت قطرات حمراء كثيفة بالتساقط من السماء. أبقِ الجميع في الداخل لمنعهم من الهياج.</BloodRainCompleteText>
 
   <!-- EN: {INVOKER_nameDef} has finished performing {RITUAL_definite} ritual, chaotically erasing {TARGET_nameDef}'s memories. -->
-  <BrainwipeCompleteText>أنهى {INVOKER_nameDef} أداء طقس {RITUAL_definite}، ماحياً ذكريات {TARGET_nameDef} بشكل فوضوي.</BrainwipeCompleteText>
+  <BrainwipeCompleteText>{INVOKER_gender ? أنهى : أنهت} {INVOKER_nameDef} أداء طقس {RITUAL_definite}، {INVOKER_gender ? ماحياً : ماحية} ذكريات {TARGET_nameDef} بشكل فوضوي.</BrainwipeCompleteText>
   <!-- EN: {TARGET_pronoun} will remain in a coma for {1}. -->
-  <BrainwipeTargetComa>سيبقى {TARGET_pronoun} في غيبوبة لمدة {1}.</BrainwipeTargetComa>
+  <BrainwipeTargetComa>{TARGET_gender ? سيبقى : ستبقى} {TARGET_pronoun} في غيبوبة لمدة {1}.</BrainwipeTargetComa>
   <!-- EN: {TARGET_nameDef} is no longer unwaveringly loyal. -->
   <BrainwipeUnwaveringlyLoyal>لم يعد ولاء {TARGET_nameDef} ثابتاً لا يتزعزع.</BrainwipeUnwaveringlyLoyal>
   <!-- EN: {TARGET_nameDef} has been re-humanized. -->
   <BrainwipeRehumanized>استُعيدت إنسانية {TARGET_nameDef}.</BrainwipeRehumanized>
 
   <!-- EN: {INVOKER_nameDef} has finished performing {RITUAL_definite} ritual and has consumed {TARGET_nameDef}'s psychic presence. -->
-  <PsychophagyCompleteText>أنهى {INVOKER_nameDef} أداء طقس {RITUAL_definite} والتهم الحضور النفسي لـ{TARGET_nameDef}.</PsychophagyCompleteText>
+  <PsychophagyCompleteText>{INVOKER_gender ? أنهى : أنهت} {INVOKER_nameDef} أداء طقس {RITUAL_definite} {INVOKER_gender ? والتهم : والتهمت} الحضور النفسي لـ{TARGET_nameDef}.</PsychophagyCompleteText>
   <!-- EN: {TARGET_nameDef} is now psychically deaf. The process has damaged {TARGET_nameDef}'s brain, putting {TARGET_objective} into a coma. -->
-  <PsychophagyTargetSurvived>أصبح {TARGET_nameDef} الآن أصم نفسياً. ألحقت العملية ضرراً بدماغ {TARGET_nameDef}، وأدخلتـ{TARGET_objective} في غيبوبة.</PsychophagyTargetSurvived>
+  <PsychophagyTargetSurvived>{TARGET_gender ? أصبح : أصبحت} {TARGET_nameDef} الآن {TARGET_gender ? أصم : صماء} نفسياً. ألحقت العملية ضرراً بدماغ {TARGET_nameDef}، وأدخلتـ{TARGET_objective} في غيبوبة.</PsychophagyTargetSurvived>
   
   <!-- EN: The process has liquified {TARGET_nameDef}'s brain, killing {TARGET_objective}. -->
   <PsychicRitualTargetBrainLiquified>أسالت العملية دماغ {TARGET_nameDef}، مما أدى إلى مقتلـ{TARGET_objective}.</PsychicRitualTargetBrainLiquified>
 
   <!-- EN: {0_nameDef} has finished performing {RITUAL_definite} ritual. Fleshbeasts are emerging from the ground! -->
-  <SummonFleshbeastsPlayerCompleteText>أنهى {0_nameDef} أداء طقس {RITUAL_definite}. وحوش اللحم تنبثق من الأرض!</SummonFleshbeastsPlayerCompleteText>
+  <SummonFleshbeastsPlayerCompleteText>{0_gender ? أنهى : أنهت} {0_nameDef} أداء طقس {RITUAL_definite}. وحوش اللحم تنبثق من الأرض!</SummonFleshbeastsPlayerCompleteText>
 
   <!-- EN: {INVOKER_nameDef} has finished infusing {TARGET_nameDef} with bioferrite. The ritual has twisted {TARGET_nameDef}'s mind and mutated {TARGET_possessive} body, creating a terrifying creature known as a ghoul. {INVOKER_nameDef} shares a psychic link with {TARGET_nameDef}, allowing {INVOKER_objective} to control {TARGET_nameDef}.\n\nGhouls eat raw meat to survive. If they go hungry, they can turn hostile. -->
-  <GhoulInfusionCompleteText>أنهى {INVOKER_nameDef} حقن {TARGET_nameDef} بالبايوفيرايت. شوّه الطقس عقل {TARGET_nameDef} وطفّر جسمـ{TARGET_possessive}، فنتج مخلوق مرعب يُعرف بالغول. يتشارك {INVOKER_nameDef} رابطاً نفسياً مع {TARGET_nameDef}، مما يتيح لـ{INVOKER_objective} التحكم بـ{TARGET_nameDef}.\n\nتقتات الغيلان على اللحم النيء كي تبقى على قيد الحياة. وإذا جاعت، فقد تصبح معادية.</GhoulInfusionCompleteText>
+  <GhoulInfusionCompleteText>{INVOKER_gender ? أنهى : أنهت} {INVOKER_nameDef} حقن {TARGET_nameDef} بالبايوفيرايت. شوّه الطقس عقل {TARGET_nameDef} وطفّر جسمـ{TARGET_possessive}، فنتج مخلوق مرعب يُعرف بالغول. {INVOKER_gender ? يتشارك : تتشارك} {INVOKER_nameDef} رابطاً نفسياً مع {TARGET_nameDef}، مما يتيح لـ{INVOKER_objective} التحكم بـ{TARGET_nameDef}.\n\nتقتات الغيلان على اللحم النيء كي تبقى على قيد الحياة. وإذا جاعت، فقد تصبح معادية.</GhoulInfusionCompleteText>
   
   <!-- EN: They might perform the ritual multiple times. You need to go stop them. -->
   <AttackersMayCastRitualMultipleTimes>قد يؤدون الطقس عدة مرات. عليك الذهاب وإيقافهم.</AttackersMayCastRitualMultipleTimes>
 
   <!-- EN: {INVOKER_nameDef} has finished performing {RITUAL_definite} ritual. By manipulating space and time, {INVOKER_nameDef} has abducted {TARGET_nameDef} of the {FACTION_name} faction. The terrifying nature of the ritual has put {TARGET_nameDef} into a short-term coma. -->
-  <SkipAbductionPlayerCompleteText>أنهى {INVOKER_nameDef} أداء طقس {RITUAL_definite}. بالتلاعب بالمكان والزمان، اختطف {INVOKER_nameDef} {TARGET_nameDef} من فصيل {FACTION_name}. الطبيعة المرعبة للطقس أودعت {TARGET_nameDef} في غيبوبة قصيرة.</SkipAbductionPlayerCompleteText>
+  <SkipAbductionPlayerCompleteText>{INVOKER_gender ? أنهى : أنهت} {INVOKER_nameDef} أداء طقس {RITUAL_definite}. بالتلاعب بالمكان والزمان، {INVOKER_gender ? اختطف : اختطفت} {INVOKER_nameDef} {TARGET_nameDef} من فصيل {FACTION_name}. الطبيعة المرعبة للطقس أودعت {TARGET_nameDef} في غيبوبة قصيرة.</SkipAbductionPlayerCompleteText>
 
   <!-- EN: Fleshmass response -->
   <FleshmassResponseLabel>استجابة الكتلة اللحمية</FleshmassResponseLabel> 
@@ -128,9 +128,9 @@
   <!-- EN: All void structures have been activated. The space around the void monolith has begun to shimmer. Get ready. -->
   <VoidAwakeningStageTwoStructuresActivatedText>تم تفعيل جميع بنى الفراغ. بدأ الفضاء حول مسلة الفراغ بالتألق. استعد.</VoidAwakeningStageTwoStructuresActivatedText> 
   <!-- EN: {STUDIER_nameDef} teleported -->
-  <VoidAwakeningFinalStructuresActivatedLabel>نُقل {STUDIER_nameDef} آنياً</VoidAwakeningFinalStructuresActivatedLabel> 
+  <VoidAwakeningFinalStructuresActivatedLabel>{STUDIER_gender ? نُقل : نُقلت} {STUDIER_nameDef} آنياً</VoidAwakeningFinalStructuresActivatedLabel> 
   <!-- EN: {STUDIER_nameDef} has activated the monolith and been ripped from our spacetime into another place.\n\n{STUDIER_pronoun} finds {STUDIER_objective}self in a room of jagged metallic spikes. Every surface is slick with dark fluid and the air vibrates with power.\n\nThis metal hell is a connecting channel to an inhuman hyperintelligence. -->
-  <VoidAwakeningFinalStructuresActivatedText>لقد فعّل {STUDIER_nameDef} المسلة ومُزّق من زمكاننا إلى مكان آخر.\n\nويجد {STUDIER_pronoun} نفسـ{STUDIER_objective} في غرفة تملؤها أشواك معدنية حادة. كل سطح زلق بسائل داكن، والهواء يهتز بالطاقة.\n\nجحيم المعدن هذا قناة اتصال بذكاء فائق غير بشري.</VoidAwakeningFinalStructuresActivatedText> 
+  <VoidAwakeningFinalStructuresActivatedText>لقد {STUDIER_gender ? فعّل : فعّلت} {STUDIER_nameDef} المسلة {STUDIER_gender ? ومُزّق : ومُزّقت} من زمكاننا إلى مكان آخر.\n\n{STUDIER_gender ? ويجد : وتجد} {STUDIER_pronoun} نفسـ{STUDIER_objective} في غرفة تملؤها أشواك معدنية حادة. كل سطح زلق بسائل داكن، والهواء يهتز بالطاقة.\n\nجحيم المعدن هذا قناة اتصال بذكاء فائق غير بشري.</VoidAwakeningFinalStructuresActivatedText> 
   <!-- EN: Shambler assault -->
   <VoidAwakeningShamblerArrivalLabel>هجوم المترنحين</VoidAwakeningShamblerArrivalLabel>
   <!-- EN: A horde of shamblers have been attracted by the void structures. Get ready! -->
@@ -150,17 +150,17 @@
   <!-- EN: Embrace the void -->
   <VoidAwakeningBreadcrumbLetterLabel>احتضن الفراغ</VoidAwakeningBreadcrumbLetterLabel>
   <!-- EN: While interacting with the void structure, {PAWN_nameDef} saw a vision of the void. For a moment {PAWN_pronoun} swam the black ocean of infinite depth and felt its endless inhuman power.\n\n{PAWN_nameDef} thinks there may be a way to control that power by embracing the void. If you were to permanently open the conduit to the void, rather than shutting it down, it could offer untold possibilities. -->
-  <VoidAwakeningBreadcrumbLetterText>أثناء تفاعل {PAWN_nameDef} مع بنية الفراغ، شهد رؤيا للفراغ. للحظة، سبح {PAWN_pronoun} في المحيط الأسود اللامتناهي العمق وشعر بقوته اللامحدودة غير البشرية.\n\nيعتقد {PAWN_nameDef} أنه قد تكون هناك طريقة للتحكم بتلك القوة عبر احتضان الفراغ. إذا ما فُتحت القناة إلى الفراغ بشكل دائم، بدلاً من إغلاقها، فقد يتيح ذلك إمكانيات لا حصر لها.</VoidAwakeningBreadcrumbLetterText>
+  <VoidAwakeningBreadcrumbLetterText>أثناء تفاعل {PAWN_nameDef} مع بنية الفراغ، {PAWN_gender ? شهد : شهدت} رؤيا للفراغ. للحظة، {PAWN_gender ? سبح : سبحت} {PAWN_pronoun} في المحيط الأسود اللامتناهي العمق {PAWN_gender ? وشعر : وشعرت} بقوته اللامحدودة غير البشرية.\n\n{PAWN_gender ? يعتقد : تعتقد} {PAWN_nameDef} أنه قد تكون هناك طريقة للتحكم بتلك القوة عبر احتضان الفراغ. إذا ما فُتحت القناة إلى الفراغ بشكل دائم، بدلاً من إغلاقها، فقد يتيح ذلك إمكانيات لا حصر لها.</VoidAwakeningBreadcrumbLetterText>
 
   <!-- Void node -->
   <!-- EN: {PAWN_nameDef} returns -->
-  <VoidNodeReturnedLabel>يعود {PAWN_nameDef}</VoidNodeReturnedLabel>
+  <VoidNodeReturnedLabel>{PAWN_gender ? يعود : تعود} {PAWN_nameDef}</VoidNodeReturnedLabel>
   <!-- EN: {PAWN_nameDef} has reappeared. -->
-  <VoidNodeReturnedMessage>ظهر {PAWN_nameDef} مجدداً.</VoidNodeReturnedMessage>
+  <VoidNodeReturnedMessage>{PAWN_gender ? ظهر : ظهرت} {PAWN_nameDef} مجدداً.</VoidNodeReturnedMessage>
   <!-- EN: {PAWN_nameDef} has reappeared.\n\n{PAWN_pronoun} looks withered by the inhuman thought-patterns of the void. All traces of humanity have left {PAWN_possessive} eyes.\n\n{PAWN_nameDef}'s mind and body are now permanently linked to the dark void of inhuman rage. Powered by this new connection, {PAWN_nameDef} no longer feels tethered to mortal needs like comfort or sleep. {PAWN_pronoun} has gained the ability to induce terror in others using the power of the void.\n\nThe monolith is awakened. It hums louder with {PAWN_nameDef}'s reappearance, a reminder that its connection to the void has been opened and made permanent. -->
-  <EmbracedVoidText>ظهر {PAWN_nameDef} مجدداً.\n\nيبدو {PAWN_pronoun} ذاوياً بفعل أنماط التفكير غير البشرية للفراغ. وقد اختفت كل آثار الإنسانية من عينيـ{PAWN_possessive}.\n\nأصبح عقل وجسم {PAWN_nameDef} مرتبطين الآن بشكل دائم بالفراغ المظلم للغضب غير البشري. وبفضل هذا الاتصال الجديد، لم يعد {PAWN_nameDef} يشعر بأنه مقيد بالاحتياجات البشرية كالراحة أو النوم. واكتسب {PAWN_pronoun} القدرة على بث الرعب في الآخرين بقوة الفراغ.\n\nاستيقظت المسلة. فهي تطنّ بصوت أعلى مع عودة {PAWN_nameDef}، تذكيراً بأن اتصالها بالفراغ قد انفتح وأصبح دائماً.</EmbracedVoidText>
+  <EmbracedVoidText>{PAWN_gender ? ظهر : ظهرت} {PAWN_nameDef} مجدداً.\n\n{PAWN_gender ? يبدو : تبدو} {PAWN_pronoun} {PAWN_gender ? ذاوياً : ذاوية} بفعل أنماط التفكير غير البشرية للفراغ. وقد اختفت كل آثار الإنسانية من عينيـ{PAWN_possessive}.\n\nأصبح عقل وجسم {PAWN_nameDef} مرتبطين الآن بشكل دائم بالفراغ المظلم للغضب غير البشري. وبفضل هذا الاتصال الجديد، لم {PAWN_gender ? يعد : تعد} {PAWN_nameDef} {PAWN_gender ? يشعر : تشعر} {PAWN_gender ? بأنه : بأنها} {PAWN_gender ? مقيد : مقيدة} بالاحتياجات البشرية كالراحة أو النوم. {PAWN_gender ? واكتسب : واكتسبت} {PAWN_pronoun} القدرة على بث الرعب في الآخرين بقوة الفراغ.\n\nاستيقظت المسلة. فهي تطنّ بصوت أعلى مع عودة {PAWN_nameDef}، تذكيراً بأن اتصالها بالفراغ قد انفتح وأصبح دائماً.</EmbracedVoidText>
   <!-- EN: {PAWN_nameDef} has reappeared. {PAWN_pronoun} is weary from {PAWN_possessive} efforts, but otherwise healthy.\n\nBy closing the channel to the void, {PAWN_nameDef} has stopped any more unnatural phenomena from entering our world. Hostile entities in the area have all fallen to the ground, lifeless.\n\nTales of {PAWN_possessive} heroism are sure to spread far and wide. -->
-  <DisruptedLinkText>ظهر {PAWN_nameDef} مجدداً. {PAWN_pronoun} مرهق من جهود{PAWN_possessive}، لكنه بصحة جيدة عدا ذلك.\n\nبإغلاق القناة إلى الفراغ، أوقف {PAWN_nameDef} أي ظواهر غير طبيعية أخرى من دخول عالمنا. جميع الكيانات المعادية في المنطقة سقطت على الأرض، هامدة.\n\nمن المؤكد أن حكايات بطولتـ{PAWN_possessive} ستنتشر في كل مكان.</DisruptedLinkText>
+  <DisruptedLinkText>{PAWN_gender ? ظهر : ظهرت} {PAWN_nameDef} مجدداً. {PAWN_pronoun} {PAWN_gender ? مرهق : مرهقة} من جهود{PAWN_possessive}، {PAWN_gender ? لكنه : لكنها} بصحة جيدة عدا ذلك.\n\nبإغلاق القناة إلى الفراغ، {PAWN_gender ? أوقف : أوقفت} {PAWN_nameDef} أي ظواهر غير طبيعية أخرى من دخول عالمنا. جميع الكيانات المعادية في المنطقة سقطت على الأرض، هامدة.\n\nمن المؤكد أن حكايات بطولتـ{PAWN_possessive} ستنتشر في كل مكان.</DisruptedLinkText>
   <!-- EN: fleshcrafting -->
   <RewardFleshcraftingAbility>نحت اللحم</RewardFleshcraftingAbility>
   <!-- EN: slaughter -->
@@ -172,7 +172,7 @@
   <!-- EN: Duplicate sickness -->
   <DuplicateSicknessLabel>داء القرين</DuplicateSicknessLabel>
   <!-- EN: Both {0_nameDef} and {0_possessive} duplicate are feeling unwell. Their condition seems to be related to the duplication process and is worsening. The psychic connection that binds them is causing them to slowly lose consciousness. The condition won't get better until one of them dies. -->
-  <DuplicateSicknessText>يشعر كل من {0_nameDef} وقرينـ{0_possessive} بالتوعك. يبدو أن حالتهما مرتبطة بعملية الاستنساخ وهي تزداد سوءاً. الرابط النفسي الذي يجمعهما يتسبب في فقدانهما للوعي ببطء. لن تتحسن الحالة حتى يموت أحدهما.</DuplicateSicknessText>
+  <DuplicateSicknessText>{0_gender ? يشعر : تشعر} كل من {0_nameDef} وقرينـ{0_possessive} بالتوعك. يبدو أن حالتهما مرتبطة بعملية الاستنساخ وهي تزداد سوءاً. الرابط النفسي الذي يجمعهما يتسبب في فقدانهما للوعي ببطء. لن تتحسن الحالة حتى يموت أحدهما.</DuplicateSicknessText>
 
   <!-- Frenzied animals -->
   <!-- EN: Frenzied animals -->
@@ -208,9 +208,9 @@
   <!-- EN: The last of the nightmarish pillars has collapsed. The unnatural darkness has begun to dissipate. Colonists breathe a sigh of relief in the clear air. -->
   <DarknessLiftingEarlyLetterText>انهار آخر الأعمدة الكابوسية. بدأ الظلام غير الطبيعي بالانقشاع. تنفس المستعمرون الصعداء في الهواء النقي.</DarknessLiftingEarlyLetterText>
   <!-- EN: {0_nameDef} attacked -->
-  <PawnAttackedInDarknessLabel>هوجم {0_nameDef}</PawnAttackedInDarknessLabel>
+  <PawnAttackedInDarknessLabel>{0_gender ? هوجم : هوجمت} {0_nameDef}</PawnAttackedInDarknessLabel>
   <!-- EN: Something in the darkness has attacked {0_nameDef}!\n\nThese attacks will continue until {0_pronoun} is safely in the light. -->
-  <PawnAttackedInDarknessText>هاجم شيء ما في الظلام {0_nameDef}!\n\nستستمر هذه الهجمات حتى يصبح {0_pronoun} في أمان تحت الضوء.</PawnAttackedInDarknessText>
+  <PawnAttackedInDarknessText>هاجم شيء ما في الظلام {0_nameDef}!\n\nستستمر هذه الهجمات حتى {0_gender ? يصبح : تصبح} {0_pronoun} في أمان تحت الضوء.</PawnAttackedInDarknessText>
   <!-- EN: Noctol attack -->
   <NoctolAttackLetterLabel>هجوم الليلي</NoctolAttackLetterLabel>
   <!-- EN: The darkness has begun to stir. Inhuman chittering sounds emerge from somewhere within the inky black.\n\nBlack, insect-like noctols will attack from the darkness soon. -->
@@ -244,7 +244,7 @@
   <!-- EN: A transport pod carrying a ravenous hostile ghoul has landed nearby.\n\nThe ghoul is currently in shock, but it will soon recover and attack anyone it sees. It can be captured to a holding platform for further study.\n\nCapture or kill it before it wakes. -->
   <GhoulPodCrashText>هبطت في الجوار كبسولة نقل تحمل غولاً معادياً شديد الجوع.\n\nالغول حالياً في حالة صدمة، لكنه سيتعافى قريباً ويهاجم أي شخص يراه. يمكن أسره ووضعه على منصة احتجاز لمزيد من الدراسة.\n\nأسره أو اقتله قبل أن يستيقظ.</GhoulPodCrashText>
   <!-- EN: A transport pod carrying a ravenous hostile ghoul has landed nearby. On closer inspection, it appears to be {PAWN_nameDef}, a previous member of your crew.\n\nThe ghoul is currently in shock, but it will soon recover and attack anyone it sees. It can be captured to a holding platform for further study.\n\nCapture or kill it before it wakes. -->
-  <GhoulPodCrashStartingPawnText>هبطت في الجوار كبسولة نقل تحمل غولاً معادياً شديد الجوع. وعند التمعن في الأمر، يبدو أنه {PAWN_nameDef}، أحد أفراد طاقمك السابقين.\n\nالغول حالياً في حالة صدمة، لكنه سيتعافى قريباً ويهاجم أي شخص يراه. يمكن أسره ووضعه على منصة احتجاز لمزيد من الدراسة.\n\nأسره أو اقتله قبل أن يستيقظ.</GhoulPodCrashStartingPawnText>
+  <GhoulPodCrashStartingPawnText>هبطت في الجوار كبسولة نقل تحمل غولاً معادياً شديد الجوع. وعند التمعن في الأمر، يبدو أنه {PAWN_nameDef}، {PAWN_gender ? أحد أفراد طاقمك السابقين : إحدى عضوات طاقمك السابقات}.\n\nالغول حالياً في حالة صدمة، لكنه سيتعافى قريباً ويهاجم أي شخص يراه. يمكن أسره ووضعه على منصة احتجاز لمزيد من الدراسة.\n\nأسره أو اقتله قبل أن يستيقظ.</GhoulPodCrashStartingPawnText>
 
   <!-- Entity codex -->
   <!-- EN: New research available -->
@@ -282,13 +282,13 @@
   <!-- EN: Golden cube -->
   <GoldenCubeArrivalLabel>مكعب ذهبي</GoldenCubeArrivalLabel>
   <!-- EN: A strange cube has landed nearby. It shines like gold but is impossible to scratch. It's light and warm to the touch. The way light plays across its surface is captivating.\n\n{PAWN_nameDef} feels inexplicably drawn to the cube.\n\nStudy the cube to learn more about it. -->
-  <GoldenCubeArrivalText>هبط مكعب غريب في الجوار. يلمع كالذهب لكن يستحيل خدشه. إنه خفيف ودافئ عند اللمس، وانعكاس الضوء على سطحه آسر.\n\nيشعر {PAWN_nameDef} بانجذاب لا يمكن تفسيره نحو المكعب.\n\nادرس المكعب لمعرفة المزيد عنه.</GoldenCubeArrivalText>
+  <GoldenCubeArrivalText>هبط مكعب غريب في الجوار. يلمع كالذهب لكن يستحيل خدشه. إنه خفيف ودافئ عند اللمس، وانعكاس الضوء على سطحه آسر.\n\n{PAWN_gender ? يشعر : تشعر} {PAWN_nameDef} بانجذاب لا يمكن تفسيره نحو المكعب.\n\nادرس المكعب لمعرفة المزيد عنه.</GoldenCubeArrivalText>
 
   <!-- EN: Void curiosity -->
   <VoidCuriosityLabel>فضول الفراغ</VoidCuriosityLabel>
   <!-- EN: {PAWN_nameDef} has begun to fixate on the void, and wishes to investigate it using the void provocation ritual.\n\nUse the void provocation ritual to discover and capture entities. Captured entities can be studied to complete Anomaly research projects, or connected to a bioferrite harvester to generate bioferrite.\n\nPlace a psychic ritual spot to perform the void provocation ritual. -->
-  <VoidCuriosityText_Researched>بدأ {PAWN_nameDef} يركز على الفراغ بهوس، ويرغب في استكشافه عبر طقس استفزاز الفراغ.\n\nاستخدم طقس استفزاز الفراغ لاكتشاف الكيانات وأسرها. يمكن دراسة الكيانات المأسورة لإكمال مشاريع بحث الشذوذ، أو توصيلها بحاصدة البايوفيرايت لتوليد البايوفيرايت.\n\nضع مكان الطقس النفسي لأداء طقس استفزاز الفراغ.</VoidCuriosityText_Researched>
+  <VoidCuriosityText_Researched>{PAWN_gender ? بدأ : بدأت} {PAWN_nameDef} {PAWN_gender ? يركز : تركز} على الفراغ بهوس، {PAWN_gender ? ويرغب : وترغب} في استكشافه عبر طقس استفزاز الفراغ.\n\nاستخدم طقس استفزاز الفراغ لاكتشاف الكيانات وأسرها. يمكن دراسة الكيانات المأسورة لإكمال مشاريع بحث الشذوذ، أو توصيلها بحاصدة البايوفيرايت لتوليد البايوفيرايت.\n\nضع مكان الطقس النفسي لأداء طقس استفزاز الفراغ.</VoidCuriosityText_Researched>
   <!-- EN: {PAWN_nameDef} has begun to fixate on the void, and wishes to investigate it using the void provocation ritual.\n\nUse the void provocation ritual to discover and capture entities. Captured entities can be studied to complete Anomaly research projects, or connected to a bioferrite harvester to generate bioferrite.\n\nResearch void provocation, then place a psychic ritual spot to perform the ritual. -->
-  <VoidCuriosityText_NotResearched>بدأ {PAWN_nameDef} يركز على الفراغ بهوس، ويرغب في استكشافه عبر طقس استفزاز الفراغ.\n\nاستخدم طقس استفزاز الفراغ لاكتشاف الكيانات وأسرها. يمكن دراسة الكيانات المأسورة لإكمال مشاريع بحث الشذوذ، أو توصيلها بحاصدة البايوفيرايت لتوليد البايوفيرايت.\n\nابحث عن استفزاز الفراغ، ثم ضع مكان الطقس النفسي لأداء الطقس.</VoidCuriosityText_NotResearched>
+  <VoidCuriosityText_NotResearched>{PAWN_gender ? بدأ : بدأت} {PAWN_nameDef} {PAWN_gender ? يركز : تركز} على الفراغ بهوس، {PAWN_gender ? ويرغب : وترغب} في استكشافه عبر طقس استفزاز الفراغ.\n\nاستخدم طقس استفزاز الفراغ لاكتشاف الكيانات وأسرها. يمكن دراسة الكيانات المأسورة لإكمال مشاريع بحث الشذوذ، أو توصيلها بحاصدة البايوفيرايت لتوليد البايوفيرايت.\n\nابحث عن استفزاز الفراغ، ثم ضع مكان الطقس النفسي لأداء الطقس.</VoidCuriosityText_NotResearched>
 
 </LanguageData>

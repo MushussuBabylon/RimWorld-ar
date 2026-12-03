@@ -7,13 +7,13 @@
   <!-- EN: Summoning the {LEADERKIND_label} threat will summon the following hostile mechanoids:\n\n{PAWNS}\n\nThe mechanoids will arrive in the next few hours or days. Are you ready to fight? -->
   <BossgroupWarningDialog>استدعاء تهديد {LEADERKIND_label} سيستدعي الميكانويدات المعادية التالية:\n\n{PAWNS}\n\nستصل الميكانويدات في الساعات أو الأيام القليلة القادمة. هل أنت مستعد للقتال؟</BossgroupWarningDialog>
   <!-- EN: {PAWN_labelShort} is downed. -->
-  <MechControllerDowned>{PAWN_labelShort} مطروح أرضاً.</MechControllerDowned>
+  <MechControllerDowned>{PAWN_labelShort} {PAWN_gender ? مطروح : مطروحة} أرضاً.</MechControllerDowned>
   <!-- EN: {PAWN_labelShort} is a prisoner. -->
-  <MechControllerImprisoned>{PAWN_labelShort} سجين.</MechControllerImprisoned>
+  <MechControllerImprisoned>{PAWN_labelShort} {PAWN_gender ? سجين : سجينة}.</MechControllerImprisoned>
   <!-- EN: {PAWN_labelShort} is inside {CONTAINER} -->
   <MechControllerInsideContainer>{PAWN_labelShort} داخل {CONTAINER}</MechControllerInsideContainer>
   <!-- EN: {PAWN_labelShort} has insufficient bandwidth -->
-  <MechControllerInsufficientBandwidth>{PAWN_labelShort} لديه عرض نطاق غير كافٍ</MechControllerInsufficientBandwidth>
+  <MechControllerInsufficientBandwidth>{PAWN_labelShort} {PAWN_gender ? لديه : لديها} عرض نطاق غير كافٍ</MechControllerInsufficientBandwidth>
   <!-- EN: {PAWN_labelShort} is in a '{MENTALSTATE_label}' mental state. -->
   <MechControllerMentalState>{PAWN_labelShort} في حالة عقلية '{MENTALSTATE_label}'.</MechControllerMentalState>
   <!-- EN: Do you really want to permanently disassemble {0}?\n\nPermanently disassembling {0} will recover -->
@@ -77,7 +77,7 @@
   <!-- EN: Select xenogerm -->
   <SelectXenogerm>اختر الزينوجرم</SelectXenogerm>
   <!-- EN: Warning: {PAWN_nameDef}'s genes are currently regrowing. If {PAWN_pronoun} implants {PAWN_possessive} xenogerm before {PAWN_possessive} genes are fully regrown, it will kill {PAWN_objective}.\n\nAre you sure you wish to continue? -->
-  <WarningPawnWillDieFromReimplanting>تحذير: مورثات {PAWN_nameDef} تعاود النمو حالياً. إذا زرع {PAWN_pronoun} زينوجرمـ{PAWN_possessive} قبل أن تكتمل مورثاتـ{PAWN_possessive} نمواً، فإن ذلك سيقتلـ{PAWN_objective}.\n\nهل أنت متأكد أنك تريد المتابعة؟</WarningPawnWillDieFromReimplanting>
+  <WarningPawnWillDieFromReimplanting>تحذير: مورثات {PAWN_nameDef} تعاود النمو حالياً. إذا {PAWN_gender ? زرع : زرعت} {PAWN_pronoun} زينوجرمـ{PAWN_possessive} قبل أن تكتمل مورثاتـ{PAWN_possessive} نمواً، فإن ذلك سيقتلـ{PAWN_objective}.\n\nهل أنت متأكد أنك تريد المتابعة؟</WarningPawnWillDieFromReimplanting>
   <!-- EN: Not enough archite capsules. -->
   <NotEnoughArchites>لا توجد كبسولات آركايت كافية.</NotEnoughArchites>
   <!-- EN: Xenogenes are genes derived from an implanted xenogerm. If the xenogerm is removed or replaced, the xenogenes go with it. Since xenogenes are not part of the organism's own germline DNA, they are not passed to children. -->
@@ -219,7 +219,7 @@
 
   <!-- Deathrest -->
   <!-- EN: Waking {PAWN_nameDef} before {MINDURATION} has passed will interrupt {PAWN_possessive} deathrest, leaving {PAWN_objective} sick for days while {PAWN_pronoun} recovers. Waking early means {PAWN_nameDef} will not benefit from any deathrest buildings. {PAWN_pronoun} has been deathresting for {CURDURATION}.\n\nAre you sure you wish to wake {PAWN_nameDef}? -->
-  <WarningWakingInterruptsDeathrest>إيقاظ {PAWN_nameDef} قبل مرور {MINDURATION} سيقاطع سبات الموت الخاص بـ{PAWN_possessive}، مما يتركـ{PAWN_objective} في حالة مرض لأيام بينما {PAWN_pronoun} يتعافى. الاستيقاظ المبكر يعني أن {PAWN_nameDef} لن يستفيد من أي من مباني سبات الموت. {PAWN_pronoun} في سبات الموت منذ {CURDURATION}.\n\nهل أنت متأكد أنك تريد إيقاظ {PAWN_nameDef}؟</WarningWakingInterruptsDeathrest>
+  <WarningWakingInterruptsDeathrest>إيقاظ {PAWN_nameDef} قبل مرور {MINDURATION} سيقاطع سبات الموت الخاص بـ{PAWN_possessive}، مما يتركـ{PAWN_objective} في حالة مرض لأيام بينما {PAWN_pronoun} {PAWN_gender ? يتعافى : تتعافى}. الاستيقاظ المبكر يعني أن {PAWN_nameDef} لن {PAWN_gender ? يستفيد : تستفيد} من أي من مباني سبات الموت. {PAWN_pronoun} في سبات الموت منذ {CURDURATION}.\n\nهل أنت متأكد أنك تريد إيقاظ {PAWN_nameDef}؟</WarningWakingInterruptsDeathrest>
 
   <!-- Text motes -->
   <!-- EN: {0} wounds tended -->
@@ -271,7 +271,7 @@
 
   <!-- Pregnancy -->
   <!-- EN: {PAWN_nameDef} is away. -->
-  <PawnIsAway>{PAWN_nameDef} غائب.</PawnIsAway>
+  <PawnIsAway>{PAWN_nameDef} {PAWN_gender ? غائب : غائبة}.</PawnIsAway>
   <!-- EN: {PAWN1_nameDef} and {PAWN2_nameDef} are the same gender. -->
   <PawnsHaveSameGender>{PAWN1_nameDef} و {PAWN2_nameDef} من الجنس نفسه.</PawnsHaveSameGender>
   <!-- EN: {PAWN1_nameDef} and {PAWN2_nameDef} are sterile. -->
@@ -281,13 +281,13 @@
   <!-- EN: {PAWN1_nameDef} and {PAWN2_nameDef} are infertile. -->
   <PawnsAreInfertile>{PAWN1_nameDef} و {PAWN2_nameDef} غير خصبين.</PawnsAreInfertile>
   <!-- EN: {PAWN_nameDef} is infertile. -->
-  <PawnIsInfertile>{PAWN_nameDef} غير خصب.</PawnIsInfertile>
+  <PawnIsInfertile>{PAWN_nameDef} غير {PAWN_gender ? خصب : خصبة}.</PawnIsInfertile>
   <!-- EN: {PAWN1_nameDef} and {PAWN2_nameDef} are too young to have children. -->
   <PawnsAreTooYoung>{PAWN1_nameDef} و {PAWN2_nameDef} صغيران جداً على إنجاب الأطفال.</PawnsAreTooYoung>
   <!-- EN: {PAWN_nameDef} is too young to have children. -->
-  <PawnIsTooYoung>{PAWN_nameDef} صغير جداً على إنجاب الأطفال.</PawnIsTooYoung>
+  <PawnIsTooYoung>{PAWN_nameDef} {PAWN_gender ? صغير : صغيرة} جداً على إنجاب الأطفال.</PawnIsTooYoung>
   <!-- EN: {PAWN_nameDef} is dead. -->
-  <PawnIsDead>{PAWN_nameDef} ميت.</PawnIsDead>
+  <PawnIsDead>{PAWN_nameDef} {PAWN_gender ? ميت : ميتة}.</PawnIsDead>
 
   <!-- EN: Placing {PAWN_nameDef} into cryptosleep will strain {PAWN_possessive} psychic bond with {BOND_nameDef}, causing stress to both partners.\n\nAre you sure you want to continue? -->
   <PsychicBondDistanceWillBeActive_Cryptosleep>وضع {PAWN_nameDef} في سبات تجميدي سيضغط على رابطتـ{PAWN_possessive} النفسية مع {BOND_nameDef}، مما يسبب الإجهاد لكلا الشريكين.\n\nهل أنت متأكد أنك تريد المتابعة؟</PsychicBondDistanceWillBeActive_Cryptosleep>
@@ -303,27 +303,27 @@
   <!-- EN: {0} squeals a string of curses into the microphone and disconnects. -->
   <PigFactionGreetingHostile>{0} يصرخ بسيل من الشتائم في الميكروفون ويقطع الاتصال.</PigFactionGreetingHostile>
   <!-- EN: Oinking angrily, {0} demands that you make a gesture of unity, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed. Until then, {0_pronoun} is unwilling to talk.\n\nSnorting an insult, {0_pronoun} disconnects. -->
-  <PigFactionGreetingHostileAppreciative>ينخر {0} بغضب ويطالبك بتقديم بادرة وحدة، مثل إحضار هدايا إلى إحدى مستوطناتـ{0_possessive} أو إطلاق سراح سجناء فصيلـ{0_possessive} دون أذى. وحتى ذلك الحين، {0_pronoun} غير مستعد للتحدث.\n\n{0_pronoun} يشخر بإهانة ثم يقطع الاتصال.</PigFactionGreetingHostileAppreciative>
+  <PigFactionGreetingHostileAppreciative>{0_gender ? ينخر : تنخر} {0} بغضب ويطالبك بتقديم بادرة وحدة، مثل إحضار هدايا إلى إحدى مستوطناتـ{0_possessive} أو إطلاق سراح سجناء فصيلـ{0_possessive} دون أذى. وحتى ذلك الحين، {0_pronoun} غير {0_gender ? مستعد : مستعدة} للتحدث.\n\n{0_pronoun} {0_gender ? يشخر : تشخر} بإهانة ثم {0_gender ? يقطع : تقطع} الاتصال.</PigFactionGreetingHostileAppreciative>
   <!-- EN: {0} oinks a greeting and asks what business you need done. -->
   <PigFactionGreetingWary>{0} ينخر تحية ويسأل عن الأمر الذي تحتاج إلى إنجازه.</PigFactionGreetingWary>
   <!-- EN: Oinking enthusiastically, {0} greets {NEGOTIATOR_labelShort} and asks what {LEADER_pronoun} can do to help you. -->
-  <PigFactionGreetingWarm>ينخر {0} بحماس ويحيي {NEGOTIATOR_labelShort} ويسأل عما يمكن أن يفعله {LEADER_pronoun} لمساعدتك.</PigFactionGreetingWarm>
+  <PigFactionGreetingWarm>{LEADER_gender ? ينخر : تنخر} {0} بحماس {LEADER_gender ? ويحيي : وتحيي} {NEGOTIATOR_labelShort} {LEADER_gender ? ويسأل : وتسأل} عما يمكن أن {LEADER_gender ? يفعله : تفعله} {LEADER_pronoun} لمساعدتك.</PigFactionGreetingWarm>
   <!-- EN: {0} agrees to send pigskin fighters to help you. -->
   <PigMilitaryAidSent>يوافق {0} على إرسال مقاتلين شبيهي خنزير لمساعدتك.</PigMilitaryAidSent>
 
   <!-- EN: {0} roars into the microphone and disconnects. -->
   <YttakinFactionGreetingHostile>{0} يزأر في الميكروفون ويقطع الاتصال.</YttakinFactionGreetingHostile>
   <!-- EN: Growling under {0_possessive} breath, {0} demands that you make a gesture of friendship, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed. Until then, {0_pronoun} is unwilling to talk.\n\nSnarling an insult, {0_pronoun} disconnects. -->
-  <YttakinFactionGreetingHostileAppreciative>يزمجر {0} تحت أنفاسـ{0_possessive} ويطالبك بتقديم بادرة صداقة، مثل إحضار هدايا إلى إحدى مستوطناتـ{0_possessive} أو إطلاق سراح سجناء فصيلـ{0_possessive} دون أذى. وحتى ذلك الحين، {0_pronoun} غير مستعد للتحدث.\n\n{0_pronoun} يهرّ بإهانة ثم يقطع الاتصال.</YttakinFactionGreetingHostileAppreciative>
+  <YttakinFactionGreetingHostileAppreciative>{0_gender ? يزمجر : تزمجر} {0} تحت أنفاسـ{0_possessive} ويطالبك بتقديم بادرة صداقة، مثل إحضار هدايا إلى إحدى مستوطناتـ{0_possessive} أو إطلاق سراح سجناء فصيلـ{0_possessive} دون أذى. وحتى ذلك الحين، {0_pronoun} غير {0_gender ? مستعد : مستعدة} للتحدث.\n\n{0_pronoun} {0_gender ? يهرّ : تهرّ} بإهانة ثم {0_gender ? يقطع : تقطع} الاتصال.</YttakinFactionGreetingHostileAppreciative>
   <!-- EN: {0} grumbles a greeting to {NEGOTIATOR_labelShort} and asks why you are calling. -->
   <YttakinFactionGreetingWary>{0} يغمغم بتحية لـ{NEGOTIATOR_labelShort} ويسأل عن سبب اتصالك.</YttakinFactionGreetingWary>
   <!-- EN: {0} bellows a friendly greeting and asks what {LEADER_pronoun} can do to help you. -->
-  <YttakinFactionGreetingWarm>{0} يصيح بتحية ودودة ويسأل عما يمكن أن يفعله {LEADER_pronoun} لمساعدتك.</YttakinFactionGreetingWarm>
+  <YttakinFactionGreetingWarm>{0} {LEADER_gender ? يصيح : تصيح} بتحية ودودة {LEADER_gender ? ويسأل : وتسأل} عما يمكن أن {LEADER_gender ? يفعله : تفعله} {LEADER_pronoun} لمساعدتك.</YttakinFactionGreetingWarm>
 
   <!-- EN: {0} grunts angrily and disconnects. -->
   <NeanderthalFactionGreetingHostile>{0} يهمهم بغضب ويقطع الاتصال.</NeanderthalFactionGreetingHostile>
   <!-- EN: {0} grunts aggressively. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} disconnects abruptly. -->
-  <NeanderthalFactionGreetingHostileAppreciative>{0} يهمهم بعدوانية. حتى تقدم بادرة حسن نية، لن يتعامل {0_pronoun} معك. يمكنك تحسين العلاقات بعدة طرق، مثل إحضار هدايا إلى إحدى مستوطناتـ{0_possessive} أو إطلاق سراح سجناء فصيلـ{0_possessive} دون أذى.\n\n{0_pronoun} يقطع الاتصال فجأة.</NeanderthalFactionGreetingHostileAppreciative>
+  <NeanderthalFactionGreetingHostileAppreciative>{0} {0_gender ? يهمهم : تهمهم} بعدوانية. حتى تقدم بادرة حسن نية، لن {0_gender ? يتعامل : تتعامل} {0_pronoun} معك. يمكنك تحسين العلاقات بعدة طرق، مثل إحضار هدايا إلى إحدى مستوطناتـ{0_possessive} أو إطلاق سراح سجناء فصيلـ{0_possessive} دون أذى.\n\n{0_pronoun} {0_gender ? يقطع : تقطع} الاتصال فجأة.</NeanderthalFactionGreetingHostileAppreciative>
   <!-- EN: {0} grunts a greeting. -->
   <NeanderthalFactionGreetingWary>{0} يهمهم بتحية.</NeanderthalFactionGreetingWary>
   <!-- EN: {0} grunts a warm greeting to {NEGOTIATOR_labelShort}. -->
@@ -332,7 +332,7 @@
   <!-- EN: Max tier -->
   <MaxTier>المستوى الأقصى</MaxTier>
   <!-- EN: {PAWN_nameDef} has accumulated the maximum number of growth points. -->
-  <MaxTierDesc>{PAWN_nameDef} جمع الحد الأقصى من نقاط النمو.</MaxTierDesc>
+  <MaxTierDesc>{PAWN_nameDef} {PAWN_gender ? جمع : جمعت} الحد الأقصى من نقاط النمو.</MaxTierDesc>
   <!-- EN: Progress to next growth tier -->
   <ProgressToNextGrowthTier>التقدم نحو مستوى النمو التالي</ProgressToNextGrowthTier>
   <!-- EN: This growth tier -->
@@ -350,7 +350,7 @@
   <RoomRequirementNoBiotechBuildings>لا يُسمح بمباني التقنية الحيوية</RoomRequirementNoBiotechBuildings>
 
   <!-- EN: Bloodfeeding on {PAWN_nameDef} will result in serious blood loss, leaving {PAWN_objective} unconscious.\n\nAre you sure? -->
-  <WarningPawnWillHaveSeriousBloodlossFromBloodfeeding>التغذي على دم {PAWN_nameDef} سيؤدي إلى فقدان دم خطير، مما يتركـ{PAWN_objective} فاقداً للوعي.\n\nهل أنت متأكد؟</WarningPawnWillHaveSeriousBloodlossFromBloodfeeding>
+  <WarningPawnWillHaveSeriousBloodlossFromBloodfeeding>التغذي على دم {PAWN_nameDef} سيؤدي إلى فقدان دم خطير، مما يتركـ{PAWN_objective} {PAWN_gender ? فاقداً : فاقدة} للوعي.\n\nهل أنت متأكد؟</WarningPawnWillHaveSeriousBloodlossFromBloodfeeding>
   <!-- EN: Bloodfeeding on {PAWN_nameDef} will kill {PAWN_objective}.\n\nAre you sure? -->
   <WarningPawnWillDieFromBloodfeeding>التغذي على دم {PAWN_nameDef} سيقتلـ{PAWN_objective}.\n\nهل أنت متأكد؟</WarningPawnWillDieFromBloodfeeding>
 

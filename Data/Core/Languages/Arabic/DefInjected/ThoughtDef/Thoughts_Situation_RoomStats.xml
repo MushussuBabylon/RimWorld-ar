@@ -9,7 +9,7 @@
   <!-- EN: dull hospital -->
   <HospitalPatientRoomStats.stages.dull_hospital.label>مستشفى ممل</HospitalPatientRoomStats.stages.dull_hospital.label>
   <!-- EN: I'm stuck in a dull hospital. -->
-  <HospitalPatientRoomStats.stages.dull_hospital.description>أنا عالق في مستشفى ممل.</HospitalPatientRoomStats.stages.dull_hospital.description>
+  <HospitalPatientRoomStats.stages.dull_hospital.description>أنا {PAWN_gender ? عالق : عالقة} في مستشفى ممل.</HospitalPatientRoomStats.stages.dull_hospital.description>
   <!-- EN: slightly impressive hospital -->
   <HospitalPatientRoomStats.stages.slightly_impressive_hospital.label>مستشفى مبهر قليلاً</HospitalPatientRoomStats.stages.slightly_impressive_hospital.label>
   <!-- EN: My hospital is slightly impressive. It makes me feel a bit better. -->

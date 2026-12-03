@@ -2,17 +2,17 @@
 <LanguageData>
   
   <!-- EN: {0} was born healthy -->
-  <BabyBorn.stages.was_born_healthy.label>وُلد {0} بصحة جيدة</BabyBorn.stages.was_born_healthy.label>
+  <BabyBorn.stages.was_born_healthy.label>{1_gender ? وُلد : وُلدت} {0} بصحة جيدة</BabyBorn.stages.was_born_healthy.label>
   <!-- EN: My baby brings me so much joy. I would move earth and sky for my little one. -->
   <BabyBorn.stages.was_born_healthy.description>طفلي يغمرني بالسعادة. سأحرّك الأرض والسماء من أجل صغيري.</BabyBorn.stages.was_born_healthy.description>
   
   <!-- EN: fed on by {0} -->
-  <FedOn.stages.fed_on_by.label>تغذى عليّ {0}</FedOn.stages.fed_on_by.label>
+  <FedOn.stages.fed_on_by.label>{1_gender ? تغذى : تغذت} عليّ {0}</FedOn.stages.fed_on_by.label>
   <!-- EN: I was violated by a bloodfeeder like some kind of livestock. -->
   <FedOn.stages.fed_on_by.description>انتهكني أحد المتغذين على الدم كأنني رأس ماشية.</FedOn.stages.fed_on_by.description>
   
   <!-- EN: ingested hemogen pack -->
-  <IngestedHemogenPack.stages.ingested_hemogen_pack.label>ابتلع حقيبة هيموجين</IngestedHemogenPack.stages.ingested_hemogen_pack.label>
+  <IngestedHemogenPack.stages.ingested_hemogen_pack.label>{PAWN_gender ? ابتلع : ابتلعت} حقيبة هيموجين</IngestedHemogenPack.stages.ingested_hemogen_pack.label>
   <!-- EN: I ingested a hemogen pack. It might keep me alive, but it was absolutely disgusting. -->
   <IngestedHemogenPack.stages.ingested_hemogen_pack.description>ابتلعت حقيبة هيموجين. قد تُبقيني على قيد الحياة، لكنها كانت مقززة للغاية.</IngestedHemogenPack.stages.ingested_hemogen_pack.description>
   

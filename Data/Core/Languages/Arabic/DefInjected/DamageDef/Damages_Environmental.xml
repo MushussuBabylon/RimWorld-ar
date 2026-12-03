@@ -4,21 +4,21 @@
   <!-- EN: burn -->
   <Burn.label>حرق</Burn.label>
   <!-- EN: {0} has burned to death. -->
-  <Burn.deathMessage>{0} مات حرقاً.</Burn.deathMessage>
+  <Burn.deathMessage>{0} {PAWN_gender ? مات : ماتت} حرقاً.</Burn.deathMessage>
   
   <!-- EN: flame -->
   <Flame.label>لهب</Flame.label>
   <!-- EN: {0} has burned to death. -->
-  <Flame.deathMessage>{0} مات حرقاً.</Flame.deathMessage>
+  <Flame.deathMessage>{0} {PAWN_gender ? مات : ماتت} حرقاً.</Flame.deathMessage>
   
   <!-- EN: frostbite -->
   <Frostbite.label>قضمة الصقيع</Frostbite.label>
   <!-- EN: {0} has succumbed to frostbite. -->
-  <Frostbite.deathMessage>{0} استسلم لقضمة الصقيع.</Frostbite.deathMessage>
+  <Frostbite.deathMessage>{0} {PAWN_gender ? استسلم : استسلمت} لقضمة الصقيع.</Frostbite.deathMessage>
   
   <!-- EN: scratch -->
   <TornadoScratch.label>خدش</TornadoScratch.label>
   <!-- EN: {0} has been killed by a tornado. -->
-  <TornadoScratch.deathMessage>{0} قتل بواسطة إعصار.</TornadoScratch.deathMessage>
+  <TornadoScratch.deathMessage>{0} {PAWN_gender ? قتل : قتلت} بواسطة إعصار.</TornadoScratch.deathMessage>
   
 </LanguageData>

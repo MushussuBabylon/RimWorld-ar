@@ -14,9 +14,9 @@
   <!-- EN: Cannot use {ABILITY_label} on anyone who would actively resist. -->
   <MessageCantUseOnResistingPerson>لا يمكن استخدام {ABILITY_label} على أي شخص يقاوم بنشاط.</MessageCantUseOnResistingPerson>
   <!-- EN: {0_labelShort} already has the {0_xenotype} xenotype. -->
-  <MessageCannotUseOnSameXenotype>{0_labelShort} لديه بالفعل النمط الجيني {0_xenotype}.</MessageCannotUseOnSameXenotype>
+  <MessageCannotUseOnSameXenotype>{0_labelShort} {0_gender ? لديه : لديها} بالفعل النمط الجيني {0_xenotype}.</MessageCannotUseOnSameXenotype>
   <!-- EN: {0_labelShort} has no available xenogenes to implant. -->
-  <MessagePawnHasNoXenogenes>{0_labelShort} ليس لديه مورثات دخيلة متاحة للزرع.</MessagePawnHasNoXenogenes>
+  <MessagePawnHasNoXenogenes>{0_labelShort} ليس {0_gender ? لديه : لديها} مورثات دخيلة متاحة للزرع.</MessagePawnHasNoXenogenes>
   <!-- EN: Xenogerms can only be implanted into colonists, prisoners, and slaves. -->
   <MessageCanOnlyTargetColonistsPrisonersAndSlaves>لا يمكن زرع الزينوجرم إلا في المستعمرين والسجناء والعبيد.</MessageCanOnlyTargetColonistsPrisonersAndSlaves>
   <!-- EN: Cannot implant in temporary faction members. -->
@@ -30,7 +30,7 @@
   <!-- EN: {ABILITY_label} can only be used on colonists, prisoners, and slaves. -->
   <MessageCannotUseOnOtherFactions>لا يمكن استخدام {ABILITY_label} إلا على المستعمرين والسجناء والعبيد.</MessageCannotUseOnOtherFactions>
   <!-- EN: {0_labelShort} refuses to become a disliked xenotype. -->
-  <MessageCannotBecomeNonPreferredXenotype>{0_labelShort} يرفض التحول إلى نمط جيني غير مفضل.</MessageCannotBecomeNonPreferredXenotype>
+  <MessageCannotBecomeNonPreferredXenotype>{0_labelShort} {0_gender ? يرفض : ترفض} التحول إلى نمط جيني غير مفضل.</MessageCannotBecomeNonPreferredXenotype>
 
   <!-- EN: Auto-adding {MECH_nameDef} to the caravan, since it is escorting {OVERSEER_nameDef} -->
   <MessageCaravanAddingEscortingMech>تتم إضافة {MECH_nameDef} تلقائياً إلى القافلة لأنه يرافق {OVERSEER_nameDef}</MessageCaravanAddingEscortingMech> 
@@ -38,7 +38,7 @@
   <MessageCaravanRemovingEscortingMech>تتم إزالة {MECH_nameDef} تلقائياً من القافلة لأنه يرافق {OVERSEER_nameDef}</MessageCaravanRemovingEscortingMech>
 
   <!-- EN: {0} was a mechanitor. You can remove {0_possessive} {1_label} and use it on a colonist. -->
-  <MessageMechanitorCasketOpened>{0} كان ميكانيتوراً. يمكنك إزالة {1_label} الخاص بـ{0_possessive} واستخدامه على مستعمر.</MessageMechanitorCasketOpened>
+  <MessageMechanitorCasketOpened>{0} {0_gender ? كان : كانت} ميكانيتوراً. يمكنك إزالة {1_label} الخاص بـ{0_possessive} واستخدامه على مستعمر.</MessageMechanitorCasketOpened>
   
   <!-- EN: Some prisoners' interaction mode required a bloodfeeder. Since the last bloodfeeder is gone, their interaction modes have reset to "No interaction". -->
   <MessageNoBloodfeedersPrisonerInteractionReset>كان وضع تفاعل بعض السجناء يتطلب متغذياً على الدم. مع رحيل آخر متغذٍ، أُعيد ضبط أوضاع تفاعلهم إلى "لا تفاعل".</MessageNoBloodfeedersPrisonerInteractionReset>
@@ -67,7 +67,7 @@
   <MessagePlantDiedOfRot_PollutedTerrain>تعفن {0} بسبب الأرض الملوثة.</MessagePlantDiedOfRot_PollutedTerrain>
 
   <!-- EN: {PAWN_nameDef} must be downed before you can force {PAWN_objective} to reimplant {PAWN_possessive} xenogerm. -->
-  <MessageTargetMustBeDownedToForceReimplant>يجب أن يكون {PAWN_nameDef} مطروحاً أرضاً قبل أن تتمكن من إجبار{PAWN_objective} على إعادة زرع زينوجرمـ{PAWN_possessive}.</MessageTargetMustBeDownedToForceReimplant>
+  <MessageTargetMustBeDownedToForceReimplant>يجب أن {PAWN_gender ? يكون : تكون} {PAWN_nameDef} {PAWN_gender ? مطروحاً : مطروحة} أرضاً قبل أن تتمكن من إجبار{PAWN_objective} على إعادة زرع زينوجرمـ{PAWN_possessive}.</MessageTargetMustBeDownedToForceReimplant>
 
   <!-- EN: {0_nameDef} is only {1} years old. {2} work can only be done from age {3}. -->
   <MessageWorkTypeDisabledAge>عمر {0_nameDef} {1} سنة فقط. ولا يمكن أداء عمل {2} إلا من سن {3}.</MessageWorkTypeDisabledAge>
@@ -76,9 +76,9 @@
   <MessageDeathrestingPawnCanWakeSafely>يمكن لـ{PAWN_nameDef} الآن الاستيقاظ من سبات الموت بأمان.</MessageDeathrestingPawnCanWakeSafely>
 
   <!-- EN: {0_nameDef} has lost control of a {1_kindBase} mech -->
-  <MessageMechanitorLostControlOfMech>فقد {0_nameDef} السيطرة على ميكانويد {1_kindBase}</MessageMechanitorLostControlOfMech>
+  <MessageMechanitorLostControlOfMech>{0_gender ? فقد : فقدت} {0_nameDef} السيطرة على ميكانويد {1_kindBase}</MessageMechanitorLostControlOfMech>
   <!-- EN: {0_nameDef} has disconnected from {1_nameDef} mech. -->
-  <MessageMechanitorDisconnectedFromMech>قطع {0_nameDef} اتصاله بميكانويد {1_nameDef}.</MessageMechanitorDisconnectedFromMech>
+  <MessageMechanitorDisconnectedFromMech>{0_gender ? قطع : قطعت} {0_nameDef} {0_gender ? اتصاله : اتصالها} بميكانويد {1_nameDef}.</MessageMechanitorDisconnectedFromMech>
 
   <!-- Xenogerm -->
   <!-- EN: The total metabolism of the selected genes must be {MIN} or higher to continue, but currently it is only {AMOUNT}. -->
@@ -107,7 +107,7 @@
   <SanguophagesLeavingTemperature>يغادر السانغوفاج بسبب درجة حرارة تهدد الحياة.</SanguophagesLeavingTemperature>
 
   <!-- EN: {PAWN_nameDef} was woken from {PAWN_possessive} deathrest due to sunlight exposure. -->
-  <MessagePawnWokenFromSunlight>أُيقظ {PAWN_nameDef} من سبات موتـ{PAWN_possessive} بسبب التعرض لأشعة الشمس.</MessagePawnWokenFromSunlight>
+  <MessagePawnWokenFromSunlight>{PAWN_gender ? أُيقظ : أُيقظت} {PAWN_nameDef} من سبات موتـ{PAWN_possessive} بسبب التعرض لأشعة الشمس.</MessagePawnWokenFromSunlight>
   <!-- EN: The {BED_labelShort} {PAWN_nameDef} is assigned to use for deathrest has been exposed to sunlight. {PAWN_nameDef} cannot deathrest there. -->
   <MessageBedExposedToSunlight>تعرّض {BED_labelShort} المخصص لسبات الموت لدى {PAWN_nameDef} لضوء الشمس. لا يمكن لـ{PAWN_nameDef} الدخول في سبات الموت هناك.</MessageBedExposedToSunlight>
 
@@ -146,20 +146,20 @@
   <!-- EN: {PAWN_nameDef} did not have enough blood to produce a hemogen pack.  -->
   <MessagePawnHadNotEnoughBloodToProduceHemogenPack>لم يكن لدى {PAWN_nameDef} دم كافٍ لإنتاج حقيبة هيموجين.</MessagePawnHadNotEnoughBloodToProduceHemogenPack>
   <!-- EN: {PAWN_nameDef} doesn't have enough blood to produce a hemogen pack. -->
-  <MessageCannotStartHemogenExtraction>{PAWN_nameDef} ليس لديه دم كافٍ لإنتاج حقيبة هيموجين.</MessageCannotStartHemogenExtraction>
+  <MessageCannotStartHemogenExtraction>{PAWN_nameDef} ليس {PAWN_gender ? لديه : لديها} دم كافٍ لإنتاج حقيبة هيموجين.</MessageCannotStartHemogenExtraction>
 
   <!-- EN: You must choose how {PAWN_nameDef} will grow now. -->
-  <MessageCannotPostponeGrowthMoment>يجب أن تختار الآن كيف سينمو {PAWN_nameDef}.</MessageCannotPostponeGrowthMoment>
+  <MessageCannotPostponeGrowthMoment>يجب أن تختار الآن كيف {PAWN_gender ? سينمو : ستنمو} {PAWN_nameDef}.</MessageCannotPostponeGrowthMoment>
 
   <!-- EN: Warning: {0_labelShort} is carrying a baby while drafted. -->
-  <MessageDraftedPawnCarryingBaby>تحذير: {0_labelShort} يحمل رضيعاً وهو في وضع التجنيد.</MessageDraftedPawnCarryingBaby>
+  <MessageDraftedPawnCarryingBaby>تحذير: {0_labelShort} {0_gender ? يحمل : تحمل} رضيعاً {0_gender ? وهو : وهي} في وضع التجنيد.</MessageDraftedPawnCarryingBaby>
   <!-- EN: {ADULT_nameDef} is moving {BABY_nameDef} somewhere with a safer temperature. -->
-  <MessageTakingBabyToSafeTemperature>ينقل {ADULT_nameDef} {BABY_nameDef} إلى مكان بدرجة حرارة أكثر أماناً.</MessageTakingBabyToSafeTemperature>
+  <MessageTakingBabyToSafeTemperature>{ADULT_gender ? ينقل : تنقل} {ADULT_nameDef} {BABY_nameDef} إلى مكان بدرجة حرارة أكثر أماناً.</MessageTakingBabyToSafeTemperature>
 
   <!-- EN: Pregnancy failed between {MOTHER_nameDef} and {FATHER_nameDef} -->
   <MessagePregnancyFailed>فشل الحمل بين {MOTHER_nameDef} و {FATHER_nameDef}</MessagePregnancyFailed>
   <!-- EN: {PAWN_nameDef} failed to fertilize ovum -->
-  <MessageFerilizeFailed>فشل {PAWN_nameDef} في تخصيب البويضة</MessageFerilizeFailed>
+  <MessageFerilizeFailed>{PAWN_gender ? فشل : فشلت} {PAWN_nameDef} في تخصيب البويضة</MessageFerilizeFailed>
   <!-- EN: Combined genes exceeded metabolism limits. -->
   <CombinedGenesExceedMetabolismLimits>تجاوزت المورثات المجمعة حدود الأيض.</CombinedGenesExceedMetabolismLimits>
   <!-- EN: Starting colonists must be capable of violence in tutorial mode. -->

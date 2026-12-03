@@ -11,9 +11,9 @@
   <ThreatReward_MechPods_MiscReward.questDescriptionRules.rulesStrings>
     <li>dangersDescription(priority=1)->\n\nتحتوي الكبسولات على هذه المخاطر:\n\n[allThreats]</li>
     <li>dangersDescription-></li>
-    <li>questDescription(asker_factionLeader==True)->[asker_nameDef]، [asker_faction_leaderTitle] [asker_faction_name]، يطلب منك معروفاً. [commonMainPart]</li>
-    <li>questDescription(asker_royalInCurrentFaction==True)->[asker_nameDef]، [asker_royalTitleInCurrentFaction] من [asker_faction_name]، يطلب منك معروفاً. [commonMainPart]</li>
-    <li>commonMainPart->سرب ميكانويدات يهاجم مستوطناتـ[asker_possessive]. يريد [asker_pronoun] منك إرسال إشارة للميكانويدات لإلهائها بينما يقوم [asker_pronoun] بتطهير الخلية. إذا فعلت، سيهبط (*Threat)عنقود ميكانويدات(/Threat) في [map_definite].[dangersDescription]\n\nسيكون عنقود الميكانويدات خاملاً في البداية. قد يكون لديه مفعل عد تنازلي، أو قد يبقى خاملاً للأبد حتى إزعاجه.[helpersParagraph]</li>
+    <li>questDescription(asker_factionLeader==True)->[asker_nameDef]، [asker_faction_leaderTitle] [asker_faction_name]، {asker_gender ? يطلب : تطلب} منك معروفاً. [commonMainPart]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)->[asker_nameDef]، [asker_royalTitleInCurrentFaction] من [asker_faction_name]، {asker_gender ? يطلب : تطلب} منك معروفاً. [commonMainPart]</li>
+    <li>commonMainPart->سرب ميكانويدات يهاجم مستوطناتـ[asker_possessive]. {asker_gender ? يريد : تريد} [asker_pronoun] منك إرسال إشارة للميكانويدات لإلهائها بينما {asker_gender ? يقوم : تقوم} [asker_pronoun] بتطهير الخلية. إذا فعلت، سيهبط (*Threat)عنقود ميكانويدات(/Threat) في [map_definite].[dangersDescription]\n\nسيكون عنقود الميكانويدات خاملاً في البداية. قد يكون لديه مفعل عد تنازلي، أو قد يبقى خاملاً للأبد حتى إزعاجه.[helpersParagraph]</li>
  </ThreatReward_MechPods_MiscReward.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[menace] cluster</li>

@@ -2,32 +2,32 @@
 <LanguageData>
   
   <!-- EN: ate twisted meat -->
-  <AteTwistedMeat.stages.ate_twisted_meat.label>أكلت لحماً ملتوياً</AteTwistedMeat.stages.ate_twisted_meat.label>
+  <AteTwistedMeat.stages.ate_twisted_meat.label>{PAWN_gender ? أكل : أكلت} لحماً ملتوياً</AteTwistedMeat.stages.ate_twisted_meat.label>
   <!-- EN: It was so gristly and stringy - like eating cancer. I want to throw up. -->
   <AteTwistedMeat.stages.ate_twisted_meat.description>كان مليئاً بالغضاريف والخيوط - كأني أكلت سرطاناً. أريد أن أتقيأ.</AteTwistedMeat.stages.ate_twisted_meat.description>
   
   <!-- EN: {0} became a ghoul -->
-  <BecameGhoul.stages.became_a_ghoul.label>أصبح {0} غولاً</BecameGhoul.stages.became_a_ghoul.label>
+  <BecameGhoul.stages.became_a_ghoul.label>{0_gender ? أصبح : أصبحت} {0} غولاً</BecameGhoul.stages.became_a_ghoul.label>
   <!-- EN: That vacant look... Are they even in there anymore? -->
   <BecameGhoul.stages.became_a_ghoul.description>تلك النظرة الفارغة... هل ما زالوا هناك بعد؟</BecameGhoul.stages.became_a_ghoul.description>
   
   <!-- EN: bliss lobotomy -->
   <BlissLobotomy.stages.bliss_lobotomy.label>استئصال الفص الجبهي للنعيم</BlissLobotomy.stages.bliss_lobotomy.label>
   <!-- EN: Happy... good... happy... warm... -->
-  <BlissLobotomy.stages.bliss_lobotomy.description>سعيد... جيد... سعيد... دافئ...</BlissLobotomy.stages.bliss_lobotomy.description>
+  <BlissLobotomy.stages.bliss_lobotomy.description>{PAWN_gender ? سعيد : سعيدة}... جيد... {PAWN_gender ? سعيد : سعيدة}... دافئ...</BlissLobotomy.stages.bliss_lobotomy.description>
   
   <!-- EN: observed chimera -->
-  <Chimera.stages.observed_chimera.label>شاهدت كيميرا</Chimera.stages.observed_chimera.label>
+  <Chimera.stages.observed_chimera.label>{PAWN_gender ? شاهد : شاهدت} كيميرا</Chimera.stages.observed_chimera.label>
   <!-- EN: That misshapen creature, the cracked whorled flesh... horrifying. -->
   <Chimera.stages.observed_chimera.description>ذلك المخلوق المشوه، اللحم المتشقق الملتف... مرعب.</Chimera.stages.observed_chimera.description>
   
   <!-- EN: closed the void -->
-  <ClosedTheVoid.stages.closed_the_void.label>أغلقت الفراغ</ClosedTheVoid.stages.closed_the_void.label>
+  <ClosedTheVoid.stages.closed_the_void.label>{PAWN_gender ? أغلق : أغلقت} الفراغ</ClosedTheVoid.stages.closed_the_void.label>
   <!-- EN: I can't believe it's finally over. -->
   <ClosedTheVoid.stages.closed_the_void.description>لا أصدق أن الأمر انتهى أخيراً.</ClosedTheVoid.stages.closed_the_void.description>
   
   <!-- EN: closed the void -->
-  <ClosedTheVoidOpinion.stages.closed_the_void.label>أغلق الفراغ</ClosedTheVoidOpinion.stages.closed_the_void.label>
+  <ClosedTheVoidOpinion.stages.closed_the_void.label>{PAWN_gender ? أغلق : أغلقت} الفراغ</ClosedTheVoidOpinion.stages.closed_the_void.label>
   
   <!-- EN: unnatural darkness lifted -->
   <DarknessLifted.stages.unnatural_darkness_lifted.label>زوال الظلام غير الطبيعي</DarknessLifted.stages.unnatural_darkness_lifted.label>
@@ -35,17 +35,17 @@
   <DarknessLifted.stages.unnatural_darkness_lifted.description>لقد اختفت أخيراً! أستطيع التنفس مجدداً.</DarknessLifted.stages.unnatural_darkness_lifted.description>
   
   <!-- EN: embraced the void -->
-  <EmbracedTheVoid.stages.embraced_the_void.label>اعتنقت الفراغ</EmbracedTheVoid.stages.embraced_the_void.label>
+  <EmbracedTheVoid.stages.embraced_the_void.label>{PAWN_gender ? اعتنق : اعتنقت} الفراغ</EmbracedTheVoid.stages.embraced_the_void.label>
   <!-- EN: This is just the beginning. -->
   <EmbracedTheVoid.stages.embraced_the_void.description>هذه مجرد البداية.</EmbracedTheVoid.stages.embraced_the_void.description>
   
   <!-- EN: healed me -->
-  <HealedMe.stages.healed_me.label>شفاني</HealedMe.stages.healed_me.label>
+  <HealedMe.stages.healed_me.label>{PAWN_gender ? شفاني : شفتني}</HealedMe.stages.healed_me.label>
   
   <!-- EN: {0} rambling -->
-  <HeardInhumanRambling.stages.rambling.label>{0} يهذي</HeardInhumanRambling.stages.rambling.label>
+  <HeardInhumanRambling.stages.rambling.label>هذيان {0}</HeardInhumanRambling.stages.rambling.label>
   <!-- EN: {OTHERPAWN_nameDef} is talking nonsense. Is {OTHERPAWN_pronoun} insane? -->
-  <HeardInhumanRambling.stages.rambling.description>{OTHERPAWN_nameDef} يتحدث هراءً. هل {OTHERPAWN_pronoun} مجنون؟</HeardInhumanRambling.stages.rambling.description>
+  <HeardInhumanRambling.stages.rambling.description>{OTHERPAWN_nameDef} {OTHERPAWN_gender ? يتحدث : تتحدث} هراءً. هل {OTHERPAWN_pronoun} {OTHERPAWN_gender ? مجنون : مجنونة}؟</HeardInhumanRambling.stages.rambling.description>
   
   <!-- EN: mutated my arm -->
   <MutatedMyArm.stages.mutated_my_arm.label>تحور ذراعي</MutatedMyArm.stages.mutated_my_arm.label>

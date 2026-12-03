@@ -29,18 +29,18 @@
   <!-- EN: Twisting lines carved into the surface form a disturbing pattern. -->
   <Inactive.levelInspectText>خطوط ملتوية محفورة على السطح تشكل نمطاً مقلقاً.</Inactive.levelInspectText>
   <!-- EN: Can be investigated now. -->
-  <Inactive.monolithCanBeActivatedText>يمكن فحصها الآن.</Inactive.monolithCanBeActivatedText>
+  <Inactive.monolithCanBeActivatedText>يمكن التحقيق فيها الآن.</Inactive.monolithCanBeActivatedText>
   <!-- EN: fallen monolith -->
   <Inactive.monolithLabel>مسلة ساقطة</Inactive.monolithLabel>
   <!-- EN: {PAWN_nameDef} has been sent to investigate the monolith. -->
-  <Inactive.pawnSentToActivateMessage>أُرسل {PAWN_nameDef} لفحص المسلة.</Inactive.pawnSentToActivateMessage>
+  <Inactive.pawnSentToActivateMessage>{PAWN_gender ? أُرسل : أُرسلت} {PAWN_nameDef} للتحقيق في المسلة.</Inactive.pawnSentToActivateMessage>
   
   <!-- EN: Attuning the monolith -->
   <Stirring.activatableLetterLabel>موالفة المسلة</Stirring.activatableLetterLabel>
   <!-- EN: You now have sufficient knowledge of void-related phenomena to attune the void monolith and further open its psychic conduit.\n\nThis will draw the attention of more dangerous anomalous entities. -->
   <Stirring.activatableLetterText>لديك الآن معرفة كافية بالظواهر المرتبطة بالفراغ لموالفة مسلة الفراغ وفتح قناتها النفسية أكثر.\n\nسيجذب هذا انتباه كيانات شاذة أكثر خطورة.</Stirring.activatableLetterText>
   <!-- EN: As the monolith twisted and changed, {PAWN_nameDef} was overcome with a horrifying vision. In an instant, {PAWN_pronoun} understood.\n\nThe monolith is a doorway, just barely cracked open now. Something dark beyond imagination stirs on the other side, seeping into our reality.\n\nTerrified but excited, {PAWN_nameDef} is convinced {PAWN_pronoun} can learn more if given the time to study the monolith.\n\n - Building category unlocked: Anomaly\n - Research tab unlocked: Anomaly\n - Entity codex unlocked\n - You can now study the monolith and other entities to gain Anomaly research.\n\n(*Gray)Note: You can adjust the percentage of major threats that will be Anomaly-related at any point in the storyteller settings.(/Gray) -->
-  <Stirring.activatedLetterText>بينما التوت المسلة وتغيرت، غمرت {PAWN_nameDef} رؤية مروعة. وفي لحظة، فهم {PAWN_pronoun} كل شيء.\n\nالمسلة بوابة، لم تنفتح الآن إلا قليلاً. شيء مظلم يفوق الخيال يتحرك على الجانب الآخر، ويتسرب إلى واقعنا.\n\nورغم الذعر والحماسة، يوقن {PAWN_nameDef} بإمكانية أن يتعلم {PAWN_pronoun} المزيد إذا مُنح الوقت الكافي لدراسة المسلة.\n\n - فُتحت فئة البناء: الشذوذ\n - فُتح تبويب البحث: الشذوذ\n - فُتح سجل الكيانات\n - يمكنك الآن دراسة المسلة والكيانات الأخرى لاكتساب أبحاث الشذوذ.\n\n(*Gray)ملاحظة: يمكنك تعديل النسبة المئوية للتهديدات الكبرى المرتبطة بالشذوذ في أي وقت من إعدادات الراوي.(/Gray)</Stirring.activatedLetterText>
+  <Stirring.activatedLetterText>بينما التوت المسلة وتغيرت، غمرت {PAWN_nameDef} رؤية مروعة. وفي لحظة، {PAWN_gender ? فهم : فهمت} {PAWN_pronoun} كل شيء.\n\nالمسلة بوابة، لم تنفتح الآن إلا قليلاً. شيء مظلم يفوق الخيال يتحرك على الجانب الآخر، ويتسرب إلى واقعنا.\n\nورغم الذعر والحماسة، {PAWN_gender ? يوقن : توقن} {PAWN_nameDef} بإمكانية أن {PAWN_gender ? يتعلم : تتعلم} {PAWN_pronoun} المزيد إذا مُنح الوقت الكافي لدراسة المسلة.\n\n - فُتحت فئة البناء: الشذوذ\n - فُتح تبويب البحث: الشذوذ\n - فُتح سجل الكيانات\n - يمكنك الآن دراسة المسلة والكيانات الأخرى لاكتساب أبحاث الشذوذ.\n\n(*Gray)ملاحظة: يمكنك تعديل النسبة المئوية للتهديدات الكبيرة المرتبطة بالشذوذ في أي وقت من إعدادات الراوي.(/Gray)</Stirring.activatedLetterText>
   <!-- EN: attune {0} -->
   <Stirring.activateFloatMenuText>موالفة {0}</Stirring.activateFloatMenuText>
   <!-- EN: Send a colonist to attune the monolith.\n\nThis will attract new and more dangerous entities. -->
@@ -58,7 +58,7 @@
   <!-- EN: void monolith -->
   <Stirring.monolithLabel>مسلة الفراغ</Stirring.monolithLabel>
   <!-- EN: {PAWN_nameDef} has been sent to attune the monolith. -->
-  <Stirring.pawnSentToActivateMessage>أُرسل {PAWN_nameDef} لموالفة المسلة.</Stirring.pawnSentToActivateMessage>
+  <Stirring.pawnSentToActivateMessage>{PAWN_gender ? أُرسل : أُرسلت} {PAWN_nameDef} لموالفة المسلة.</Stirring.pawnSentToActivateMessage>
   
   <!-- EN: The sky darkens and a malevolent hum fills the air. The monolith has begun to awaken. Your actions have attracted the attention of something beyond human understanding.\n\nSoon, structures of the void will begin manifesting into this reality. Activate the arriving void structures to fully awaken the monolith.\n\nThe first wave will appear shortly. Prepare yourself. -->
   <VoidAwakened.activatedLetterText>تظلم السماء ويملأ الهواء طنين خبيث. بدأت المسلة في الاستيقاظ. لقد جذبت أفعالك انتباه شيء يفوق الفهم البشري.\n\nقريباً، ستبدأ بنى الفراغ في التجلي في هذا الواقع. فعّل بنى الفراغ القادمة لإيقاظ المسلة بالكامل.\n\nستظهر الموجة الأولى قريباً. استعد.</VoidAwakened.activatedLetterText>
@@ -74,7 +74,7 @@
   <!-- EN: You now have enough knowledge of dark phenomena to fully awaken the void monolith, opening a two-way conduit to the void.\n\nBe warned - once you begin awakening the void monolith, there is no going back. The process will shroud the region in unnatural darkness and manifest waves of horrifying entities.\n\nMake sure your colony is well-lit and well-prepared. -->
   <Waking.activatableLetterText>لديك الآن معرفة كافية بالظواهر المظلمة لإيقاظ مسلة الفراغ بالكامل، وفتح قناة ثنائية الاتجاه إلى الفراغ.\n\nكن على حذر - فبمجرد أن تبدأ إيقاظ مسلة الفراغ، لا رجعة. ستغلف العملية المنطقة بظلام غير طبيعي وتجسد موجات من الكيانات المرعبة.\n\nتأكد من أن مستعمرتك مضاءة جيداً ومستعدة جيداً.</Waking.activatableLetterText>
   <!-- EN: Attuning the monolith caused it to twist and grow once more. As it did, {PAWN_nameDef} caught a glimpse of what lurks beyond. {PAWN_pronoun} understood.\n\nThe monolith is a doorway, opened wider by your actions. On the other side, {PAWN_nameDef} sensed an inhuman intelligence of vast complexity and endless rage. The dark machine god is stirring, and its physical influence will grow.\n\n - New entities are now discoverable. -->
-  <Waking.activatedLetterText>تسببت موالفة المسلة في التوائها ونموها مرة أخرى. وعندما حدث ذلك، التقط {PAWN_nameDef} لمحة عما يتربص في الجانب الآخر. وفهم {PAWN_pronoun}.\n\nالمسلة بوابة، انفتحت أوسع بفعل أفعالك. وعلى الجانب الآخر، أحس {PAWN_nameDef} بذكاء غير بشري ذي تعقيد شاسع وغضب لا نهائي. إله الآلة المظلم يتحرك، وسيتنامى تأثيره المادي.\n\n - كيانات جديدة أصبحت الآن قابلة للاكتشاف.</Waking.activatedLetterText>
+  <Waking.activatedLetterText>تسببت موالفة المسلة في التوائها ونموها مرة أخرى. وعندما حدث ذلك، {PAWN_gender ? التقط : التقطت} {PAWN_nameDef} لمحة عما يتربص في الجانب الآخر. {PAWN_gender ? وفهم : وفهمت} {PAWN_pronoun}.\n\nالمسلة بوابة، انفتحت أوسع بفعل أفعالك. وعلى الجانب الآخر، {PAWN_gender ? أحس : أحست} {PAWN_nameDef} بذكاء غير بشري ذي تعقيد شاسع وغضب لا نهائي. إله الآلة المظلم يتحرك، وسيتنامى تأثيره المادي.\n\n - كيانات جديدة أصبحت الآن قابلة للاكتشاف.</Waking.activatedLetterText>
   <!-- EN: awaken {0} -->
   <Waking.activateFloatMenuText>إيقاظ {0}</Waking.activateFloatMenuText>
   <!-- EN: Send a colonist to wake the monolith. The psychic signature will be detectable for hundreds of miles and attract all manner of horrors. Make sure you are prepared.\n\nOnce fully awakened, the monolith will provide a direct link to the void. -->
@@ -92,6 +92,6 @@
   <!-- EN: void monolith -->
   <Waking.monolithLabel>مسلة الفراغ</Waking.monolithLabel>
   <!-- EN: {PAWN_nameDef} has been sent to awaken the monolith. -->
-  <Waking.pawnSentToActivateMessage>أُرسل {PAWN_nameDef} لإيقاظ المسلة.</Waking.pawnSentToActivateMessage>
+  <Waking.pawnSentToActivateMessage>{PAWN_gender ? أُرسل : أُرسلت} {PAWN_nameDef} لإيقاظ المسلة.</Waking.pawnSentToActivateMessage>
   
 </LanguageData>

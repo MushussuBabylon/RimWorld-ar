@@ -209,20 +209,20 @@
     <li>bookType->epic poem</li>
   -->
   <Description_Novel.rulePack.rulesStrings>
-    <li>desc->هذه [bookType] [writingQualityAdjective] [follows] [PersonJob] بينما [protagHe] [storyStruggles]. [writingQualitySentence]. [maybe_date]</li>
+    <li>desc->هذه [bookType] [writingQualityAdjective] [follows] {ANYPAWN_gender ? [PersonJobMale] : [PersonJobFem]} بينما [protagHe] [storyStruggles]. [writingQualitySentence]. [maybe_date]</li>
     <li>desc->هذه [bookType] [writingQualityAdjective]، حيث [author] [tellsAStoryOf] [storySource]. [writingQualitySentence]. [maybe_date]</li>
     <li>follows->تتبع</li>
     <li>follows->تغطي</li>
     <li>follows->تروي قصة</li>
     <li>follows->مكتوبة من وجهة نظر</li>
-    <li>protagHe->هو</li>
-    <li>protagHis->ه</li>
-    <li>protagHim->ه</li>
+    <li>protagHe->{ANYPAWN_gender ? هو : هي}</li>
+    <li>protagHis->{ANYPAWN_gender ? ه : ها}</li>
+    <li>protagHim->{ANYPAWN_gender ? ه : ها}</li>
     <li>storyStruggles->[struggles] ضد [opponent]</li>
     <li>storyStruggles->[seeks] [seekObjective]</li>
-    <li>struggles->يكافح</li>
-    <li>struggles->يقاتل</li>
-    <li>struggles->يجاهد</li>
+    <li>struggles->{ANYPAWN_gender ? يكافح : تكافح}</li>
+    <li>struggles->{ANYPAWN_gender ? يقاتل : تقاتل}</li>
+    <li>struggles->{ANYPAWN_gender ? يجاهد : تجاهد}</li>
     <li>opponent->الظلم</li>
     <li>opponent->الخوف</li>
     <li>opponent->[Enemy] خطير</li>
@@ -230,31 +230,31 @@
     <li>opponent->عبث [ConceptPositive]</li>
     <li>opponent->شرور [PersonFamily] البطل</li>
     <li>opponent->أعراف مجتمع البطل</li>
-    <li>seeks->يبحث عن</li>
-    <li>seeks->يبحث في الكون عن</li>
-    <li>seeks->يحاول العثور على</li>
-    <li>seeks->يبحث داخل نفسـ[protagHim] وعبر العالم ليجد</li>
-    <li>seeks->يبحث بيأس عن</li>
-    <li>seeks->يكافح للعثور على</li>
-    <li>seeks->يجوب الأرض بحثاً عن</li>
-    <li>seeks->يطارد</li>
-    <li>seeks->يسعى وراء</li>
-    <li>seeks->يبذل قصارى جهده للعثور على</li>
-    <li>seeks->يسعى بإصرار وراء</li>
-    <li>seeks->يقلب كل حجر بحثاً عن</li>
-    <li>seeks->يشرع في رحلة بحث عن</li>
-    <li>seeks->يمزق لحمـ[protagHis] وهو يبحث عن</li>
-    <li>seeks->يسعى لتحديد موقع</li>
-    <li>seeks->يبحث بجد عن</li>
-    <li>seeks->يتجول بحثاً عن</li>
-    <li>seeks->يذهب في مهمة للعثور على</li>
+    <li>seeks->{ANYPAWN_gender ? يبحث : تبحث} عن</li>
+    <li>seeks->{ANYPAWN_gender ? يبحث : تبحث} في الكون عن</li>
+    <li>seeks->{ANYPAWN_gender ? يحاول : تحاول} العثور على</li>
+    <li>seeks->{ANYPAWN_gender ? يبحث : تبحث} داخل نفسـ[protagHim] وعبر العالم {ANYPAWN_gender ? ليجد : لتجد}</li>
+    <li>seeks->{ANYPAWN_gender ? يبحث : تبحث} بيأس عن</li>
+    <li>seeks->{ANYPAWN_gender ? يكافح : تكافح} للعثور على</li>
+    <li>seeks->{ANYPAWN_gender ? يجوب : تجوب} الأرض بحثاً عن</li>
+    <li>seeks->{ANYPAWN_gender ? يطارد : تطارد}</li>
+    <li>seeks->{ANYPAWN_gender ? يسعى : تسعى} وراء</li>
+    <li>seeks->{ANYPAWN_gender ? يبذل : تبذل} قصارى جهد[protagHis] للعثور على</li>
+    <li>seeks->{ANYPAWN_gender ? يسعى : تسعى} بإصرار وراء</li>
+    <li>seeks->{ANYPAWN_gender ? يقلب : تقلب} كل حجر بحثاً عن</li>
+    <li>seeks->{ANYPAWN_gender ? يشرع : تشرع} في رحلة بحث عن</li>
+    <li>seeks->{ANYPAWN_gender ? يمزق : تمزق} لحمـ[protagHis] {ANYPAWN_gender ? وهو يبحث : وهي تبحث} عن</li>
+    <li>seeks->{ANYPAWN_gender ? يسعى : تسعى} لتحديد موقع</li>
+    <li>seeks->{ANYPAWN_gender ? يبحث : تبحث} بجد عن</li>
+    <li>seeks->{ANYPAWN_gender ? يتجول : تتجول} بحثاً عن</li>
+    <li>seeks->{ANYPAWN_gender ? يذهب : تذهب} في مهمة للعثور على</li>
     <li>seekObjective->مكعب ذهبي غامض</li>
     <li>seekObjective->شيطان داخل رأسـ[protagHis]</li>
     <li>seekObjective->ألذ [Vegetable] في الكون</li>
     <li>seekObjective->[Weapon] جديد لامع</li>
     <li>seekObjective->[Animal] أليف ضائع يخصـ[protagHim]</li>
     <li>seekObjective->أجزاء لإعادة بناء [MechanoidPlural] مدمر</li>
-    <li>seekObjective->[TerrainFeature] رآه [protagHe] في المنام</li>
+    <li>seekObjective->[TerrainFeature] {ANYPAWN_gender ? رآه : رأته} [protagHe] في المنام</li>
     <li>seekObjective->حب قديم</li>
     <li>seekObjective->إشباع عاطفي</li>
     <li>seekObjective->كلية جديدة لتحل محل كليتـ[protagHis] المريضة</li>
@@ -262,7 +262,7 @@
     <li>seekObjective->دفء المنزل وأمانه</li>
     <li>seekObjective->حب في عالم مليء بالكراهية</li>
     <li>seekObjective->وصفة عائلية مفقودة منذ زمن طويل</li>
-    <li>seekObjective->لعبة طفولة تركت خلفه</li>
+    <li>seekObjective->لعبة طفولة تركت خلفـ[protagHim]</li>
     <li>seekObjective->إرث عائلي مسروق</li>
     <li>seekObjective->مذكرات معلم مفقودة</li>
     <li>seekObjective->قطعة نادرة من سلسلتـ[protagHis] المفضلة</li>
@@ -323,7 +323,7 @@
     <li>storySource->أعمق مخاوفـ[ANYPAWN_possessive]</li>
     <li>storySource->أحلامـ[ANYPAWN_possessive] بالسفر إلى النجوم</li>
     <li>storySource->حبـ[ANYPAWN_possessive] لتناول [VegetablePlural] طازجاً</li>
-    <li>storySource->وقتـ[ANYPAWN_possessive] كـ[PersonJob]</li>
+    <li>storySource->وقتـ[ANYPAWN_possessive] كـ{ANYPAWN_gender ? [PersonJobMale] : [PersonJobFem]}</li>
     <li>storySource->[Weapon] المفضل لديـ[ANYPAWN_objective]</li>
     <li>storySource->تجربتـ[ANYPAWN_possessive] في القتال ضد [MechanoidPlural]</li>
     <li>storySource->شبابـ[ANYPAWN_possessive] الذي {ANYPAWN_gender ? قضاه : قضته} في [Community]</li>
@@ -337,7 +337,7 @@
     <li>storySource->أحلامـ[ANYPAWN_possessive] باختراع شيء ثوري</li>
     <li>storySource->ارتباطـ[ANYPAWN_possessive] بمخلوق أسطوري</li>
     <li>storySource->عشقـ[ANYPAWN_possessive] لمنظر طبيعي معين</li>
-    <li>storySource->طموحـ[ANYPAWN_possessive] {ANYPAWN_gender ? ليصبح : لتصبح} [PersonJob] {ANYPAWN_gender ? مشهوراً : مشهورةً}</li>
+    <li>storySource->طموحـ[ANYPAWN_possessive] {ANYPAWN_gender ? ليصبح : لتصبح} {ANYPAWN_gender ? [PersonJobMale] : [PersonJobFem]} {ANYPAWN_gender ? مشهوراً : مشهورةً}</li>
     <li>storySource->صراعـ[ANYPAWN_possessive] مع القلق الاجتماعي</li>
     <li>storySource->شوقـ[ANYPAWN_possessive] للمغامرة خلف الأفق</li>
     <li>storySource->رابطتـ[ANYPAWN_possessive] مع رفيق آلي</li>
@@ -390,7 +390,8 @@
     <li>awfulDesc->صعبة المتابعة</li>
     <li>awfulDesc->تفتقر إلى الرؤية الفنية</li>
     <li>awfulDesc->مليئة بثغرات الحبكة وشخصيات نمطية</li>
-    <li>awfulDesc->تهيمن عليها شخصية تمثل المؤلف نفسه</li>
+    <li>awfulDesc(ANYPAWN_gender==Female)->تهيمن عليها شخصية تمثل المؤلفة نفسها</li>
+    <li>awfulDesc(ANYPAWN_gender!=Female)->تهيمن عليها شخصية تمثل المؤلف نفسه</li>
     <li>awfulDesc->غريبة لكنها غير أصيلة</li>
     <li>awfulDesc->طويلة جداً جداً</li>
     <li>awfulExtra-> والكتابة شبه غير مترابطة</li>
@@ -1161,7 +1162,7 @@
     <li>shows_verb_author->{ANYPAWN_gender ? يصف : تصف}</li>
     <li>shows_verb_author->{ANYPAWN_gender ? يوجز : توجز}</li>
     <li>schematic_origin->القصة الـ[notable_adjective] لإنشاء المخطط</li>
-    <li>schematic_origin->كيف توصل المؤلف لإنشاء المخطط</li>
+    <li>schematic_origin->كيف {ANYPAWN_gender ? توصل المؤلف : توصلت المؤلفة} لإنشاء المخطط</li>
     <li>schematic_origin->حياة [authorDef] الـ[notable_adjective]</li>
     <li>schematic_origin->قصة حول إنشاء هذا المخطط</li>
     <li>schematic_origin->أصل هذا الرسم البياني الـ[notable_adjective]</li>
@@ -2077,23 +2078,29 @@
     <li>subject->[subject_primary]</li>
     <li>desc->[discussion].\n\n[anecdote]. [production].\n\n[quality_statement].</li>
     <li>discussion->يقدم هذا الـ[textbook] [useful_information] حول [subject][detail]</li>
-    <li>discussion->يُثبت هذا الـ[textbook] سلطة المؤلف في موضوع [subject][detail]</li>
+    <li>discussion(ANYPAWN_gender==Female)->يُثبت هذا الـ[textbook] سلطة المؤلفة في موضوع [subject][detail]</li>
+    <li>discussion(ANYPAWN_gender!=Female)->يُثبت هذا الـ[textbook] سلطة المؤلف في موضوع [subject][detail]</li>
     <li>discussion->أولئك الذين يبحثون عن [understanding_synonym] [subject] يتجهون إلى هذا الـ[textbook] الـ[notable_adjective][detail]</li>
     <li>discussion->[textbook] معياري عن [subject][detail]</li>
-    <li>discussion->طبعة مبكرة من [textbook] ألّفه المؤلف عن [subject][detail]</li>
+    <li>discussion(ANYPAWN_gender==Female)->طبعة مبكرة من [textbook] ألّفته المؤلفة عن [subject][detail]</li>
+    <li>discussion(ANYPAWN_gender!=Female)->طبعة مبكرة من [textbook] ألّفه المؤلف عن [subject][detail]</li>
     <li>detail->. يركز الـ[precis_synonym] على الجوانب الأكثر مهارة في الموضوع</li>
     <li>detail->. إنه [precis_synonym] مقتضب لموضوع معقد</li>
-    <li>detail->. يقول الـ[precis_synonym] إنه عندما كتب [ANYPAWN_label] هذا، كان أحدث ما توصل إليه المجال</li>
+    <li>detail(ANYPAWN_gender==Female)->. يقول الـ[precis_synonym] إنه عندما كتبت [ANYPAWN_label] هذا، كان أحدث ما توصل إليه المجال</li>
+    <li>detail(ANYPAWN_gender!=Female)->. يقول الـ[precis_synonym] إنه عندما كتب [ANYPAWN_label] هذا، كان أحدث ما توصل إليه المجال</li>
     <li>detail->. اقتباس على [note_location] يقول: "لا يمكن لـ[students] [subject] تجاهل كتاب [ANYPAWN_label]"</li>
     <li>students->طلاب</li>
     <li>students->عشاق</li>
     <li>students->ممارسون</li>
     <li>detail->. يأخذك عبر الموضوع خطوة بخطوة</li>
-    <li>detail(quality[less_than]4)->، رغم أن المؤلف يتسرع في الموضوع</li>
+    <li>detail(quality[less_than]4,ANYPAWN_gender==Female)->، رغم أن المؤلفة تتسرع في الموضوع</li>
+    <li>detail(quality[less_than]4,ANYPAWN_gender!=Female)->، رغم أن المؤلف يتسرع في الموضوع</li>
     <li>detail(quality[greater_than]3)->. إنها معالجة شاملة للموضوع</li>
-    <li>detail->. يدعي المؤلف فيـ[ANYPAWN_possessive] [precis_synonym] أن نسخاً مزورة من هذا الكتاب موجودة لكن هذا ليس واحداً منها</li>
+    <li>detail(ANYPAWN_gender==Female)->. تدعي المؤلفة فيـ[ANYPAWN_possessive] [precis_synonym] أن نسخاً مزورة من هذا الكتاب موجودة لكن هذا ليس واحداً منها</li>
+    <li>detail(ANYPAWN_gender!=Female)->. يدعي المؤلف فيـ[ANYPAWN_possessive] [precis_synonym] أن نسخاً مزورة من هذا الكتاب موجودة لكن هذا ليس واحداً منها</li>
     <li>detail(quality[less_than]4)->، رغم أن محاولة إيصال أفكاره من خلال حوار متخيل ربما كانت خطأ</li>
-    <li>detail->. لا تشتت بلاغة المؤلف في الـ[precis_synonym] عن المفاهيم الأساسية</li>
+    <li>detail(ANYPAWN_gender==Female)->. لا تشتت بلاغة المؤلفة في الـ[precis_synonym] عن المفاهيم الأساسية</li>
+    <li>detail(ANYPAWN_gender!=Female)->. لا تشتت بلاغة المؤلف في الـ[precis_synonym] عن المفاهيم الأساسية</li>
     <li>production->يذكر الـ[precis_synonym] أن هذا طبع يدوياً على [worldname]</li>
     <li>production->يذكر الـ[precis_synonym] أن جامعة [worldname] جعلت هذا نصاً مقرراً</li>
     <li>production->يذكر الـ[precis_synonym] أنه، رغم أن هذه الملاحظات كُتبت للاستخدام الشخصي لـ[ANYPAWN_label]، فقد تمت مشاركتها على نطاق واسع</li>
@@ -2155,7 +2162,8 @@
     <li>note_location->صفحة العنوان</li>
     <li>note_location->حاشية</li>
     <li>note_location->تعليق ختامي</li>
-    <li>note_location->سيرة المؤلف</li>
+    <li>note_location(ANYPAWN_gender==Female)->سيرة المؤلفة</li>
+    <li>note_location(ANYPAWN_gender!=Female)->سيرة المؤلف</li>
     <li>note_location->بطاقة شحن</li>
     <li>note->ملاحظة</li>
     <li>note->إضافة</li>
@@ -2437,7 +2445,8 @@
     <li>note_locationDef->الصفحة العنوان</li>
     <li>note_locationDef->الحاشية</li>
     <li>note_locationDef->التعليق ختامي</li>
-    <li>note_locationDef->السيرة المؤلف</li>
+    <li>note_locationDef(ANYPAWN_gender==Female)->السيرة المؤلفة</li>
+    <li>note_locationDef(ANYPAWN_gender!=Female)->السيرة المؤلف</li>
     <li>note_locationDef->البطاقة شحن</li>
     <li>note_locationLam->للغلاف الأمامي</li>
     <li>note_locationLam->للغلاف الخلفي</li>
@@ -2449,7 +2458,8 @@
     <li>note_locationLam->لصفحة العنوان</li>
     <li>note_locationLam->لحاشية</li>
     <li>note_locationLam->لتعليق ختامي</li>
-    <li>note_locationLam->لسيرة المؤلف</li>
+    <li>note_locationLam(ANYPAWN_gender==Female)->لسيرة المؤلفة</li>
+    <li>note_locationLam(ANYPAWN_gender!=Female)->لسيرة المؤلف</li>
     <li>note_locationLam->لبطاقة شحن</li>
  </Description_SkillBook.rulePack.rulesStrings>
   

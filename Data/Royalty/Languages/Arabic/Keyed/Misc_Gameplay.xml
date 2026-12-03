@@ -125,7 +125,7 @@
   <!-- EN: Linking ritual completed -->
   <LetterLabelLinkingRitualCompleted>اكتمل طقس الارتباط</LetterLabelLinkingRitualCompleted>
   <!-- EN: {PAWN_labelShort} has completed the linking ritual with {LINKABLE_labelShort}.\n\n{PAWN_pronoun} now has an upgraded psylink, permitting the use of new psychic powers. -->
-  <LetterTextLinkingRitualCompleted>{PAWN_labelShort} أكمل طقس الارتباط مع {LINKABLE_labelShort}.\n\n{PAWN_pronoun} لديه الآن وصلة نفسية مطوّرة، مما يسمح باستخدام قوى نفسية جديدة.</LetterTextLinkingRitualCompleted>
+  <LetterTextLinkingRitualCompleted>{PAWN_labelShort} {PAWN_gender ? أكمل : أكملت} طقس الارتباط مع {LINKABLE_labelShort}.\n\n{PAWN_pronoun} {PAWN_gender ? لديه : لديها} الآن وصلة نفسية مطوّرة، مما يسمح باستخدام قوى نفسية جديدة.</LetterTextLinkingRitualCompleted>
   <!-- EN: Additionally, {0} anima grass has been restored. -->
   <LetterTextLinkingRitualCompletedAnimaGrass>بالإضافة إلى ذلك، استُعيد {0} من عشب الأنيما.</LetterTextLinkingRitualCompletedAnimaGrass>
 

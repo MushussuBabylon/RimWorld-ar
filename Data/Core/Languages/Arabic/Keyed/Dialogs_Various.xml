@@ -659,9 +659,9 @@
   <!-- EN: Negotiator: {0} (+{1}) -->
   <NegotiatorTradeDialogInfo>المفاوض: {0} (+{1})</NegotiatorTradeDialogInfo>
   <!-- EN: Your negotiator {1_labelShort} cannot talk properly because of poor health. -->
-  <NegotiatorTalkingImpaired>المفاوض الخاص بك {1_labelShort} لا يستطيع التحدث بشكل صحيح بسبب سوء الصحة.</NegotiatorTalkingImpaired>
+  <NegotiatorTalkingImpaired>{1_gender ? المفاوض : المفاوضة} الخاص بك {1_labelShort} لا {1_gender ? يستطيع : تستطيع} التحدث بشكل صحيح بسبب سوء الصحة.</NegotiatorTalkingImpaired>
   <!-- EN: Your negotiator {1_labelShort} cannot hear properly because of poor health. -->
-  <NegotiatorHearingImpaired>المفاوض الخاص بك {1_labelShort} لا يستطيع السمع بشكل صحيح بسبب سوء الصحة.</NegotiatorHearingImpaired>
+  <NegotiatorHearingImpaired>{1_gender ? المفاوض : المفاوضة} الخاص بك {1_labelShort} لا {1_gender ? يستطيع : تستطيع} السمع بشكل صحيح بسبب سوء الصحة.</NegotiatorHearingImpaired>
   <!-- EN: This will affect trade prices.\n\nConsider using a healthier negotiator. -->
   <NegotiatorCapacityImpaired>سيؤثر هذا على أسعار التجارة.\n\nفكر في استخدام مفاوض أكثر صحة.</NegotiatorCapacityImpaired>
   <!-- EN: Trader has insufficient silver to fully cover this transaction.  Proceed anyways? -->
@@ -703,9 +703,9 @@
   <!-- EN: Return to trade mode. -->
   <TradeModeTip>العودة إلى وضع التجارة.</TradeModeTip>
   <!-- EN: {FACTION_name} is not willing to send a caravan because {NEGOTIATOR_nameDef} lacks the required title of {TITLE}. -->
-  <TradeCaravanRequestDeniedDueTitle>{FACTION_name} غير مستعد لإرسال قافلة لأن {NEGOTIATOR_nameDef} يفتقر إلى اللقب المطلوب وهو {TITLE}.</TradeCaravanRequestDeniedDueTitle>
+  <TradeCaravanRequestDeniedDueTitle>{FACTION_name} غير مستعد لإرسال قافلة لأن {NEGOTIATOR_nameDef} {NEGOTIATOR_gender ? يفتقر : تفتقر} إلى اللقب المطلوب وهو {TITLE}.</TradeCaravanRequestDeniedDueTitle>
   <!-- EN: {FACTION_name} is not willing to send an orbital trader because {NEGOTIATOR_nameDef} lacks the required title of {TITLE}. -->
-  <OrbitalTradeRequestDeniedDueTitle>{FACTION_name} غير مستعد لإرسال تاجر مداري لأن {NEGOTIATOR_nameDef} يفتقر إلى اللقب المطلوب وهو {TITLE}.</OrbitalTradeRequestDeniedDueTitle>
+  <OrbitalTradeRequestDeniedDueTitle>{FACTION_name} غير مستعد لإرسال تاجر مداري لأن {NEGOTIATOR_nameDef} {NEGOTIATOR_gender ? يفتقر : تفتقر} إلى اللقب المطلوب وهو {TITLE}.</OrbitalTradeRequestDeniedDueTitle>
 
   <!-- Sellable items -->
   <!-- EN: Things this trader will buy -->
@@ -753,7 +753,7 @@
   <!-- EN: Warning: Some of the assigned colonists are unable to reach the exit location ({0}). -->
   <CaravanCouldNotFindReachableExitSpot>تحذير: بعض المستعمرين المعينين غير قادرين على الوصول إلى موقع الخروج ({0}).</CaravanCouldNotFindReachableExitSpot>
   <!-- EN: {1_labelShort} is unable to reach the packing spot or the exit location when led by any of the assigned colonists. -->
-  <CaravanRoamerCannotReachSpots>{1_labelShort} غير قادر على الوصول إلى مكان التعبئة أو موقع الخروج عند قيادته بواسطة أي من المستعمرين المعينين.</CaravanRoamerCannotReachSpots>
+  <CaravanRoamerCannotReachSpots>{1_labelShort} غير {1_gender ? قادر : قادرة} على الوصول إلى مكان التعبئة أو موقع الخروج عند {1_gender ? قيادته : قيادتها} بواسطة أي من المستعمرين المعينين.</CaravanRoamerCannotReachSpots>
   <!-- EN: None of the assigned colonists are able to reach the {0}. -->
   <CaravanItemIsUnreachableSingle>لا أحد من المستعمرين المعينين قادر على الوصول إلى {0}.</CaravanItemIsUnreachableSingle>
   <!-- EN: None of the assigned colonists are able to reach {0}x {1}. -->
@@ -903,9 +903,9 @@
   <!-- EN: You can't send empty shuttle. -->
   <CantSendEmptyTransporterSingle>لا يمكنك إرسال مكوك فارغ.</CantSendEmptyTransporterSingle>
   <!-- EN: {1_labelShort} can't reach the transport pods. -->
-  <PawnCantReachTransporters>{1_labelShort} لا يمكنه الوصول إلى كبسولات النقل.</PawnCantReachTransporters>
+  <PawnCantReachTransporters>{1_labelShort} لا {1_gender ? يمكنه : يمكنها} الوصول إلى كبسولات النقل.</PawnCantReachTransporters>
   <!-- EN: {1_labelShort} can't reach the shuttle. -->
-  <PawnCantReachTransporterSingle>{1_labelShort} لا يمكنه الوصول إلى المكوك.</PawnCantReachTransporterSingle>
+  <PawnCantReachTransporterSingle>{1_labelShort} لا {1_gender ? يمكنه : يمكنها} الوصول إلى المكوك.</PawnCantReachTransporterSingle>
   <!-- EN: There is no path between the transport pods and the {0}. -->
   <TransporterItemIsUnreachableSingle>لا يوجد مسار بين كبسولات النقل و {0}.</TransporterItemIsUnreachableSingle>
   <!-- EN: There is no path between the shuttle and the {0}. -->
@@ -1143,7 +1143,7 @@
   <!-- EN: Do you really want to banish {1_label}? -->
   <ConfirmBanishPawnDialog>هل تريد حقاً نفي {1_label}؟</ConfirmBanishPawnDialog>
   <!-- EN: {1_labelShort} will most likely die. -->
-  <ConfirmBanishPawnDialog_LeftToDie>من المحتمل أن يموت {1_labelShort}.</ConfirmBanishPawnDialog_LeftToDie>
+  <ConfirmBanishPawnDialog_LeftToDie>من المحتمل أن {1_gender ? يموت : تموت} {1_labelShort}.</ConfirmBanishPawnDialog_LeftToDie>
   <!-- EN: {1_labelShort} will take the following items with {1_objective}: -->
   <ConfirmBanishPawnDialog_Items>سيأخذ {1_labelShort} العناصر التالية معـ{1_objective}:</ConfirmBanishPawnDialog_Items>
   <!-- EN: All colonists will get the following thoughts: -->
@@ -1205,19 +1205,19 @@
   <!-- EN: Must target an unroofed area. -->
   <AbilityRoofed>يجب استهداف منطقة غير مسقوفة.</AbilityRoofed>
   <!-- EN: {0_labelShort} is mentally broken. -->
-  <AbilityCantApplyToMentallyBroken>{0_labelShort} منهار عقلياً.</AbilityCantApplyToMentallyBroken>
+  <AbilityCantApplyToMentallyBroken>{0_labelShort} {0_gender ? منهار : منهارة} عقلياً.</AbilityCantApplyToMentallyBroken>
   <!-- EN: {0_labelShort} is not mentally broken. -->
-  <AbilityCanOnlyApplyToMentallyBroken>{0_labelShort} ليس منهاراً عقلياً.</AbilityCanOnlyApplyToMentallyBroken>
+  <AbilityCanOnlyApplyToMentallyBroken>{0_labelShort} {0_gender ? ليس : ليست} {0_gender ? منهاراً : منهارة} عقلياً.</AbilityCanOnlyApplyToMentallyBroken>
   <!-- EN: {0_labelShort} is not maddened. -->
-  <AbilityCanOnlyApplyToManhunter>{0_labelShort} ليس مجنوناً.</AbilityCanOnlyApplyToManhunter>
+  <AbilityCanOnlyApplyToManhunter>{0_labelShort} {0_gender ? ليس : ليست} {0_gender ? مجنوناً : مجنونة}.</AbilityCanOnlyApplyToManhunter>
   <!-- EN: {0_labelShort} has scaria, which can only be treated medically. -->
-  <AbilityCantApplyToScaria>{0_labelShort} مصاب بالسكاريا، والتي لا يمكن علاجها إلا طبياً.</AbilityCantApplyToScaria>
+  <AbilityCantApplyToScaria>{0_labelShort} {0_gender ? مصاب : مصابة} بالسكاريا، والتي لا يمكن علاجها إلا طبياً.</AbilityCantApplyToScaria>
   <!-- EN: {0} doesn't work on the '{1}' mental state. -->
   <AbilityDoesntWorkOnMentalState>{0} لا يعمل على الحالة العقلية '{1}'.</AbilityDoesntWorkOnMentalState>
   <!-- EN: {0_labelShort} has zero resistance. -->
-  <AbilityCantApplyNoResistance>{0_labelShort} ليس لديه مقاومة.</AbilityCantApplyNoResistance>
+  <AbilityCantApplyNoResistance>{0_labelShort} ليس {0_gender ? لديه : لديها} مقاومة.</AbilityCantApplyNoResistance>
   <!-- EN: {0_labelShort} is downed. -->
-  <AbilityCantApplyDowned>{0_labelShort} مطروح أرضاً.</AbilityCantApplyDowned>
+  <AbilityCantApplyDowned>{0_labelShort} {0_gender ? مطروح : مطروحة} أرضاً.</AbilityCantApplyDowned>
   <!-- EN: Cannot use: {0} is asexual. -->
   <AbilityCantApplyOnAsexual>لا يمكن الاستخدام: {0} لاجنسي.</AbilityCantApplyOnAsexual>
   <!-- EN: {PAWN_labelShort} has no healable injuries. -->
@@ -1225,7 +1225,7 @@
   <!-- EN: {1_labelShort} is the wrong gender for {0_labelShort}. -->
   <AbilityCantApplyWrongAttractionGender>{1_labelShort} من الجنس الخاطئ بالنسبة لـ{0_labelShort}.</AbilityCantApplyWrongAttractionGender>
   <!-- EN: {0_labelShort} is too young. -->
-  <AbilityCantApplyTooYoung>{0_labelShort} صغير جداً.</AbilityCantApplyTooYoung>
+  <AbilityCantApplyTooYoung>{0_labelShort} {0_gender ? صغير : صغيرة} جداً.</AbilityCantApplyTooYoung>
   <!-- EN: Cannot target a baby. -->
   <AbilityCantApplyOnBaby>لا يمكن استهداف طفل رضيع.</AbilityCantApplyOnBaby>
   <!-- EN: Psyfocus cost per mental break intensity -->
@@ -1233,17 +1233,17 @@
   <!-- EN: {0_labelShort} is already inspired. -->
   <AbilityAlreadyInspired>{0_labelShort} ملهم بالفعل.</AbilityAlreadyInspired>
   <!-- EN: {0_labelShort} can't get an inspiration right now. -->
-  <AbilityCantGetInspiredNow>{0_labelShort} لا يمكنه الحصول على إلهام في الوقت الحالي.</AbilityCantGetInspiredNow>
+  <AbilityCantGetInspiredNow>{0_labelShort} لا {0_gender ? يمكنه : يمكنها} الحصول على إلهام في الوقت الحالي.</AbilityCantGetInspiredNow>
   <!-- EN: {0_labelShort} must be of a different ideoligion than {1_labelShort}. -->
   <AbilityMustBeNotSameIdeo>يجب أن يكون {0_labelShort} من عقيدة مختلفة عن {1_labelShort}.</AbilityMustBeNotSameIdeo>
   <!-- EN: {0_labelShort} must be of same ideoligion as {1_labelShort}. -->
   <AbilityMustBeSameIdeo>يجب أن يكون {0_labelShort} من نفس عقيدة {1_labelShort}.</AbilityMustBeSameIdeo>
   <!-- EN: {0_labelShort} must be sick or injured. -->
-  <AbilityMustBeSickOrInjured>يجب أن يكون {0_labelShort} مريضاً أو مصاباً.</AbilityMustBeSickOrInjured>
+  <AbilityMustBeSickOrInjured>يجب أن يكون {0_labelShort} {0_gender ? مريضاً : مريضة} أو {0_gender ? مصاباً : مصابة}.</AbilityMustBeSickOrInjured>
   <!-- EN: {0} can only counsel {1}s. -->
   <AbilityMustBeSameIdeoCounsel>{0} يمكنه فقط تقديم المشورة لـ{1}s.</AbilityMustBeSameIdeoCounsel>
   <!-- EN: {0_labelShort} is already considered guilty. -->
-  <AbilityMustBeNotGuilty>{0_labelShort} يُعتبر مذنباً بالفعل.</AbilityMustBeNotGuilty>
+  <AbilityMustBeNotGuilty>{0_labelShort} {0_gender ? يُعتبر : تُعتبر} {0_gender ? مذنباً : مذنبة} بالفعل.</AbilityMustBeNotGuilty>
   <!-- EN: Must target a human. -->
   <AbilityMustBeHuman>يجب استهداف إنسان.</AbilityMustBeHuman>
   <!-- EN: Must target a non-wild human. -->
@@ -1251,9 +1251,9 @@
   <!-- EN: Must target an animal. -->
   <AbilityMustBeAnimal>يجب استهداف حيوان.</AbilityMustBeAnimal>
   <!-- EN: {0_labelShort} is unconscious. -->
-  <AbilityCantApplyUnconscious>{0_labelShort} فاقد للوعي.</AbilityCantApplyUnconscious>
+  <AbilityCantApplyUnconscious>{0_labelShort} {0_gender ? فاقد : فاقدة} للوعي.</AbilityCantApplyUnconscious>
   <!-- EN: {0_labelShort} is asleep. -->
-  <AbilityCantApplyAsleep>{0_labelShort} نائم.</AbilityCantApplyAsleep>
+  <AbilityCantApplyAsleep>{0_labelShort} {0_gender ? نائم : نائمة}.</AbilityCantApplyAsleep>
   <!-- EN: This tile is impassable. -->
   <AbilityWorldTileImpassable>هذه الخلية لا يمكن العبور من خلالها.</AbilityWorldTileImpassable>
   <!-- EN: Skip to random ally -->
@@ -1269,7 +1269,7 @@
   <!-- EN: Psychic love for -->
   <PsychicLoveFor>حب نفسي تجاه</PsychicLoveFor>
   <!-- EN: If you skip {PAWN_labelShort} to another map or a caravan, the associated quest will fail and {PAWN_pronoun} will leave immediately.\n\nDo you really want to farskip {PAWN_labelShort}? -->
-  <FarskipConfirmTeleportingLodger>إذا قمت بتخطي {PAWN_labelShort} إلى خريطة أخرى أو قافلة، فستفشل المهمة المرتبطة وسيغادر {PAWN_pronoun} على الفور.\n\nهل تريد حقاً تخطي {PAWN_labelShort} بعيداً؟</FarskipConfirmTeleportingLodger>
+  <FarskipConfirmTeleportingLodger>إذا قمت بتخطي {PAWN_labelShort} إلى خريطة أخرى أو قافلة، فستفشل المهمة المرتبطة {PAWN_gender ? وسيغادر : وستغادر} {PAWN_pronoun} على الفور.\n\nهل تريد حقاً تخطي {PAWN_labelShort} بعيداً؟</FarskipConfirmTeleportingLodger>
   
   <!-- EN: minor -->
   <MentalBreakIntensityMinor>طفيف</MentalBreakIntensityMinor>
@@ -1423,7 +1423,7 @@
   <ColorTemperatureTooltip>اختر لوناً عن طريق تعيين درجة حرارة اللون. ملاحظة: هذا يؤثر فقط على اللون المرئي، وليس انبعاث الحرارة.</ColorTemperatureTooltip>
 
   <!-- EN: {0_labelShort} is psychically deaf. -->
-  <CannotShootPawnIsPsychicallyDeaf>{0_labelShort} أصم نفسياً.</CannotShootPawnIsPsychicallyDeaf>
+  <CannotShootPawnIsPsychicallyDeaf>{0_labelShort} {0_gender ? أصم : صماء} نفسياً.</CannotShootPawnIsPsychicallyDeaf>
 
   <!-- EN: Search the current map. -->
   <SearchTheMap>البحث في الخريطة الحالية.</SearchTheMap>

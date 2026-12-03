@@ -843,7 +843,7 @@
     <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef] عن [subject_primary]</li>
     <li>titleAuthoredOneSubject->دليل [ANYPAWN_nameIndef] إلى [subject_primary]</li>
     <li>titleAuthoredOneSubject->مقدمة [ANYPAWN_nameIndef] إلى [subject_primary]</li>
-    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef] يستكشف [subject_primary]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef] {ANYPAWN_gender ? يستكشف : تستكشف} [subject_primary]</li>
     <li>titleAuthoredOneSubject->رؤى [ANYPAWN_nameIndef] حول [subject_primary]</li>
     <li>titleAuthoredOneSubject->دليل [ANYPAWN_nameIndef] عن [subject_primary]</li>
     <li>titleAuthoredOneSubject->وجهات نظر [ANYPAWN_nameIndef] حول [subject_primary]</li>
@@ -858,7 +858,7 @@
     <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef] عن [subjectsTuple]</li>
     <li>titleAuthoredTwoSubjects->دليل [ANYPAWN_nameIndef] إلى [subjectsTuple]</li>
     <li>titleAuthoredTwoSubjects->مقدمة [ANYPAWN_nameIndef] إلى [subjectsTuple]</li>
-    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef] يستكشف [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects->[ANYPAWN_nameIndef] {ANYPAWN_gender ? يستكشف : تستكشف} [subjectsTuple]</li>
     <li>titleAuthoredTwoSubjects->رؤى [ANYPAWN_nameIndef] حول [subjectsTuple]</li>
     <li>titleAuthoredTwoSubjects->دليل [ANYPAWN_nameIndef] عن [subjectsTuple]</li>
     <li>titleAuthoredTwoSubjects->وجهات نظر [ANYPAWN_nameIndef] حول [subjectsTuple]</li>

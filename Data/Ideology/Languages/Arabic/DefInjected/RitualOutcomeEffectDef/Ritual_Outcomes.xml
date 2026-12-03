@@ -554,11 +554,11 @@
   <!-- EN: exonerated -->
   <Trial.outcomeChances.0.label>تبرئة</Trial.outcomeChances.0.label>
   <!-- EN: The prosecutor {PROSECUTOR_labelShort}'s arguments failed to convince anyone. {PAWN_labelShort} was exonerated. -->
-  <Trial.outcomeChances.0.description>فشلت حجج المدعي العام {PROSECUTOR_labelShort} في إقناع أحد. بُرِّئ {PAWN_labelShort}.</Trial.outcomeChances.0.description>
+  <Trial.outcomeChances.0.description>فشلت حجج {PROSECUTOR_gender ? المدعي العام : المدعية العامة} {PROSECUTOR_labelShort} في إقناع أحد. {PAWN_gender ? بُرِّئ : بُرِّئت} {PAWN_labelShort}.</Trial.outcomeChances.0.description>
   <!-- EN: convicted -->
   <Trial.outcomeChances.1.label>إدانة</Trial.outcomeChances.1.label>
   <!-- EN: The prosecution convinced everyone of {PAWN_labelShort}'s guilt. {PAWN_labelShort} was convicted and can now be punished. You may execute or banish {PAWN_objective} and nobody will mind. -->
-  <Trial.outcomeChances.1.description>أقنع الادعاء الجميع بذنب {PAWN_labelShort}. أُدين {PAWN_labelShort} ويمكن الآن معاقبته. يمكنك إعدام أو نفيـ{PAWN_objective} ولن يمانع أحد.</Trial.outcomeChances.1.description>
+  <Trial.outcomeChances.1.description>أقنع الادعاء الجميع بذنب {PAWN_labelShort}. {PAWN_gender ? أُدين : أُدينت} {PAWN_labelShort} ويمكن الآن معاقبتـ{PAWN_objective}. يمكنك إعدام أو نفيـ{PAWN_objective} ولن يمانع أحد.</Trial.outcomeChances.1.description>
   
   <!-- EN: The trial quality determines the chance that the defendant will be convicted. -->
   <TrialMentalState.description>جودة المحاكمة تحدد فرصة إدانة المدعى عليه.</TrialMentalState.description>
@@ -571,10 +571,10 @@
   <!-- EN: exonerated -->
   <TrialMentalState.outcomeChances.0.label>تبرئة</TrialMentalState.outcomeChances.0.label>
   <!-- EN: The prosecutor {PROSECUTOR_labelShort}'s arguments failed to convince anyone. {PAWN_labelShort} was exonerated. -->
-  <TrialMentalState.outcomeChances.0.description>فشلت حجج المدعي العام {PROSECUTOR_labelShort} في إقناع أحد. بُرِّئ {PAWN_labelShort}.</TrialMentalState.outcomeChances.0.description>
+  <TrialMentalState.outcomeChances.0.description>فشلت حجج {PROSECUTOR_gender ? المدعي العام : المدعية العامة} {PROSECUTOR_labelShort} في إقناع أحد. {PAWN_gender ? بُرِّئ : بُرِّئت} {PAWN_labelShort}.</TrialMentalState.outcomeChances.0.description>
   <!-- EN: convicted -->
   <TrialMentalState.outcomeChances.1.label>إدانة</TrialMentalState.outcomeChances.1.label>
   <!-- EN: The prosecution convinced everyone of {PAWN_labelShort}'s guilt. {PAWN_labelShort} was convicted and can now be punished. You may execute or banish {PAWN_objective} and nobody will mind. -->
-  <TrialMentalState.outcomeChances.1.description>أقنع الادعاء الجميع بذنب {PAWN_labelShort}. أُدين {PAWN_labelShort} ويمكن الآن معاقبته. يمكنك إعدام أو نفيـ{PAWN_objective} ولن يمانع أحد.</TrialMentalState.outcomeChances.1.description>
+  <TrialMentalState.outcomeChances.1.description>أقنع الادعاء الجميع بذنب {PAWN_labelShort}. {PAWN_gender ? أُدين : أُدينت} {PAWN_labelShort} ويمكن الآن معاقبتـ{PAWN_objective}. يمكنك إعدام أو نفيـ{PAWN_objective} ولن يمانع أحد.</TrialMentalState.outcomeChances.1.description>
   
 </LanguageData>

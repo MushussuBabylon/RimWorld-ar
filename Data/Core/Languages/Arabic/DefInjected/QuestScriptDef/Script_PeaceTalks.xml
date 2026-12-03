@@ -12,13 +12,13 @@
     <li>leaderPawnInfo-></li>
   -->
   <OpportunitySite_PeaceTalks.questDescriptionRules.rulesStrings>
-    <li>questDescription->أرسل إلينا [faction_leader_nameFull]، [faction_leaderTitle] من [faction_name]، رسالة. يريد [faction_leader_pronoun] التحدث معنا في موقع قريب.\n\nقد تكون فرصة عظيمة لتحسين العلاقات مع فصيلهم وتلقي الهدايا، ولكن احذر - فالمفاوض الضعيف قد يتسبب بضرر أكثر من النفع وقد يثير غضبهم.[extraLeaderPart][favorRewardDetails]</li>
+    <li>questDescription->{faction_leader_gender ? أرسل : أرسلت} إلينا [faction_leader_nameFull]، [faction_leaderTitle] من [faction_name]، رسالة. {faction_leader_gender ? يريد : تريد} [faction_leader_pronoun] التحدث معنا في موقع قريب.\n\nقد تكون فرصة عظيمة لتحسين العلاقات مع فصيلهم وتلقي الهدايا، ولكن احذر - فالمفاوض الضعيف قد يتسبب بضرر أكثر من النفع وقد يثير غضبهم.[extraLeaderPart][favorRewardDetails]</li>
     <li>favorRewardDetails(faction_leader_royalInCurrentFaction==True,priority=1)->\n\nيمكن لمحادثات السلام الناجحة أن تكسب مفاوضكم كمية صغيرة من [faction_royalFavorLabel] الشخصية لدى [faction_name].</li>
     <li>favorRewardDetails-></li>
     <li>extraLeaderPart(priority=1)->\n\n[leaderRoleEffect].[leaderPawnInfo]</li>
     <li>extraLeaderPart-></li>
     <li>leaderRoleEffect->ستحترمك الفصائل الأخرى أكثر إذا أرسلت قائدك لتولي المفاوضات</li>
-    <li>leaderPawnInfo(playerFaction_hasLeader==True,priority=1)-> سيحصل [playerFaction_leaderTitle] [playerFaction_leader_nameFull] على مكافأة في فرصة النتيجة الناجحة.</li>
+    <li>leaderPawnInfo(playerFaction_hasLeader==True,priority=1)-> {playerFaction_leader_gender ? سيحصل : ستحصل} [playerFaction_leaderTitle] [playerFaction_leader_nameFull] على مكافأة في فرصة النتيجة الناجحة.</li>
     <li>leaderPawnInfo-></li>
  </OpportunitySite_PeaceTalks.questDescriptionRules.rulesStrings>
   <!-- EN:

@@ -50,9 +50,9 @@
   <OrbitalScannerCompletesIn>يكتمل خلال {0}</OrbitalScannerCompletesIn>
 
   <!-- EN: While talking with {TRADER_nameDef}, {NEGOTIATOR_nameDef} learned of a new quest: {0} -->
-  <MessageTraderGaveQuest>أثناء التحدث مع {TRADER_nameDef}، علم {NEGOTIATOR_nameDef} بمهمة جديدة: {0}</MessageTraderGaveQuest>
+  <MessageTraderGaveQuest>أثناء التحدث مع {TRADER_nameDef}، {NEGOTIATOR_gender ? علم : علمت} {NEGOTIATOR_nameDef} بمهمة جديدة: {0}</MessageTraderGaveQuest>
   <!-- EN: While reading {BOOK_labelNoParenthesis}, {READER_nameDef} discovered a quest: {0} -->
-  <MessageBookGaveQuest>أثناء قراءة {BOOK_labelNoParenthesis}، اكتشف {READER_nameDef} مهمة: {0}</MessageBookGaveQuest>
+  <MessageBookGaveQuest>أثناء قراءة {BOOK_labelNoParenthesis}، {READER_gender ? اكتشف : اكتشفت} {READER_nameDef} مهمة: {0}</MessageBookGaveQuest>
 
   <!-- EN: Confirm gravship landing zone to continue. -->
   <MessageConfirmLandingAreaFirst>أكّد منطقة هبوط سفينة الجاذبية للمتابعة.</MessageConfirmLandingAreaFirst>

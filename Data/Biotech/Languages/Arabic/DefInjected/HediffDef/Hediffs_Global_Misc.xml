@@ -6,7 +6,7 @@
   <!-- EN: Effects of various birth complications. If the baby can survive for 10 days, they will be strong enough to recover on their own.\n\nThe illness will wax and wane in strength over time, requiring different levels of tending and medicine to recover. -->
   <InfantIllness.description>آثار مضاعفات الولادة المتنوعة. إذا استطاع الرضيع البقاء على قيد الحياة 10 أيام، فسيصبح قوياً بما يكفي للتعافي من تلقاء نفسه.\n\nوتشتد حدة المرض وتخف بمرور الوقت، مما يتطلب مستويات متفاوتة من العلاج والدواء للتعافي.</InfantIllness.description>
   <!-- EN: {PAWN_labelShort}'s infant illness went from {1} to {2}. -->
-  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.notifyMessage>تحوّل مرض الرضيع {PAWN_labelShort} من {1} إلى {2}.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.notifyMessage>
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.notifyMessage>تحوّل مرض {PAWN_gender ? الرضيع : الرضيعة} {PAWN_labelShort} من {1} إلى {2}.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.notifyMessage>
   <!-- EN: that are life threatening without exceptional medical care and glitterworld medicine. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.descriptionExtra>التي تهدد الحياة ما لم تتوافر رعاية طبية استثنائية ودواء من العالم اللامع.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.descriptionExtra>
   <!-- EN: grave -->

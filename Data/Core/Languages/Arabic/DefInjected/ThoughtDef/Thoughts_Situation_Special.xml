@@ -15,7 +15,7 @@
   
   <!-- Thought_Situational, ThoughtWorker_PassionateWork. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: minor passion for my work -->
-  <DoingPassionateWork.stages.minor_passion_for_my_work.label>شغف بسيط لعملي</DoingPassionateWork.stages.minor_passion_for_my_work.label>
+  <DoingPassionateWork.stages.minor_passion_for_my_work.label>شغف طفيف لعملي</DoingPassionateWork.stages.minor_passion_for_my_work.label>
   <!-- EN: I enjoy my work. -->
   <DoingPassionateWork.stages.minor_passion_for_my_work.description>أنا أستمتع بعملي.</DoingPassionateWork.stages.minor_passion_for_my_work.description>
   <!-- EN: burning passion for my work -->
@@ -37,9 +37,9 @@
   
   <!-- Thought_Situational, ThoughtWorker_PsychologicallyNude. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: naked -->
-  <Naked.stages.naked.label>عارٍ</Naked.stages.naked.label>
+  <Naked.stages.naked.label>{PAWN_gender ? عارٍ : عارية}</Naked.stages.naked.label>
   <!-- EN: I'm naked. This is humiliating. -->
-  <Naked.stages.naked.description>أنا عارٍ. هذا مذل.</Naked.stages.naked.description>
+  <Naked.stages.naked.description>أنا {PAWN_gender ? عارٍ : عارية}. هذا مذل.</Naked.stages.naked.description>
   
   <!-- Thought_Situational, ThoughtWorker_Pain. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: minor pain -->
@@ -85,12 +85,12 @@
   <!-- EN: psychic emanator soothe -->
   <PsychicEmanatorSoothe.stages.psychic_emanator_soothe.label>تهدئة باعث نفسي</PsychicEmanatorSoothe.stages.psychic_emanator_soothe.label>
   <!-- EN: The psychic emanator makes me feel strange, but also very relaxed. -->
-  <PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>الباعث النفسي يجعلني أشعر بالغرابة، لكن أيضاً مسترخٍ جداً.</PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>
+  <PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>الباعث النفسي يجعلني أشعر بالغرابة، لكن أيضاً {PAWN_gender ? مسترخٍ : مسترخية} جداً.</PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>
   
   <!-- EN: rot stink -->
   <RotStink.stages.rot_stink.label>رائحة العفن</RotStink.stages.rot_stink.label>
   <!-- EN: A rotten stink invades my nostrils and sticks to my skin. It makes me sick. -->
-  <RotStink.stages.rot_stink.description>رائحة العفن تغزو أنفي وتلتصق ببشرتي. تجعلني مريضاً.</RotStink.stages.rot_stink.description>
+  <RotStink.stages.rot_stink.description>رائحة العفن تغزو أنفي وتلتصق ببشرتي. تجعلني {PAWN_gender ? مريضاً : مريضةً}.</RotStink.stages.rot_stink.description>
   <!-- EN: awful rot stink -->
   <RotStink.stages.awful_rot_stink.label>رائحة عفن مروعة</RotStink.stages.awful_rot_stink.label>
   <!-- EN: The stench of rot is so thick I almost feel like I'm swimming in it. I can hardly breathe in this filth! -->

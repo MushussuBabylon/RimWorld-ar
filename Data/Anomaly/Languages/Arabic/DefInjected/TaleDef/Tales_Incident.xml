@@ -18,15 +18,15 @@
     <li>desc_sentence->The weight of despair settles upon [PAWN_nameDef], testing [PAWN_possessive] resolve in the face of the macabre.</li>
   -->
   <DeathPall.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يواجه كفن الموت الزاحف</li>
-    <li>image->[PAWN_nameFull] يحدق في رعب بينما يغطي كفن الموت الأرض، باعثاً الموتى [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ممسكاً بسلاحـ[PAWN_possessive] بإحكام، بينما يهبط كفن الموت، ناهضاً بالموتى [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يرتعش بعدم ارتياح، شاهداً وصول كفن الموت، تأثيره يمنح الحياة لمن لا حياة لهم [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يرقب في رعب بينما يغلف كفن الموت منزلـ[PAWN_possessive] الهادئ، محولاً إياه إلى ساحة معركة ضد الموتى [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يواجه : تواجه} كفن الموت الزاحف</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحدق : تحدق} في رعب بينما يغطي كفن الموت الأرض، باعثاً الموتى [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ممسكاً : ممسكةً} بسلاحـ[PAWN_possessive] بإحكام، بينما يهبط كفن الموت، ناهضاً بالموتى [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يرتعش : ترتعش} بعدم ارتياح، {PAWN_gender ? شاهداً : شاهدةً} وصول كفن الموت، تأثيره يمنح الحياة لمن لا حياة لهم [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يرقب : ترقب} في رعب بينما يغلف كفن الموت منزلـ[PAWN_possessive] الهادئ، محولاً إياه إلى ساحة معركة ضد الموتى [circumstance_group]</li>
     <li>circumstance_phrase->ويغرق صلواتـ[PAWN_possessive] اليائسة للسلامة</li>
     <li>circumstance_phrase->مع رائحة الفساد واليأس تملأ الأجواء</li>
     <li>circumstance_phrase->ويحتجز[PAWN_objective] في حشد من المترنحين</li>
-    <li>desc_sentence->في مركز كفن الموت، يستعد [PAWN_nameDef] للمعركة.</li>
+    <li>desc_sentence->في مركز كفن الموت، {PAWN_gender ? يستعد : تستعد} [PAWN_nameDef] للمعركة.</li>
     <li>desc_sentence->زحف كفن الموت يملأ أصدقاء [PAWN_nameDef] بالرعب.</li>
     <li>desc_sentence->تسري قشعريرة في عمود [PAWN_nameDef] الفقري بينما يستمر تأثير كفن الموت في الانتشار.</li>
     <li>desc_sentence->يستقر ثقل اليأس على [PAWN_nameDef]، مختبراً إصرار[PAWN_possessive] في مواجهة الرهيب.</li>
@@ -50,19 +50,19 @@
     <li>desc_sentence->[PAWN_nameDef] tries to find a glimmer of hope amidst the encroaching darkness.</li>
   -->
   <UnnaturalDarkness.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يواجه الظلام غير الطبيعي</li>
-    <li>image->[PAWN_nameFull] يقف في ذهول بينما يبتلع العالم ظلام لا يمكن اختراقه [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] محاطاً بأعمدة سوداء تتساقط من السماء تغطي الأرض بالظلام [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يكافح ليجد طريقـ[PAWN_possessive] عبر الظلام الخانق، والليليون تلاحق عقبيـ[PAWN_possessive]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يرقب العالم وهو يبتلع في هاوية من الظلال [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يواجه : تواجه} الظلام غير الطبيعي</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يقف : تقف} في ذهول بينما يبتلع العالم ظلام لا يمكن اختراقه [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? محاطاً : محاطةً} بأعمدة سوداء تتساقط من السماء تغطي الأرض بالظلام [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يكافح ليجد : تكافح لتجد} طريقـ[PAWN_possessive] عبر الظلام الخانق، والليليون تلاحق عقبيـ[PAWN_possessive]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يرقب : ترقب} العالم وهو يبتلع في هاوية من الظلال [circumstance_group]</li>
     <li>circumstance_phrase->وسط محاولات أصدقاء[PAWN_possessive] اليائسة للعودة إلى أمان الضوء</li>
     <li>circumstance_phrase->مع صرخات ثاقبة تتردد في كل مكان</li>
     <li>circumstance_phrase->الضوء بالكاد يبدو قادراً على صده</li>
-    <li>circumstance_phrase->بينما يقدم [PAWN_pronoun] تضرعات للخلاص</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يقدم : تقدم} [PAWN_pronoun] تضرعات للخلاص</li>
     <li>desc_sentence->لا يمكن رؤية حتى أضعف بصيص من الأضواء في المسافة.</li>
     <li>desc_sentence->يبدو الموقف ميؤوساً منه تماماً.</li>
     <li>desc_sentence->تظهر مجموعات من المخلوقات الظلية عند حافة الظلام.</li>
-    <li>desc_sentence->يحاول [PAWN_nameDef] إيجاد بصيص أمل وسط الظلام الزاحف.</li>
+    <li>desc_sentence->{PAWN_gender ? يحاول : تحاول} [PAWN_nameDef] إيجاد بصيص أمل وسط الظلام الزاحف.</li>
  </UnnaturalDarkness.rulePack.rulesStrings>
   
 </LanguageData>

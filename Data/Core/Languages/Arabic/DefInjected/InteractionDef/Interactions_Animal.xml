@@ -29,27 +29,48 @@
   -->
   <AnimalChat.logRulesInitiator.rulesStrings>
     <li>r_logentry(p=5)->[INITIATOR_nameDef] [tamed_animal] [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] جلس بالقرب من [RECIPIENT_nameDef] وتحدث مع نفسـ[INITIATOR_objective] عن [TalkTopicAny].</li>
-    <li>r_logentry->[INITIATOR_nameDef] اقترب من [RECIPIENT_nameDef] هامساً لنفسـ[INITIATOR_objective] عن [TalkTopicAny].</li>
-    <li>r_logentry->[INITIATOR_nameDef] جاء بالقرب من [RECIPIENT_nameDef] متحدثاً إلى نفسـ[INITIATOR_objective] عن [TalkTopicAny].</li>
-    <li>tamed_animal->أصدر أصواتاً مهدئة نحو</li>
-    <li>tamed_animal->قام بإيماءات بطيئة وودية تجاه</li>
-    <li>tamed_animal->أصدر أصواتاً طالبة للهدوء تجاه</li>
-    <li>tamed_animal->أصدر صوت طقطقة سعيداً موجهاً إلى</li>
-    <li>tamed_animal->أومأ برفق واقترب من</li>
-    <li>tamed_animal->اقترب ببطء من</li>
-    <li>tamed_animal->لمس برفق</li>
-    <li>tamed_animal->هدأ وشجع</li>
-    <li>tamed_animal->تناغم في التنفس مع</li>
-    <li>tamed_animal->اتخذ وضعية منخفضة أثناء الاقتراب من</li>
-    <li>tamed_animal->لم يُظهر خوفاً أو غضباً تجاه</li>
-    <li>tamed_animal->تظاهر بعدم الانتباه تجاه</li>
-    <li>tamed_animal->همهم أغنية برفق تجاه</li>
-    <li>tamed_animal->غنى تهليلة قديمة تجاه</li>
-    <li>tamed_animal->لمس بحزم ولكن بلطف</li>
-    <li>tamed_animal->أظهر سلوكاً مسترخياً تجاه</li>
-    <li>tamed_animal->جلس بصبر بالقرب من</li>
-    <li>tamed_animal->همس قصة عن [TalkTopicAny] إلى</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] جلست بالقرب من [RECIPIENT_nameDef] وتحدثت مع نفسـ[INITIATOR_objective] عن [TalkTopicAny].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] جلس بالقرب من [RECIPIENT_nameDef] وتحدث مع نفسـ[INITIATOR_objective] عن [TalkTopicAny].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] اقتربت من [RECIPIENT_nameDef] هامسةً لنفسـ[INITIATOR_objective] عن [TalkTopicAny].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] اقترب من [RECIPIENT_nameDef] هامساً لنفسـ[INITIATOR_objective] عن [TalkTopicAny].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] جاءت بالقرب من [RECIPIENT_nameDef] متحدثةً إلى نفسـ[INITIATOR_objective] عن [TalkTopicAny].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] جاء بالقرب من [RECIPIENT_nameDef] متحدثاً إلى نفسـ[INITIATOR_objective] عن [TalkTopicAny].</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->أصدرت أصواتاً مهدئة نحو</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->أصدر أصواتاً مهدئة نحو</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->قامت بإيماءات بطيئة وودية تجاه</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->قام بإيماءات بطيئة وودية تجاه</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->أصدرت أصواتاً طالبة للهدوء تجاه</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->أصدر أصواتاً طالبة للهدوء تجاه</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->أصدرت صوت طقطقة سعيداً موجهاً إلى</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->أصدر صوت طقطقة سعيداً موجهاً إلى</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->أومأت برفق واقتربت من</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->أومأ برفق واقترب من</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->اقتربت ببطء من</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->اقترب ببطء من</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->لمست برفق</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->لمس برفق</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->هدأت وشجعت</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->هدأ وشجع</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->تناغمت في التنفس مع</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->تناغم في التنفس مع</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->اتخذت وضعية منخفضة أثناء الاقتراب من</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->اتخذ وضعية منخفضة أثناء الاقتراب من</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->لم تُظهر خوفاً أو غضباً تجاه</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->لم يُظهر خوفاً أو غضباً تجاه</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->تظاهرت بعدم الانتباه تجاه</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->تظاهر بعدم الانتباه تجاه</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->همهمت أغنية برفق تجاه</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->همهم أغنية برفق تجاه</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->غنت تهليلة قديمة تجاه</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->غنى تهليلة قديمة تجاه</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->لمست بحزم ولكن بلطف</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->لمس بحزم ولكن بلطف</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->أظهرت سلوكاً مسترخياً تجاه</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->أظهر سلوكاً مسترخياً تجاه</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->جلست بصبر بالقرب من</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->جلس بصبر بالقرب من</li>
+    <li>tamed_animal(INITIATOR_gender==Female)->همست قصة عن [TalkTopicAny] إلى</li>
+    <li>tamed_animal(INITIATOR_gender!=Female)->همس قصة عن [TalkTopicAny] إلى</li>
  </AnimalChat.logRulesInitiator.rulesStrings>
   
   <!-- EN: nuzzle -->
@@ -83,8 +104,8 @@
   <Nuzzle.logRulesInitiator.rulesStrings>
     <li>r_logentry(p=2)->[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] بـ[RECIPIENT_nameDef].</li>
     <li>r_logentry->[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [rubbedpart] [RECIPIENT_nameDef].</li>
-    <li>nuzzled(p=2)->تحاضن</li>
-    <li>nuzzled->فرك أنفه</li>
+    <li>nuzzled(p=2)->{INITIATOR_gender ? تحاضن : تحاضنت}</li>
+    <li>nuzzled->{INITIATOR_gender ? فرك أنفه : فركت أنفها}</li>
     <li>nuzzleadverb(p=4)-></li>
     <li>nuzzleadverb->برفق</li>
     <li>nuzzleadverb->بتشجيع</li>
@@ -124,16 +145,20 @@
   -->
   <ReleaseToWild.logRulesInitiator.rulesStrings>
     <li>r_logentry->[farewell] [released]</li>
-    <li>farewell->ربت [INITIATOR_nameDef] على [RECIPIENT_nameDef] برفق مرة أخيرة</li>
-    <li>farewell->قال [INITIATOR_nameDef] بعض الكلمات الدافئة لـ[RECIPIENT_nameDef]</li>
-    <li>farewell->أزال [INITIATOR_nameDef] طوق [RECIPIENT_nameDef]</li>
-    <li>farewell->تذكر [INITIATOR_nameDef] الأوقات الجيدة التي قضاها مع [RECIPIENT_nameDef]</li>
-    <li>released->وأطلقـ[RECIPIENT_possessive] إلى البرية.</li>
-    <li>released->وأطلق سراحـ[RECIPIENT_possessive].</li>
-    <li>released->وصرفـ[RECIPIENT_possessive].</li>
-    <li>released->وسمح لـ[RECIPIENT_objective] بالرحيل.</li>
-    <li>released->، ثم استدار وسمح لـ[RECIPIENT_possessive] بمغادرة المستعمرة.</li>
-    <li>released->قبل أن يدعـ[RECIPIENT_possessive] تذهب لتعيش بحرية.</li>
+    <li>farewell(INITIATOR_gender==Female)->ربتت [INITIATOR_nameDef] على [RECIPIENT_nameDef] برفق مرة أخيرة</li>
+    <li>farewell(INITIATOR_gender!=Female)->ربت [INITIATOR_nameDef] على [RECIPIENT_nameDef] برفق مرة أخيرة</li>
+    <li>farewell(INITIATOR_gender==Female)->قالت [INITIATOR_nameDef] بعض الكلمات الدافئة لـ[RECIPIENT_nameDef]</li>
+    <li>farewell(INITIATOR_gender!=Female)->قال [INITIATOR_nameDef] بعض الكلمات الدافئة لـ[RECIPIENT_nameDef]</li>
+    <li>farewell(INITIATOR_gender==Female)->أزالت [INITIATOR_nameDef] طوق [RECIPIENT_nameDef]</li>
+    <li>farewell(INITIATOR_gender!=Female)->أزال [INITIATOR_nameDef] طوق [RECIPIENT_nameDef]</li>
+    <li>farewell(INITIATOR_gender==Female)->تذكرت [INITIATOR_nameDef] الأوقات الجيدة التي قضتها مع [RECIPIENT_nameDef]</li>
+    <li>farewell(INITIATOR_gender!=Female)->تذكر [INITIATOR_nameDef] الأوقات الجيدة التي قضاها مع [RECIPIENT_nameDef]</li>
+    <li>released->{INITIATOR_gender ? وأطلق : وأطلقت}ـ[RECIPIENT_possessive] إلى البرية.</li>
+    <li>released->{INITIATOR_gender ? وأطلق : وأطلقت} سراحـ[RECIPIENT_possessive].</li>
+    <li>released->{INITIATOR_gender ? وصرف : وصرفت}ـ[RECIPIENT_possessive].</li>
+    <li>released->{INITIATOR_gender ? وسمح : وسمحت} لـ[RECIPIENT_objective] بالرحيل.</li>
+    <li>released->، ثم {INITIATOR_gender ? استدار : استدارت} {INITIATOR_gender ? وسمح : وسمحت} لـ[RECIPIENT_possessive] بمغادرة المستعمرة.</li>
+    <li>released->قبل أن {INITIATOR_gender ? يدع : تدع}ـ[RECIPIENT_possessive] {RECIPIENT_gender ? يذهب : تذهب} {RECIPIENT_gender ? ليعيش : لتعيش} بحرية.</li>
   </ReleaseToWild.logRulesInitiator.rulesStrings>
   
   <!-- EN: tame attempt -->
@@ -156,21 +181,36 @@
     <li>r_logentry->[INITIATOR_nameDef] gave [RECIPIENT_nameDef] a first command.</li>
   -->
   <TameAttempt.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] حاول ترويض [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] حاول السيطرة على [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] حاول وضع طوق على [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] طلب الطاعة من [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] نادى [RECIPIENT_nameDef] ليأتي إليـ[INITIATOR_objective].</li>
-    <li>r_logentry->[INITIATOR_nameDef] حاول جعل [RECIPIENT_nameDef] يجلس بهدوء.</li>
-    <li>r_logentry->[INITIATOR_nameDef] أمسك بـ[RECIPIENT_nameDef] بشدة ونبح أمراً.</li>
-    <li>r_logentry->[INITIATOR_nameDef] حاول تثبيت [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] صرخ بأمر نحو [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] صفع [RECIPIENT_nameDef] لإظهار السيطرة.</li>
-    <li>r_logentry->[INITIATOR_nameDef] وجه [RECIPIENT_nameDef] عائداً نحو المجتمع.</li>
-    <li>r_logentry->[INITIATOR_nameDef] نادى [RECIPIENT_nameDef] ليعود إلى المجتمع.</li>
-    <li>r_logentry->[INITIATOR_nameDef] لمس جزءاً حساساً من جسم [RECIPIENT_nameDef]، طالباً الطاعة.</li>
-    <li>r_logentry->[INITIATOR_nameDef] أشار إلى الأرض، طالباً من [RECIPIENT_nameDef] أن يأتي.</li>
-    <li>r_logentry->[INITIATOR_nameDef] أعطى [RECIPIENT_nameDef] الأمر الأول.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] حاولت ترويض [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] حاول ترويض [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] حاولت السيطرة على [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] حاول السيطرة على [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] حاولت وضع طوق على [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] حاول وضع طوق على [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] طلبت الطاعة من [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] طلب الطاعة من [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] نادت [RECIPIENT_nameDef] ليأتي إليـ[INITIATOR_objective].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] نادى [RECIPIENT_nameDef] ليأتي إليـ[INITIATOR_objective].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] حاولت جعل [RECIPIENT_nameDef] يجلس بهدوء.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] حاول جعل [RECIPIENT_nameDef] يجلس بهدوء.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] أمسكت بـ[RECIPIENT_nameDef] بشدة ونبحت أمراً.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] أمسك بـ[RECIPIENT_nameDef] بشدة ونبح أمراً.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] حاولت تثبيت [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] حاول تثبيت [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] صرخت بأمر نحو [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] صرخ بأمر نحو [RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] صفعت [RECIPIENT_nameDef] لإظهار السيطرة.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] صفع [RECIPIENT_nameDef] لإظهار السيطرة.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] وجهت [RECIPIENT_nameDef] عائداً نحو المجتمع.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] وجه [RECIPIENT_nameDef] عائداً نحو المجتمع.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] نادت [RECIPIENT_nameDef] ليعود إلى المجتمع.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] نادى [RECIPIENT_nameDef] ليعود إلى المجتمع.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] لمست جزءاً حساساً من جسم [RECIPIENT_nameDef]، طالبةً الطاعة.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] لمس جزءاً حساساً من جسم [RECIPIENT_nameDef]، طالباً الطاعة.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] أشارت إلى الأرض، طالبةً من [RECIPIENT_nameDef] أن يأتي.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] أشار إلى الأرض، طالباً من [RECIPIENT_nameDef] أن يأتي.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] أعطت [RECIPIENT_nameDef] الأمر الأول.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] أعطى [RECIPIENT_nameDef] الأمر الأول.</li>
   </TameAttempt.logRulesInitiator.rulesStrings>
   
   <!-- EN: train attempt -->
@@ -192,9 +232,9 @@
     <li>trained_animal(p=2)->[tried] تدريب [RECIPIENT_nameDef]</li>
     <li>trained_animal(p=4)->[tried] [to_train] [RECIPIENT_nameDef] [train_target]</li>
     <li>trained_animal->[tried] تأديب [RECIPIENT_nameDef]</li>
-    <li>trained_animal->[tried] جعل [RECIPIENT_nameDef] يقوم بمهمة جديدة بالنسبة له</li>
-    <li>tried->حاول</li>
-    <li>tried->بذل جهداً</li>
+    <li>trained_animal->[tried] جعل [RECIPIENT_nameDef] {RECIPIENT_gender ? يقوم : تقوم} بمهمة جديدة بالنسبة {RECIPIENT_gender ? له : لها}</li>
+    <li>tried->{INITIATOR_gender ? حاول : حاولت}</li>
+    <li>tried->{INITIATOR_gender ? بذل : بذلت} جهداً</li>
     <li>to_train->تعليم</li>
     <li>to_train->تدريب</li>
     <li>train_target->أمراً جديداً</li>

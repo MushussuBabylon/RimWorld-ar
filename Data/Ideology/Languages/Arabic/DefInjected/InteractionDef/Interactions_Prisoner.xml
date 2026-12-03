@@ -10,10 +10,10 @@
     <li>r_logentry->[INITIATOR_nameDef] explained to [RECIPIENT_nameDef] that [RECIPIENT_pronoun] must work or face punishment.</li>
   -->
   <EnslaveAttempt.logRulesInitiator.rulesStrings>
-    <li>r_logentry->أخبر [INITIATOR_nameDef] [RECIPIENT_nameDef] أن [RECIPIENT_pronoun] مُلزَم بالعمل لصالح المستعمرة.</li>
-    <li>r_logentry->أبلغ [INITIATOR_nameDef] [RECIPIENT_nameDef] أن [RECIPIENT_pronoun] مُلزَم بطاعة الأوامر والعمل.</li>
-    <li>r_logentry->أمر [INITIATOR_nameDef] [RECIPIENT_nameDef] بالاستعداد لحياة عمل قسري.</li>
-    <li>r_logentry->شرح [INITIATOR_nameDef] لـ[RECIPIENT_nameDef] أن [RECIPIENT_pronoun] مُلزَم بالعمل وإلا واجه العقاب.</li>
+    <li>r_logentry->{INITIATOR_gender ? أخبر : أخبرت} [INITIATOR_nameDef] [RECIPIENT_nameDef] أن [RECIPIENT_pronoun] {RECIPIENT_gender ? مُلزَم : مُلزَمة} بالعمل لصالح المستعمرة.</li>
+    <li>r_logentry->{INITIATOR_gender ? أبلغ : أبلغت} [INITIATOR_nameDef] [RECIPIENT_nameDef] أن [RECIPIENT_pronoun] {RECIPIENT_gender ? مُلزَم : مُلزَمة} بطاعة الأوامر والعمل.</li>
+    <li>r_logentry->{INITIATOR_gender ? أمر : أمرت} [INITIATOR_nameDef] [RECIPIENT_nameDef] بالاستعداد لحياة عمل قسري.</li>
+    <li>r_logentry->{INITIATOR_gender ? شرح : شرحت} [INITIATOR_nameDef] لـ[RECIPIENT_nameDef] أن [RECIPIENT_pronoun] {RECIPIENT_gender ? مُلزَم : مُلزَمة} بالعمل وإلا {RECIPIENT_gender ? واجه : واجهت} العقاب.</li>
  </EnslaveAttempt.logRulesInitiator.rulesStrings>
   
   <!-- EN: try to reduce will -->
@@ -62,18 +62,18 @@
     <li>givein->yield [RECIPIENT_objective]self</li>
   -->
   <ReduceWill.logRulesInitiator.rulesStrings>
-    <li>r_logentry->أخبر [INITIATOR_nameDef] [RECIPIENT_nameDef] أن [RECIPIENT_pronoun] [negative].</li>
-    <li>r_logentry->شرح [INITIATOR_nameDef] أن [RECIPIENT_nameDef] [negative].</li>
-    <li>r_logentry->هدد [INITIATOR_nameDef] [RECIPIENT_nameDef] بـ[threat] إذا [refused] [RECIPIENT_pronoun].</li>
-    <li>r_logentry->أبلغ [INITIATOR_nameDef] [RECIPIENT_nameDef] أن [RECIPIENT_pronoun] [disillusionment].</li>
-    <li>r_logentry->طلب [INITIATOR_nameDef] من [RECIPIENT_nameDef] أن [givein] للمستعمرة.</li>
-    <li>negative->لا مستقبل له</li>
+    <li>r_logentry->{INITIATOR_gender ? أخبر : أخبرت} [INITIATOR_nameDef] [RECIPIENT_nameDef] أن [RECIPIENT_pronoun] [negative].</li>
+    <li>r_logentry->{INITIATOR_gender ? شرح : شرحت} [INITIATOR_nameDef] أن [RECIPIENT_nameDef] [negative].</li>
+    <li>r_logentry->{INITIATOR_gender ? هدد : هددت} [INITIATOR_nameDef] [RECIPIENT_nameDef] بـ[threat] إذا [refused] [RECIPIENT_pronoun].</li>
+    <li>r_logentry->{INITIATOR_gender ? أبلغ : أبلغت} [INITIATOR_nameDef] [RECIPIENT_nameDef] أن [RECIPIENT_pronoun] [disillusionment].</li>
+    <li>r_logentry->{INITIATOR_gender ? طلب : طلبت} [INITIATOR_nameDef] من [RECIPIENT_nameDef] أن [givein] للمستعمرة.</li>
+    <li>negative->{RECIPIENT_gender ? لا مستقبل له : لا مستقبل لها}</li>
     <li>negative->لا سبيل للهرب</li>
-    <li>negative->لا مستقبل له خارج المستعمرة</li>
-    <li>negative->لا يملك وسيلة للهرب</li>
-    <li>negative->يجب أن يخضع فوراً</li>
-    <li>negative->يجب أن ينسى طموحاتـ[RECIPIENT_possessive]</li>
-    <li>negative->يجب أن يخضع للمستعمرة</li>
+    <li>negative->{RECIPIENT_gender ? لا مستقبل له : لا مستقبل لها} خارج المستعمرة</li>
+    <li>negative->{RECIPIENT_gender ? لا يملك : لا تملك} وسيلة للهرب</li>
+    <li>negative->يجب أن {RECIPIENT_gender ? يخضع : تخضع} فوراً</li>
+    <li>negative->يجب أن {RECIPIENT_gender ? ينسى : تنسى} طموحاتـ[RECIPIENT_possessive]</li>
+    <li>negative->يجب أن {RECIPIENT_gender ? يخضع : تخضع} للمستعمرة</li>
     <li>threat->التعذيب</li>
     <li>threat->العقاب</li>
     <li>threat->التشويه</li>
@@ -87,22 +87,22 @@
     <li>threat->أكل لحوم البشر</li>
     <li>threat->حصاد الأعضاء</li>
     <li>threat->الحبس الطويل</li>
-    <li>refused->حاول الهرب</li>
-    <li>refused->أهان المستعمرة</li>
-    <li>refused->لم يعمل</li>
-    <li>refused->رفض أمراً</li>
-    <li>refused->قاوم الاستسلام</li>
-    <li>refused->رفض الإطاعة</li>
-    <li>refused->تصرّف بوقاحة</li>
-    <li>disillusionment->يجب أن يتقبل وضعـ[RECIPIENT_possessive]</li>
-    <li>disillusionment->لا أمل له بمستقبل آخر</li>
-    <li>disillusionment->من مصلحته أن يستسلم</li>
-    <li>disillusionment->لن ينجو بمفرد[RECIPIENT_possessive]</li>
-    <li>disillusionment->لا خيار له سوى الاستسلام</li>
-    <li>givein->يستسلم</li>
-    <li>givein->يسلم نفسـ[RECIPIENT_objective]</li>
-    <li>givein->يستسلم بنفسـ[RECIPIENT_objective]</li>
-    <li>givein->يُخضع نفسـ[RECIPIENT_objective]</li>
+    <li>refused->{RECIPIENT_gender ? حاول : حاولت} الهرب</li>
+    <li>refused->{RECIPIENT_gender ? أهان : أهانت} المستعمرة</li>
+    <li>refused->{RECIPIENT_gender ? لم يعمل : لم تعمل}</li>
+    <li>refused->{RECIPIENT_gender ? رفض : رفضت} أمراً</li>
+    <li>refused->{RECIPIENT_gender ? قاوم : قاومت} الاستسلام</li>
+    <li>refused->{RECIPIENT_gender ? رفض : رفضت} الإطاعة</li>
+    <li>refused->{RECIPIENT_gender ? تصرّف : تصرّفت} بوقاحة</li>
+    <li>disillusionment->يجب أن {RECIPIENT_gender ? يتقبل : تتقبل} وضعـ[RECIPIENT_possessive]</li>
+    <li>disillusionment->{RECIPIENT_gender ? لا أمل له : لا أمل لها} بمستقبل آخر</li>
+    <li>disillusionment->{RECIPIENT_gender ? من مصلحته أن يستسلم : من مصلحتها أن تستسلم}</li>
+    <li>disillusionment->{RECIPIENT_gender ? لن ينجو : لن تنجو} بمفرد[RECIPIENT_possessive]</li>
+    <li>disillusionment->{RECIPIENT_gender ? لا خيار له : لا خيار لها} سوى الاستسلام</li>
+    <li>givein->{RECIPIENT_gender ? يستسلم : تستسلم}</li>
+    <li>givein->{RECIPIENT_gender ? يسلم : تسلم} نفسـ[RECIPIENT_objective]</li>
+    <li>givein->{RECIPIENT_gender ? يستسلم : تستسلم} بنفسـ[RECIPIENT_objective]</li>
+    <li>givein->{RECIPIENT_gender ? يُخضع : تُخضع} نفسـ[RECIPIENT_objective]</li>
  </ReduceWill.logRulesInitiator.rulesStrings>
   
 </LanguageData>

@@ -5,7 +5,7 @@
     <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. Apparently, [siteFaction_pawnsPlural] based in a nearby camp have been raiding their caravans. The camp is controlled by [siteFaction_name].\n\n[asker_nameDef] is asking us to destroy the camp, which means eliminating all enemies and turrets. [asker_label] says that [sitePart0_description].</li>
   -->
   <OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>
-    <li>questDescription->أرسل [asker_nameFull]، [asker_faction_leaderTitle] من [asker_faction_name]، رسالة إلينا. يبدو أن [siteFaction_pawnsPlural] المتمركزين في مخيم قريب كانوا يغيرون على قوافلهم. يسيطر [siteFaction_name] على المخيم.\n\nيطلب منا [asker_nameDef] تدمير المخيم، مما يعني القضاء على جميع الأعداء والأبراج. يقول [asker_label] إن [sitePart0_description].</li>
+    <li>questDescription->{asker_gender ? أرسل : أرسلت} [asker_nameFull]، [asker_faction_leaderTitle] من [asker_faction_name]، رسالة إلينا. يبدو أن [siteFaction_pawnsPlural] المتمركزين في مخيم قريب كانوا يغيرون على قوافلهم. يسيطر [siteFaction_name] على المخيم.\n\n{asker_gender ? يطلب : تطلب} منا [asker_nameDef] تدمير المخيم، مما يعني القضاء على جميع الأعداء والأبراج. {asker_gender ? يقول : تقول} [asker_label] إن [sitePart0_description].</li>
  </OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->The [bandit] [camp]</li>

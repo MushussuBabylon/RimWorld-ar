@@ -13,29 +13,29 @@
   <!-- EN: horrific aging -->
   <AgeReversalDemanded.stages.horrific_aging.label>شيخوخة مروعة</AgeReversalDemanded.stages.horrific_aging.label>
   <!-- EN: I am trapped in a decaying prison of flesh! I need to get an age reversal in a biosculpter pod. -->
-  <AgeReversalDemanded.stages.horrific_aging.description>أنا محاصر في سجن متعفن من اللحم! أحتاج إلى عكس العمر في كبسولة النحت الحيوي.</AgeReversalDemanded.stages.horrific_aging.description>
+  <AgeReversalDemanded.stages.horrific_aging.description>أنا {PAWN_gender ? محاصر : محاصرة} في سجن متعفن من اللحم! أحتاج إلى عكس العمر في كبسولة النحت الحيوي.</AgeReversalDemanded.stages.horrific_aging.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: received age reversal -->
-  <AgeReversalReceived.stages.received_age_reversal.label>تلقى عكس العمر</AgeReversalReceived.stages.received_age_reversal.label>
+  <AgeReversalReceived.stages.received_age_reversal.label>{PAWN_gender ? تلقى : تلقت} عكس العمر</AgeReversalReceived.stages.received_age_reversal.label>
   <!-- EN: Aging and death have no hold on me. I am forever, as an enhanced human ought to be. -->
   <AgeReversalReceived.stages.received_age_reversal.description>الشيخوخة والموت لا سلطة لهما علي. أنا أبدي، كما ينبغي للإنسان المعزز.</AgeReversalReceived.stages.received_age_reversal.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: used biosculpter pod -->
-  <BioSculpterDespised.stages.used_biosculpter_pod.label>استخدم كبسولة النحت الحيوي</BioSculpterDespised.stages.used_biosculpter_pod.label>
+  <BioSculpterDespised.stages.used_biosculpter_pod.label>{PAWN_gender ? استخدم : استخدمت} كبسولة النحت الحيوي</BioSculpterDespised.stages.used_biosculpter_pod.label>
   <!-- EN: My body was despoiled by the use of a biosculpter pod. -->
   <BioSculpterDespised.stages.used_biosculpter_pod.description>دُنِّس جسمي باستخدام كبسولة النحت الحيوي.</BioSculpterDespised.stages.used_biosculpter_pod.description>
   
   <!-- Thought_Situational, ThoughtWorker_NeedNeuralSupercharge. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: want neural supercharge -->
-  <NeedNeuralSupercharge.stages.want_neural_supercharge.label>يريد شحناً عصبياً فائقاً</NeedNeuralSupercharge.stages.want_neural_supercharge.label>
+  <NeedNeuralSupercharge.stages.want_neural_supercharge.label>أريد شحناً عصبياً فائقاً</NeedNeuralSupercharge.stages.want_neural_supercharge.label>
   <!-- EN: Without a neural supercharge, I'm running below my true capacity. It's depressing. -->
   <NeedNeuralSupercharge.stages.want_neural_supercharge.description>بدون شحن عصبي فائق، أعمل بأقل من طاقتي الحقيقية. إنه محبط.</NeedNeuralSupercharge.stages.want_neural_supercharge.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
   <!-- EN: used sleep accelerator -->
-  <SleptUsingSleepAccelerator.stages.used_sleep_accelerator.label>استخدم مسرّع النوم</SleptUsingSleepAccelerator.stages.used_sleep_accelerator.label>
+  <SleptUsingSleepAccelerator.stages.used_sleep_accelerator.label>{PAWN_gender ? استخدم : استخدمت} مسرّع النوم</SleptUsingSleepAccelerator.stages.used_sleep_accelerator.label>
   <!-- EN: I slept with a sleep accelerator. It's helping me attain my true potential, as one should. -->
   <SleptUsingSleepAccelerator.stages.used_sleep_accelerator.description>نمت باستخدام مسرّع النوم. إنه يساعدني على بلوغ قدراتي الحقيقية، كما ينبغي.</SleptUsingSleepAccelerator.stages.used_sleep_accelerator.description>
   

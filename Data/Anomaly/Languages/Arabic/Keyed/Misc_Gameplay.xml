@@ -40,7 +40,7 @@
   <!-- EN: {PAWN_nameDef} hypnotized -->
   <LetterLabelPawnHypnotized>تم تنويم {PAWN_nameDef}</LetterLabelPawnHypnotized>
   <!-- EN: {PAWN_nameDef} has been hypnotized by a revenant and is now rambling incoherently about nightmarish images and ideas.\n\nKilling the revenant will end the hypnosis.\n\nThe revenant uses psychic powers to twist the perceptions of those around it, making itself invisible. However, it can still be hunted by following the black smears that it leaves. The revenant will be revealed if hit by explosive weapons, firefoam, EMPs, fire, or disruptor flares.\n\nIf not killed, the revenant will continue to hypnotize new victims. -->
-  <LetterPawnHypnotized>تعرض {PAWN_nameDef} للتنويم على يد عائد من الموت، ويهذي الآن بصور وأفكار كابوسية.\n\nقتل العائد من الموت ينهي التنويم.\n\nيستخدم العائد من الموت قوى نفسية لتشويه إدراك من حوله فيصبح خفياً. لكن يمكن تعقبه باتباع اللطخات السوداء التي يخلفها. وينكشف العائد من الموت إذا أصيب بأسلحة متفجرة، أو رغوة إطفاء، أو نبضات كهرومغناطيسية، أو نار، أو مشاعل التشويش.\n\nوإن لم يُقتل، فسيواصل تنويم ضحايا جدد.</LetterPawnHypnotized>
+  <LetterPawnHypnotized>{PAWN_gender ? تعرض : تعرضت} {PAWN_nameDef} للتنويم على يد عائد من الموت، {PAWN_gender ? ويهذي : وتهذي} الآن بصور وأفكار كابوسية.\n\nقتل العائد من الموت ينهي التنويم.\n\nيستخدم العائد من الموت قوى نفسية لتشويه إدراك من حوله فيصبح خفياً. لكن يمكن تعقبه باتباع اللطخات السوداء التي يخلفها. وينكشف العائد من الموت إذا أصيب بأسلحة متفجرة، أو رغوة إطفاء، أو نبضات كهرومغناطيسية، أو نار، أو مشاعل التشويش.\n\nوإن لم يُقتل، فسيواصل تنويم ضحايا جدد.</LetterPawnHypnotized>
   <!-- EN: Revenant flesh chunk -->
   <LetterRevenantFleshChunkLabel>كتلة لحم من العائد من الموت</LetterRevenantFleshChunkLabel>
   <!-- EN: The wounded revenant left behind a piece of itself. You can analyze this flesh chunk to learn how to track the revenant. -->
@@ -48,7 +48,7 @@
   <!-- EN: Revenant seen -->
   <LetterRevenantSeenLabel>شوهد العائد من الموت</LetterRevenantSeenLabel>
   <!-- EN: {PAWN_nameDef} has seen a hiding revenant! -->
-  <LetterRevenantSeen>رأى {PAWN_nameDef} عائداً من الموت مختبئاً!</LetterRevenantSeen>
+  <LetterRevenantSeen>{PAWN_gender ? رأى : رأت} {PAWN_nameDef} عائداً من الموت مختبئاً!</LetterRevenantSeen>
   <!-- EN: In trance. -->
   <InTrance>في غيبوبة.</InTrance>
   <!-- EN: Revenant emergence -->
@@ -100,7 +100,7 @@
   <!-- EN: Squirming sounds -->
   <LetterLabelDreadmeldWarning>أصوات تلوٍّ</LetterLabelDreadmeldWarning>
   <!-- EN: As {PAWN_nameDef} draws near the fleshmass here, {PAWN_pronoun} senses a heavy writhing and throbbing from under its warm surface. Some huge living entity is hidden behind the wall of flesh. -->
-  <LetterDreadmeldWarning>بينما يقترب {PAWN_nameDef} من الكتلة اللحمية هنا، يستشعر {PAWN_pronoun} تلوياً وخفقاناً ثقيلين تحت سطحها الدافئ. كيان حي ضخم يختبئ خلف جدار اللحم.</LetterDreadmeldWarning> 
+  <LetterDreadmeldWarning>بينما {PAWN_gender ? يقترب : تقترب} {PAWN_nameDef} من الكتلة اللحمية هنا، {PAWN_gender ? يستشعر : تستشعر} {PAWN_pronoun} تلوياً وخفقاناً ثقيلين تحت سطحها الدافئ. كيان حي ضخم يختبئ خلف جدار اللحم.</LetterDreadmeldWarning> 
   <!-- EN: Undercave unstable -->
   <LetterLabelUndercaveCollapsing>الكهف السفلي غير مستقر</LetterLabelUndercaveCollapsing> 
   <!-- EN: The dreadmeld's death has shocked the fleshmass and caused the cave system to destabilize. The fleshmass that supported the cavern is already beginning to deteriorate. Within half a day, the entire cavern will collapse.\n\nGet out of the undercave before it's too late! -->
@@ -138,65 +138,65 @@
   <!-- EN: Obelisk mutation -->
   <ObeliskTentacleLetterLabel>طفرة المسلة</ObeliskTentacleLetterLabel>
   <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} arm tingling. Moments later, {PAWN_possessive} skin split open as a fleshy growth erupted from {PAWN_possessive} body. {PAWN_possessive} arm has been replaced by a squirming tentacle!\n\n{PAWN_nameDef} lost some blood, but seems otherwise unharmed. -->
-  <ObeliskTentacleLetter>أثناء التفاعل مع المسلة، شعر {PAWN_nameDef} بوخز في ذراعـ{PAWN_possessive}. وبعد لحظات، انشق جلد{PAWN_possessive} وبرز نمو لحمي من جسمـ{PAWN_possessive}. وقد استُبدلت ذراعـ{PAWN_possessive} بمجس متلوٍ!\n\nفقد {PAWN_nameDef} بعض الدم لكنه يبدو بخير من دون أضرار أخرى.</ObeliskTentacleLetter>
+  <ObeliskTentacleLetter>أثناء التفاعل مع المسلة، {PAWN_gender ? شعر : شعرت} {PAWN_nameDef} بوخز في ذراعـ{PAWN_possessive}. وبعد لحظات، انشق جلد{PAWN_possessive} وبرز نمو لحمي من جسمـ{PAWN_possessive}. وقد استُبدلت ذراعـ{PAWN_possessive} بمجس متلوٍ!\n\n{PAWN_gender ? فقد : فقدت} {PAWN_nameDef} بعض الدم {PAWN_gender ? لكنه : لكنها} {PAWN_gender ? يبدو : تبدو} بخير من دون أضرار أخرى.</ObeliskTentacleLetter>
 
   <!-- EN: Obelisk mutation -->
   <ObeliskFleshWhipLetterLabel>طفرة المسلة</ObeliskFleshWhipLetterLabel>
   <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} arm tingling. Moments later, {PAWN_possessive} skin split open violently as a growth burst from {PAWN_possessive} body. {PAWN_possessive} arm has been replaced by a tentacle tipped with a bony blade!\n\n{PAWN_nameDef} lost some blood, but seems otherwise unharmed by this disturbing event. The tentacle is hideous, but it will make an excellent melee weapon. -->
-  <ObeliskFleshWhipLetter>أثناء التفاعل مع المسلة، شعر {PAWN_nameDef} بوخز في ذراعـ{PAWN_possessive}. وبعد لحظات، انشق جلد{PAWN_possessive} بعنف وانفجر نمو من جسمـ{PAWN_possessive}. وقد استُبدلت ذراعـ{PAWN_possessive} بمجس ينتهي بشفرة عظمية!\n\nفقد {PAWN_nameDef} بعض الدم لكنه يبدو بخير رغم هذا الحدث المزعج. المجس بشع، لكنه سيكون سلاحاً ممتازاً للقتال القريب.</ObeliskFleshWhipLetter>
+  <ObeliskFleshWhipLetter>أثناء التفاعل مع المسلة، {PAWN_gender ? شعر : شعرت} {PAWN_nameDef} بوخز في ذراعـ{PAWN_possessive}. وبعد لحظات، انشق جلد{PAWN_possessive} بعنف وانفجر نمو من جسمـ{PAWN_possessive}. وقد استُبدلت ذراعـ{PAWN_possessive} بمجس ينتهي بشفرة عظمية!\n\n{PAWN_gender ? فقد : فقدت} {PAWN_nameDef} بعض الدم {PAWN_gender ? لكنه : لكنها} {PAWN_gender ? يبدو : تبدو} بخير رغم هذا الحدث المزعج. المجس بشع، لكنه سيكون سلاحاً ممتازاً للقتال القريب.</ObeliskFleshWhipLetter>
 
   <!-- EN: Obelisk interaction -->
   <MutatorObeliskFailedArmLetterLabel>تفاعل مع المسلة</MutatorObeliskFailedArmLetterLabel>
   <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} arm tingling for a few moments. The feeling passed.\n\nThe obelisk tried to mutate {PAWN_nameDef} but failed. -->
-  <MutatorObeliskFailedArmLetter>أثناء التفاعل مع المسلة، شعر {PAWN_nameDef} بوخز في ذراعـ{PAWN_possessive} للحظات. ثم زال الشعور.\n\nحاولت المسلة إحداث طفرة في {PAWN_nameDef} لكنها فشلت.</MutatorObeliskFailedArmLetter>
+  <MutatorObeliskFailedArmLetter>أثناء التفاعل مع المسلة، {PAWN_gender ? شعر : شعرت} {PAWN_nameDef} بوخز في ذراعـ{PAWN_possessive} للحظات. ثم زال الشعور.\n\nحاولت المسلة إحداث طفرة في {PAWN_nameDef} لكنها فشلت.</MutatorObeliskFailedArmLetter>
 
   <!-- EN: Obelisk mutation -->
   <ObeliskFleshmassStomachLetterLabel>طفرة المسلة</ObeliskFleshmassStomachLetterLabel>
   <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt a sudden sharp pain in {PAWN_possessive} stomach, as {PAWN_possessive} tissue began to roil and mutate. {PAWN_possessive} stomach has mutated into a mass of semi-sentient flesh. The harsh acids it produces are painful but prevent food poisoning. -->
-  <ObeliskFleshmassStomachLetter>أثناء التفاعل مع المسلة، شعر {PAWN_nameDef} بألم حاد مفاجئ في معدتـ{PAWN_possessive}، وبدأ نسيجـ{PAWN_possessive} يتماوج ويتحول. فقد تحولت معدتـ{PAWN_possessive} إلى كتلة من اللحم شبه الواعي. تنتج هذه الكتلة أحماضاً قاسية مؤلمة لكنها تمنع التسمم الغذائي.</ObeliskFleshmassStomachLetter>
+  <ObeliskFleshmassStomachLetter>أثناء التفاعل مع المسلة، {PAWN_gender ? شعر : شعرت} {PAWN_nameDef} بألم حاد مفاجئ في معدتـ{PAWN_possessive}، وبدأ نسيجـ{PAWN_possessive} يتماوج ويتحول. فقد تحولت معدتـ{PAWN_possessive} إلى كتلة من اللحم شبه الواعي. تنتج هذه الكتلة أحماضاً قاسية مؤلمة لكنها تمنع التسمم الغذائي.</ObeliskFleshmassStomachLetter>
 
   <!-- EN: Obelisk interaction -->
   <MutatorObeliskFailedStomachLetterLabel>تفاعل مع المسلة</MutatorObeliskFailedStomachLetterLabel>
   <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} stomach aching for a few moments. The feeling passed.\n\nThe obelisk tried to mutate {PAWN_nameDef} but failed. -->
-  <MutatorObeliskFailedStomachLetter>أثناء التفاعل مع المسلة، شعر {PAWN_nameDef} بألم في معدتـ{PAWN_possessive} للحظات. ثم زال الشعور.\n\nحاولت المسلة إحداث طفرة في {PAWN_nameDef} لكنها فشلت.</MutatorObeliskFailedStomachLetter>
+  <MutatorObeliskFailedStomachLetter>أثناء التفاعل مع المسلة، {PAWN_gender ? شعر : شعرت} {PAWN_nameDef} بألم في معدتـ{PAWN_possessive} للحظات. ثم زال الشعور.\n\nحاولت المسلة إحداث طفرة في {PAWN_nameDef} لكنها فشلت.</MutatorObeliskFailedStomachLetter>
 
   <!-- EN: Obelisk mutation -->
   <ObeliskFleshmassLungLetterLabel>طفرة المسلة</ObeliskFleshmassLungLetterLabel>
   <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt a sudden sharp pain in {PAWN_possessive} chest, as {PAWN_possessive} lung began to twist and swell. {PAWN_possessive} lung has mutated into a painful mass of semi-sentient flesh. The tissue is constantly regrowing and replacing itself, making it immune to effects like lung rot and asthma. -->
-  <ObeliskFleshmassLungLetter>أثناء التفاعل مع المسلة، شعر {PAWN_nameDef} بألم حاد مفاجئ في صدر{PAWN_possessive}، وبدأت رئتـ{PAWN_possessive} تلتوي وتنتفخ. فقد تحولت رئتـ{PAWN_possessive} إلى كتلة مؤلمة من اللحم شبه الواعي. ينمو هذا النسيج ويستبدل نفسه باستمرار، مما يجعله محصناً ضد تأثيرات مثل تعفن الرئة والربو.</ObeliskFleshmassLungLetter>
+  <ObeliskFleshmassLungLetter>أثناء التفاعل مع المسلة، {PAWN_gender ? شعر : شعرت} {PAWN_nameDef} بألم حاد مفاجئ في صدر{PAWN_possessive}، وبدأت رئتـ{PAWN_possessive} تلتوي وتنتفخ. فقد تحولت رئتـ{PAWN_possessive} إلى كتلة مؤلمة من اللحم شبه الواعي. ينمو هذا النسيج ويستبدل نفسه باستمرار، مما يجعله محصناً ضد تأثيرات مثل تعفن الرئة والربو.</ObeliskFleshmassLungLetter>
 
   <!-- EN: Obelisk interaction -->
   <MutatorObeliskFailedLungLetterLabel>تفاعل مع المسلة</MutatorObeliskFailedLungLetterLabel>
   <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} chest ache for a few moments. The feeling passed.\n\nThe obelisk tried to mutate {PAWN_nameDef} but failed. -->
-  <MutatorObeliskFailedLungLetter>أثناء التفاعل مع المسلة، شعر {PAWN_nameDef} بألم في صدر{PAWN_possessive} للحظات. ثم زال الشعور.\n\nحاولت المسلة إحداث طفرة في {PAWN_nameDef} لكنها فشلت.</MutatorObeliskFailedLungLetter>
+  <MutatorObeliskFailedLungLetter>أثناء التفاعل مع المسلة، {PAWN_gender ? شعر : شعرت} {PAWN_nameDef} بألم في صدر{PAWN_possessive} للحظات. ثم زال الشعور.\n\nحاولت المسلة إحداث طفرة في {PAWN_nameDef} لكنها فشلت.</MutatorObeliskFailedLungLetter>
 
   <!-- EN: Obelisk mutation -->
   <ObeliskAnimalMutationLetterLabel>طفرة المسلة</ObeliskAnimalMutationLetterLabel>
   <!-- EN: While interacting with the obelisk, {PAWN_nameDef} observed a sudden spike in energy. The obelisk has violently warped the flesh of {ANIMAL}, turning it into a hideous fleshbeast. -->
-  <ObeliskAnimalMutationLetter>أثناء التفاعل مع المسلة، لاحظ {PAWN_nameDef} ارتفاعاً مفاجئاً في الطاقة. لقد شوّهت المسلة جسد {ANIMAL} بعنف وحولته إلى وحش لحم بشع.</ObeliskAnimalMutationLetter>
+  <ObeliskAnimalMutationLetter>أثناء التفاعل مع المسلة، {PAWN_gender ? لاحظ : لاحظت} {PAWN_nameDef} ارتفاعاً مفاجئاً في الطاقة. لقد شوّهت المسلة جسد {ANIMAL} بعنف وحولته إلى وحش لحم بشع.</ObeliskAnimalMutationLetter>
 
   <!-- EN: Obelisk mutation -->
   <ObeliskTreeMutationLetterLabel>طفرة المسلة</ObeliskTreeMutationLetterLabel>
   <!-- EN: While interacting with the obelisk, {PAWN_nameDef} observed a sudden pulse of energy. The obelisk has twisted a nearby tree into a harbinger tree. These monstrous trees are capable of feeding on nearby corpses and raw meat. -->
-  <ObeliskTreeMutationLetter>أثناء التفاعل مع المسلة، لاحظ {PAWN_nameDef} نبضة طاقة مفاجئة. لقد حولت المسلة شجرة قريبة إلى شجرة نذير. تتغذى هذه الأشجار الوحشية على الجثث واللحم النيء القريبين.</ObeliskTreeMutationLetter>
+  <ObeliskTreeMutationLetter>أثناء التفاعل مع المسلة، {PAWN_gender ? لاحظ : لاحظت} {PAWN_nameDef} نبضة طاقة مفاجئة. لقد حولت المسلة شجرة قريبة إلى شجرة نذير. تتغذى هذه الأشجار الوحشية على الجثث واللحم النيء القريبين.</ObeliskTreeMutationLetter>
 
   <!-- EN: Obelisk duplicate -->
   <ObeliskDuplicationLetterLabel>استنساخ المسلة</ObeliskDuplicationLetterLabel>
   <!-- EN: While {PAWN_nameDef} interacted with the obelisk, it pulsed with energy and generated a flash of light. {PAWN_nameDef} found {PAWN_objective}self face to face with a copy of {PAWN_objective}self! The duplicate claims to be the real {PAWN_nameDef} and has joined your colony. -->
-  <ObeliskDuplicationLetter>بينما تفاعل {PAWN_nameDef} مع المسلة، نبضت بالطاقة وأصدرت وميضاً. وجد {PAWN_nameDef} نفسـ{PAWN_objective} وجهاً لوجه مع نسخة من نفسـ{PAWN_objective}! تدعي النسخة أنها {PAWN_nameDef} الحقيقي وانضمت للمستعمرة.</ObeliskDuplicationLetter>
+  <ObeliskDuplicationLetter>بينما {PAWN_gender ? تفاعل : تفاعلت} {PAWN_nameDef} مع المسلة، نبضت بالطاقة وأصدرت وميضاً. {PAWN_gender ? وجد : وجدت} {PAWN_nameDef} نفسـ{PAWN_objective} وجهاً لوجه مع نسخة من نفسـ{PAWN_objective}! تدعي النسخة أنها {PAWN_nameDef} {PAWN_gender ? الحقيقي : الحقيقية} وانضمت للمستعمرة.</ObeliskDuplicationLetter>
 
   <!-- EN: Obelisk failure -->
   <ObeliskDuplicationFailedLetterLabel>فشل المسلة</ObeliskDuplicationFailedLetterLabel>
   <!-- EN: {PAWN_nameDef} attempted to trigger the obelisk but nothing occurred. Something about {PAWN_nameDef} is preventing the obelisk from duplicating {PAWN_objective}. -->
-  <ObeliskDuplicationFailedLetter>حاول {PAWN_nameDef} تفعيل المسلة لكن شيئاً لم يحدث. ثمة شيء في {PAWN_nameDef} يمنع المسلة من استنساخـ{PAWN_objective}.</ObeliskDuplicationFailedLetter>
+  <ObeliskDuplicationFailedLetter>{PAWN_gender ? حاول : حاولت} {PAWN_nameDef} تفعيل المسلة لكن شيئاً لم يحدث. ثمة شيء في {PAWN_nameDef} يمنع المسلة من استنساخـ{PAWN_objective}.</ObeliskDuplicationFailedLetter>
   
   <!-- EN: {PAWN_nameDef} has successfully triggered obelisk duplication. -->
-  <ObeliskDuplicationSuccessMessage>نجح {PAWN_nameDef} في تفعيل استنساخ المسلة.</ObeliskDuplicationSuccessMessage>
+  <ObeliskDuplicationSuccessMessage>{PAWN_gender ? نجح : نجحت} {PAWN_nameDef} في تفعيل استنساخ المسلة.</ObeliskDuplicationSuccessMessage>
 
   <!-- EN: Hostile obelisk duplicate -->
   <ObeliskHostileDuplicateLetterLabel>نسخة المسلة المعادية</ObeliskHostileDuplicateLetterLabel>
   <!-- EN: While {PAWN_nameDef} interacted with the obelisk, it pulsed with energy and generated a flash of light. {PAWN_nameDef} found {PAWN_objective}self face to face with a copy of {PAWN_objective}self. The duplicate is approaching {PAWN_nameDef} with murderous intent! -->
-  <ObeliskHostileDuplicateLetter>بينما تفاعل {PAWN_nameDef} مع المسلة، نبضت بالطاقة وأصدرت وميضاً. وجد {PAWN_nameDef} نفسـ{PAWN_objective} وجهاً لوجه مع نسخة من نفسـ{PAWN_objective}. وتقترب النسخة من {PAWN_nameDef} بنية القتل!</ObeliskHostileDuplicateLetter>
+  <ObeliskHostileDuplicateLetter>بينما {PAWN_gender ? تفاعل : تفاعلت} {PAWN_nameDef} مع المسلة، نبضت بالطاقة وأصدرت وميضاً. {PAWN_gender ? وجد : وجدت} {PAWN_nameDef} نفسـ{PAWN_objective} وجهاً لوجه مع نسخة من نفسـ{PAWN_objective}. وتقترب النسخة من {PAWN_nameDef} بنية القتل!</ObeliskHostileDuplicateLetter>
 
   <!-- EN: Obelisk activation -->
   <DuplicatorObeliskLetterLabel>تفعيل المسلة</DuplicatorObeliskLetterLabel>
@@ -209,17 +209,17 @@
   <ObeliskAbductorLetter>تطقطق المسلة المشوهة بالطاقة وهي تلوي الفضاء من حولها. بدأت كل أنواع المخلوقات بالاختفاء وستتلاشى بالكامل قريباً.\n\nكن حذراً: طاقة غير مستقرة تسري في المسلة وقد تنفجر في أي لحظة.</ObeliskAbductorLetter>
   
   <!-- EN: {PAWN_nameDef} is disappearing -->
-  <ObeliskAbductedDisappearingLetterLabel>{PAWN_nameDef} يختفي</ObeliskAbductedDisappearingLetterLabel>
+  <ObeliskAbductedDisappearingLetterLabel>{PAWN_nameDef} {PAWN_gender ? يختفي : تختفي}</ObeliskAbductedDisappearingLetterLabel>
   <!-- EN: {PAWN_nameDef} noticed activity in the warped obelisk. Some mysterious internal mechanism has come to life, causing {PAWN_nameDef} to begin to disappear. {PAWN_pronoun} will soon vanish entirely. -->
-  <ObeliskAbductedDisappearingLetter>لاحظ {PAWN_nameDef} نشاطاً في المسلة المشوهة. آلية داخلية غامضة عادت للحياة، وجعلت {PAWN_nameDef} يبدأ بالتلاشي. وسيختفي {PAWN_pronoun} بالكامل قريباً.</ObeliskAbductedDisappearingLetter>
+  <ObeliskAbductedDisappearingLetter>{PAWN_gender ? لاحظ : لاحظت} {PAWN_nameDef} نشاطاً في المسلة المشوهة. آلية داخلية غامضة عادت للحياة، وجعلت {PAWN_nameDef} {PAWN_gender ? يبدأ : تبدأ} بالتلاشي. {PAWN_gender ? وسيختفي : وستختفي} {PAWN_pronoun} بالكامل قريباً.</ObeliskAbductedDisappearingLetter>
   
   <!-- EN: {PAWN_nameDef} reappeared -->
-  <ObeliskAbductedLetterLabel>عاد {PAWN_nameDef} للظهور</ObeliskAbductedLetterLabel>
+  <ObeliskAbductedLetterLabel>{PAWN_gender ? عاد : عادت} {PAWN_nameDef} للظهور</ObeliskAbductedLetterLabel>
   <!-- EN: {PAWN_nameDef} has been teleported to a strange room. The walls are an unidentifiable gray material and the air is dead still. {PAWN_pronoun} doesn't know where {PAWN_pronoun} is - or how to get home.\n\nA nearby door is jammed but looks like it can be forced open with some effort. Right-click jammed doors to open them.\n\nBy studying the obelisk, other colonists may be able to understand what happened to {PAWN_nameDef} and find a way to help {PAWN_objective}. Alternatively, attacking the obelisk may provoke it to abduct more colonists. -->
-  <ObeliskAbductedLetter>نُقل {PAWN_nameDef} إلى غرفة غريبة. جدرانها من مادة رمادية مجهولة والهواء ساكن تماماً. {PAWN_pronoun} لا يعرف أين {PAWN_pronoun} - ولا كيف يعود إلى الديار.\n\nثمة باب قريب عالق لكن يبدو أنه يمكن فتحه بالقوة ببعض الجهد. انقر بزر الماوس الأيمن على الأبواب العالقة لفتحها.\n\nبدراسة المسلة، قد يتمكن المستعمرون الآخرون من فهم ما حدث لـ{PAWN_nameDef} وإيجاد طريقة لمساعدتـ{PAWN_objective}. وبدلاً من ذلك، قد يدفع الهجوم على المسلة إلى اختطاف المزيد من المستعمرين.</ObeliskAbductedLetter>
+  <ObeliskAbductedLetter>{PAWN_gender ? نُقل : نُقلت} {PAWN_nameDef} إلى غرفة غريبة. جدرانها من مادة رمادية مجهولة والهواء ساكن تماماً. {PAWN_pronoun} لا {PAWN_gender ? يعرف : تعرف} أين {PAWN_pronoun} - ولا كيف {PAWN_gender ? يعود : تعود} إلى الديار.\n\nثمة باب قريب عالق لكن يبدو أنه يمكن فتحه بالقوة ببعض الجهد. انقر بزر الماوس الأيمن على الأبواب العالقة لفتحها.\n\nبدراسة المسلة، قد يتمكن المستعمرون الآخرون من فهم ما حدث لـ{PAWN_nameDef} وإيجاد طريقة لمساعدتـ{PAWN_objective}. وبدلاً من ذلك، قد يدفع الهجوم على المسلة إلى اختطاف المزيد من المستعمرين.</ObeliskAbductedLetter>
 
   <!-- EN: {PAWN_nameIndef} has mutated into a fleshbeast. -->
-  <MutatorObeliskMutated>تحول {PAWN_nameIndef} إلى وحش لحم.</MutatorObeliskMutated>
+  <MutatorObeliskMutated>{PAWN_gender ? تحول : تحولت} {PAWN_nameIndef} إلى وحش لحم.</MutatorObeliskMutated>
   <!-- EN: A fleshbeast has emerged from the ground. -->
   <MutatorObeliskSpawned>انبثق وحش لحم من الأرض.</MutatorObeliskSpawned>
 
@@ -254,7 +254,7 @@
   <HealthFactor>متضرر</HealthFactor>
 
   <!-- EN: {PAWN_labelShort} was sent. -->
-  <CommandSent>أُرسل {PAWN_labelShort}.</CommandSent>
+  <CommandSent>{PAWN_gender ? أُرسل : أُرسلت} {PAWN_labelShort}.</CommandSent>
   <!-- EN: Cannot activate entity -->
   <CannotActivateEntity>لا يمكن تفعيل الكيان</CannotActivateEntity>
   <!-- EN: Entity must be on platform -->
@@ -316,15 +316,15 @@
   <!-- EN: Implanter insectoid -->
   <InsectImplant>حشرة زارعة</InsectImplant>
   <!-- EN: Implanted during sleep by {SOURCE_nameDef} -->
-  <SleepImplant>زرعه {SOURCE_nameDef} أثناء النوم</SleepImplant>
+  <SleepImplant>{SOURCE_gender ? زرعه : زرعته} {SOURCE_nameDef} أثناء النوم</SleepImplant>
   <!-- EN: Implanted during surgery by {SOURCE_nameDef} -->
-  <SurgeryImplant>زرعه {SOURCE_nameDef} أثناء الجراحة</SurgeryImplant>
+  <SurgeryImplant>{SOURCE_gender ? زرعه : زرعته} {SOURCE_nameDef} أثناء الجراحة</SurgeryImplant>
   <!-- EN: Implanted through a meal cooked by {SOURCE_nameDef} -->
-  <FoodImplant>زُرع عبر وجبة أعدّها {SOURCE_nameDef}</FoodImplant>
+  <FoodImplant>زُرع عبر وجبة {SOURCE_gender ? أعدّها : أعدّتها} {SOURCE_nameDef}</FoodImplant>
   <!-- EN: Implanted during unnatural healing by {SOURCE_nameDef} -->
-  <UnnaturalHealingImplant>زرعه {SOURCE_nameDef} أثناء شفاء غير طبيعي</UnnaturalHealingImplant>
+  <UnnaturalHealingImplant>{SOURCE_gender ? زرعه : زرعته} {SOURCE_nameDef} أثناء شفاء غير طبيعي</UnnaturalHealingImplant>
   <!-- EN: Implanted when fed a meal by {SOURCE_nameDef} -->
-  <FeedingImplant>زُرع عندما أطعمه {SOURCE_nameDef} وجبة</FeedingImplant>
+  <FeedingImplant>زُرع عندما {SOURCE_gender ? أطعمه : أطعمته} {SOURCE_nameDef} وجبة</FeedingImplant>
 
   <!-- EN: Metalhorror emerging -->
   <MetalhorrorEmergingLabel>رعب المعدن ينبثق</MetalhorrorEmergingLabel>
@@ -339,13 +339,13 @@
   <MetalhorrorSurgicalInspectionDetails>كان هؤلاء الأطباء مصابين بمخلوقات رعب المعدن وتحت سيطرتها، لذا كذبوا بشأن نتائج الفحص الجراحي.</MetalhorrorSurgicalInspectionDetails>
   
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged because it was discovered by {PAWN_nameDef} during a social interaction. -->
-  <MetalhorrorReasonInteraction>انبثق رعب المعدن من {INFECTED_nameDef} لأن {PAWN_nameDef} اكتشفه خلال تفاعل اجتماعي.</MetalhorrorReasonInteraction>
+  <MetalhorrorReasonInteraction>انبثق رعب المعدن من {INFECTED_nameDef} لأن {PAWN_nameDef} {PAWN_gender ? اكتشفه : اكتشفته} خلال تفاعل اجتماعي.</MetalhorrorReasonInteraction>
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged because it was discovered by {PAWN_nameDef} during an interrogation. -->
-  <MetalhorrorReasonInterrogation>انبثق رعب المعدن من {INFECTED_nameDef} لأن {PAWN_nameDef} اكتشفه خلال استجواب.</MetalhorrorReasonInterrogation>
+  <MetalhorrorReasonInterrogation>انبثق رعب المعدن من {INFECTED_nameDef} لأن {PAWN_nameDef} {PAWN_gender ? اكتشفه : اكتشفته} خلال استجواب.</MetalhorrorReasonInterrogation>
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged because {INFECTED_nameDef} died. -->
-  <MetalhorrorReasonHostDied>انبثق رعب المعدن من {INFECTED_nameDef} لأن {INFECTED_nameDef} مات.</MetalhorrorReasonHostDied>
+  <MetalhorrorReasonHostDied>انبثق رعب المعدن من {INFECTED_nameDef} لأن {INFECTED_nameDef} {INFECTED_gender ? مات : ماتت}.</MetalhorrorReasonHostDied>
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged because it was detected by {PAWN_nameDef} during a surgical inspection. -->
-  <MetalhorrorReasonSurgeryInspected>انبثق رعب المعدن من {INFECTED_nameDef} لأن {PAWN_nameDef} اكتشفه خلال فحص جراحي.</MetalhorrorReasonSurgeryInspected>
+  <MetalhorrorReasonSurgeryInspected>انبثق رعب المعدن من {INFECTED_nameDef} لأن {PAWN_nameDef} {PAWN_gender ? اكتشفه : اكتشفته} خلال فحص جراحي.</MetalhorrorReasonSurgeryInspected>
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged for unknown reasons. -->
   <MetalhorrorReasonRandom>انبثق رعب المعدن من {INFECTED_nameDef} لأسباب مجهولة.</MetalhorrorReasonRandom>
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged upon sensing it was being taken away from the colony. -->
@@ -354,9 +354,9 @@
   <!-- EN: Metalhorror detected -->
   <MetalhorrorDetected>اكتُشف رعب المعدن</MetalhorrorDetected>
   <!-- EN: {PAWN_nameDef} noticed something wrong with {INFECTED_nameDef} while chatting. {INFECTED_nameDef} exhibited some combination of unnatural behavior, strange vocal sounds, or barely visible metallic worms in the eyes. {PAWN_nameDef} suspects that {INFECTED_nameDef} is infected with a metalhorror. -->
-  <InteractionDetectedDesc>لاحظ {PAWN_nameDef} شيئاً غير طبيعي في {INFECTED_nameDef} أثناء الحديث بينهما. فقد أظهر {INFECTED_nameDef} مزيجاً من السلوك غير الطبيعي والأصوات الغريبة والديدان المعدنية الظاهرة بالكاد في العينين. ويشتبه {PAWN_nameDef} في أن {INFECTED_nameDef} مصاب برعب المعدن.</InteractionDetectedDesc>
+  <InteractionDetectedDesc>{PAWN_gender ? لاحظ : لاحظت} {PAWN_nameDef} شيئاً غير طبيعي في {INFECTED_nameDef} أثناء الحديث بينهما. فقد {INFECTED_gender ? أظهر : أظهرت} {INFECTED_nameDef} مزيجاً من السلوك غير الطبيعي والأصوات الغريبة والديدان المعدنية الظاهرة بالكاد في العينين. {PAWN_gender ? ويشتبه : وتشتبه} {PAWN_nameDef} في أن {INFECTED_nameDef} {INFECTED_gender ? مصاب : مصابة} برعب المعدن.</InteractionDetectedDesc>
   <!-- EN: {PAWN_nameDef} has found something unusual while interrogating {INFECTED_nameDef}. {INFECTED_nameDef} exhibited some combination of unnatural behavior, strange vocal sounds, or barely visible metallic worms in the eyes. {PAWN_nameDef} suspects that {INFECTED_nameDef} is infected with a metalhorror. -->
-  <InterrogationDetectedDesc>وجد {PAWN_nameDef} شيئاً غير عادي أثناء استجواب {INFECTED_nameDef}. فقد أظهر {INFECTED_nameDef} مزيجاً من السلوك غير الطبيعي والأصوات الغريبة والديدان المعدنية الظاهرة بالكاد في العينين. ويشتبه {PAWN_nameDef} في أن {INFECTED_nameDef} مصاب برعب المعدن.</InterrogationDetectedDesc>
+  <InterrogationDetectedDesc>{PAWN_gender ? وجد : وجدت} {PAWN_nameDef} شيئاً غير عادي أثناء استجواب {INFECTED_nameDef}. فقد {INFECTED_gender ? أظهر : أظهرت} {INFECTED_nameDef} مزيجاً من السلوك غير الطبيعي والأصوات الغريبة والديدان المعدنية الظاهرة بالكاد في العينين. {PAWN_gender ? ويشتبه : وتشتبه} {PAWN_nameDef} في أن {INFECTED_nameDef} {INFECTED_gender ? مصاب : مصابة} برعب المعدن.</InterrogationDetectedDesc>
   
   <!-- EN: Metalhorrors are parasites that control the host and use them to infect others.\n\nMetalhorrors grow stronger inside the host as time passes. A metalhorror will cut its way out of the host's body if it knows it's been detected. The process is horrifying, but the host generally survives.\n\nThe only way to confirm a person is infected with a metalhorror is to study the metalhorror's fleshy leavings to identify its biosignature, then use the surgical inspection operation with a trusted doctor.\n\nOnce discovered, you can use the surgical inspection operation to cause a metalhorror to emerge from its host. Be prepared for a fight. -->
   <MetalhorrorNoticedDetailsAppended>مخلوقات رعب المعدن طفيليات تتحكم بمضيفها وتستخدمه لنقل العدوى إلى الآخرين.\n\nتزداد هذه الكائنات قوة داخل المضيف مع مرور الوقت. وإذا علم رعب المعدن أنه اكتُشف فسيشق طريقه خارجاً من جسم مضيفه. العملية مروعة، لكن المضيف ينجو في الغالب.\n\nالطريقة الوحيدة للتأكد من إصابة شخص برعب المعدن هي دراسة البقايا اللحمية التي يخلفها لتحديد بصمته الحيوية، ثم إجراء عملية الفحص الجراحي على يد طبيب موثوق.\n\nبعد اكتشافه، يمكنك استخدام عملية الفحص الجراحي لإجبار رعب المعدن على الخروج من مضيفه. استعد للقتال.</MetalhorrorNoticedDetailsAppended>
@@ -364,7 +364,7 @@
   <!-- EN: Gray flesh -->
   <LetterGrayFleshDiscoveredLabel>لحم رمادي</LetterGrayFleshDiscoveredLabel>
   <!-- EN: {PAWN_nameDef} has discovered a strip of fleshy tissue. It resembles human skin stained gray by tiny metallic particles. It must have sloughed off someone during flesh liquification.\n\nSomeone here may not be what they seem.\n\nThere are several ways to detect imposters:\n\n{METHODS}\n\nWarning: Some parasites can control the mind and even be transmitted to others. -->
-  <LetterGrayFleshDiscovered>اكتشف {PAWN_nameDef} شريطاً لحمياً يشبه جلداً بشرياً ملطخاً بالرمادي من جزيئات معدنية. لا بد أنه انسلخ من شخص أثناء تسييل اللحم.\n\nقد يكون أحدهم هنا ليس كما يبدو.\n\nهناك طرق لكشف المنتحلين:\n\n{METHODS}\n\nتحذير: بعض الطفيليات تتحكم بالعقل وتنتقل للآخرين.</LetterGrayFleshDiscovered>
+  <LetterGrayFleshDiscovered>{PAWN_gender ? اكتشف : اكتشفت} {PAWN_nameDef} شريطاً لحمياً يشبه جلداً بشرياً ملطخاً بالرمادي من جزيئات معدنية. لا بد أنه انسلخ من شخص أثناء تسييل اللحم.\n\nقد يكون أحدهم هنا ليس كما يبدو.\n\nهناك طرق لكشف المنتحلين:\n\n{METHODS}\n\nتحذير: بعض الطفيليات تتحكم بالعقل وتنتقل للآخرين.</LetterGrayFleshDiscovered>
   
   <!-- EN: The “interrogate” prisoner interaction mode is now unlocked. -->
   <LetterInterrogationUnlocked>فُتح وضع تفاعل "استجواب" للسجناء.</LetterInterrogationUnlocked>
@@ -391,9 +391,9 @@
   <!-- EN: Surgical inspection results -->
   <LetterSurgicallyInspectedLabel>نتائج الفحص الجراحي</LetterSurgicallyInspectedLabel>
   <!-- EN: {DOCTOR_nameDef} performed an extensive surgical inspection of {PATIENT_nameDef}. -->
-  <LetterSurgicallyInspectedHeader>أجرى {DOCTOR_nameDef} فحصاً جراحياً شاملاً لـ{PATIENT_nameDef}.</LetterSurgicallyInspectedHeader>
+  <LetterSurgicallyInspectedHeader>{DOCTOR_gender ? أجرى : أجرت} {DOCTOR_nameDef} فحصاً جراحياً شاملاً لـ{PATIENT_nameDef}.</LetterSurgicallyInspectedHeader>
   <!-- EN: {DOCTOR_pronoun} says that {DOCTOR_pronoun} found no anomalies. However, a doctor may lie if it is in their own self-interest. -->
-  <LetterSurgicallyInspectedNothing>يقول {DOCTOR_pronoun} إنه لم يجد أي شذوذ. لكن قد يكذب الطبيب إن كان ذلك في مصلحته الشخصية.</LetterSurgicallyInspectedNothing>
+  <LetterSurgicallyInspectedNothing>{DOCTOR_gender ? يقول : تقول} {DOCTOR_pronoun} {DOCTOR_gender ? إنه : إنها} لم {DOCTOR_gender ? يجد : تجد} أي شذوذ. لكن قد يكذب الطبيب إن كان ذلك في مصلحته الشخصية.</LetterSurgicallyInspectedNothing>
   
   <!-- Death refusal -->
   <!-- EN: use -->
@@ -426,11 +426,11 @@
 
   <!-- Creepjoiners -->
   <!-- EN: {PAWN_pronoun} wants to talk. You can send a colonist to hear what {PAWN_pronoun} has to say. -->
-  <LetterCreeperAppearedAppended>{PAWN_pronoun} يريد التحدث. يمكنك إرسال مستعمر ليسمع ما يريد {PAWN_pronoun} قوله.</LetterCreeperAppearedAppended>
+  <LetterCreeperAppearedAppended>{PAWN_pronoun} {PAWN_gender ? يريد : تريد} التحدث. يمكنك إرسال مستعمر ليسمع ما {PAWN_gender ? يريد : تريد} {PAWN_pronoun} قوله.</LetterCreeperAppearedAppended>
   <!-- EN: {PAWN_nameDef} wants to join -->
-  <LetterCreeperInviteJoins>يريد {PAWN_nameDef} الانضمام</LetterCreeperInviteJoins>
+  <LetterCreeperInviteJoins>{PAWN_gender ? يريد : تريد} {PAWN_nameDef} الانضمام</LetterCreeperInviteJoins>
   <!-- EN: {PAWN_pronoun} may be very useful, but you also sense there is something {PAWN_nameDef} is not telling you. -->
-  <LetterCreeperInviteAppend>قد يكون {PAWN_pronoun} مفيداً جداً، لكنك تشعر أيضاً أن ثمة شيئاً لا يخبرك به {PAWN_nameDef}.</LetterCreeperInviteAppend>
+  <LetterCreeperInviteAppend>قد {PAWN_gender ? يكون : تكون} {PAWN_pronoun} {PAWN_gender ? مفيداً : مفيدة} جداً، لكنك تشعر أيضاً أن ثمة شيئاً لا يخبرك به {PAWN_nameDef}.</LetterCreeperInviteAppend>
   
   <!-- EN: Allow {PAWN_nameDef} to join -->
   <AcceptCreeper>السماح لـ{PAWN_nameDef} بالانضمام</AcceptCreeper>
@@ -443,17 +443,17 @@
   <!-- EN: Unnatural healing -->
   <LetterUnnaturalHealingLabel>شفاء غير طبيعي</LetterUnnaturalHealingLabel>
   <!-- EN: {CASTER_nameDef} has finished {CASTER_possessive} psychic healing on {PAWN_nameDef}. -->
-  <LetterUnnaturalHealing>أنهى {CASTER_nameDef} علاجـ{CASTER_possessive} النفسي لـ{PAWN_nameDef}.</LetterUnnaturalHealing>
+  <LetterUnnaturalHealing>{CASTER_gender ? أنهى : أنهت} {CASTER_nameDef} علاجـ{CASTER_possessive} النفسي لـ{PAWN_nameDef}.</LetterUnnaturalHealing>
   <!-- EN: However, something went terribly wrong.\n\n{PAWN_nameDef}'s arm split open as a violent growth emerged from {PAWN_possessive} body. {PAWN_possessive} arm has been replaced by a fleshy tentacle! -->
   <LetterUnnaturalHealingTentacle>لكن حدث خطأ فادح.\n\nانشق ذراع {PAWN_nameDef} وبرز نمو عنيف من جسمـ{PAWN_possessive}. وقد استُبدلت ذراعـ{PAWN_possessive} بمجس لحمي!</LetterUnnaturalHealingTentacle>
   
   <!-- Transmutation ability -->
   <!-- EN: {PAWN_nameDef} has transmuted {ORIGINAL} into {TRANSMUTED}. -->
-  <MessageTransmutedItem>حول {PAWN_nameDef} {ORIGINAL} إلى {TRANSMUTED}.</MessageTransmutedItem>
+  <MessageTransmutedItem>{PAWN_gender ? حول : حولت} {PAWN_nameDef} {ORIGINAL} إلى {TRANSMUTED}.</MessageTransmutedItem>
   <!-- EN: {PAWN_nameDef} has transmuted {1} into {TRANSMUTED_labelShortIndef}. -->
-  <MessageTransmutedStuff>حول {PAWN_nameDef} {1} إلى {TRANSMUTED_labelShortIndef}.</MessageTransmutedStuff>
+  <MessageTransmutedStuff>{PAWN_gender ? حول : حولت} {PAWN_nameDef} {1} إلى {TRANSMUTED_labelShortIndef}.</MessageTransmutedStuff>
   <!-- EN: {PAWN_nameDef} has transmuted {1} into {TRANSMUTED_labelPluralIndef}. -->
-  <MessageTransmutedStuffPlural>حول {PAWN_nameDef} {1} إلى {TRANSMUTED_labelPluralIndef}.</MessageTransmutedStuffPlural>
+  <MessageTransmutedStuffPlural>{PAWN_gender ? حول : حولت} {PAWN_nameDef} {1} إلى {TRANSMUTED_labelPluralIndef}.</MessageTransmutedStuffPlural>
   
   <!-- Electroharvester -->
   <!-- EN: No restrained entity. -->
@@ -523,7 +523,7 @@
   <!-- EN: The unnatural corpse has vanished. -->
   <LetterCorpseDisappeared>اختفت الجثة غير الطبيعية.</LetterCorpseDisappeared>
   <!-- EN: {PAWN_nameDef} is starting to feel calmer. -->
-  <LetterCorpseDisappearedPawnAliveAppend>بدأ {PAWN_nameDef} يشعر بالهدوء.</LetterCorpseDisappearedPawnAliveAppend>
+  <LetterCorpseDisappearedPawnAliveAppend>{PAWN_gender ? بدأ : بدأت} {PAWN_nameDef} {PAWN_gender ? يشعر : تشعر} بالهدوء.</LetterCorpseDisappearedPawnAliveAppend>
 
   <!-- EN: Corpse appearance -->
   <LetterLabelCorpseReappeared>ظهور الجثة</LetterLabelCorpseReappeared>
@@ -553,7 +553,7 @@
   <!-- EN: Unnatural corpse study progress -->
   <UnnaturalCorpseStudyLetter>تقدم دراسة الجثة غير الطبيعية</UnnaturalCorpseStudyLetter>
   <!-- EN: Your investigation of the unnatural corpse has revealed more about the body. An archotech shard at its core psychically links it with {VICTIM_nameDef}. It will rebuild itself if destroyed, and teleport any distance to be near {VICTIM_nameDef}. \n\n{RESEARCHER_nameDef} thinks that there may be a way to permanently destroy the corpse but will need to study it further.\n\nStudy the corpse more to learn how to destroy it. -->
-  <UnnaturalCorpseStudyLetterDesc>كشفت دراستك للجثة غير الطبيعية المزيد عن الجسم. فهناك شظية آركوتيك في نواتها تربطها نفسياً بـ{VICTIM_nameDef}. وستعيد بناء نفسها إن دُمرت، وتنتقل آنياً مهما بعدت المسافة لتكون قرب {VICTIM_nameDef}.\n\nيعتقد {RESEARCHER_nameDef} أن ثمة طريقة لتدمير الجثة بشكل دائم، لكن ذلك يتطلب مزيداً من الدراسة.\n\nادرس الجثة أكثر لتتعلم كيفية تدميرها.</UnnaturalCorpseStudyLetterDesc>
+  <UnnaturalCorpseStudyLetterDesc>كشفت دراستك للجثة غير الطبيعية المزيد عن الجسم. فهناك شظية آركوتيك في نواتها تربطها نفسياً بـ{VICTIM_nameDef}. وستعيد بناء نفسها إن دُمرت، وتنتقل آنياً مهما بعدت المسافة لتكون قرب {VICTIM_nameDef}.\n\n{RESEARCHER_gender ? يعتقد : تعتقد} {RESEARCHER_nameDef} أن ثمة طريقة لتدمير الجثة بشكل دائم، لكن ذلك يتطلب مزيداً من الدراسة.\n\nادرس الجثة أكثر لتتعلم كيفية تدميرها.</UnnaturalCorpseStudyLetterDesc>
 
   <!-- EN: Unnatural corpse study complete -->
   <UnnaturalCorpseStudyCompletedLetter>اكتملت دراسة الجثة غير الطبيعية</UnnaturalCorpseStudyCompletedLetter>
@@ -563,9 +563,9 @@
   <!-- EN: Corpse shard -->
   <UnnaturalCorpseDeactivatedLetter>شظية الجثة</UnnaturalCorpseDeactivatedLetter>
   <!-- EN: {PAWN_nameDef} extracted an archotech shard from the unnatural corpse, the corpse then began to violently bloat and exploded into gore. -->
-  <UnnaturalCorpseDeactivatedLetterDesc>استخرج {PAWN_nameDef} شظية آركوتيك من الجثة غير الطبيعية، فبدأت الجثة تنتفخ بعنف ثم انفجرت وتناثرت أشلاؤها.</UnnaturalCorpseDeactivatedLetterDesc>
+  <UnnaturalCorpseDeactivatedLetterDesc>{PAWN_gender ? استخرج : استخرجت} {PAWN_nameDef} شظية آركوتيك من الجثة غير الطبيعية، فبدأت الجثة تنتفخ بعنف ثم انفجرت وتناثرت أشلاؤها.</UnnaturalCorpseDeactivatedLetterDesc>
   <!-- EN: {PAWN_nameDef} is feeling better already. -->
-  <UnnaturalCorpseDeactivatedLetterDescAppended>يشعر {PAWN_nameDef} بتحسن بالفعل.</UnnaturalCorpseDeactivatedLetterDescAppended>
+  <UnnaturalCorpseDeactivatedLetterDescAppended>{PAWN_gender ? يشعر : تشعر} {PAWN_nameDef} بتحسن بالفعل.</UnnaturalCorpseDeactivatedLetterDescAppended>
   
   <!-- EN: Destroy unnatural corpse -->
   <UnnaturalCorpseDeactivate>تدمير الجثة غير الطبيعية</UnnaturalCorpseDeactivate>
@@ -583,7 +583,7 @@
   <!-- EN: Unnatural corpse -->
   <UnnaturalCorpseAwakeningLetter>جثة غير طبيعية</UnnaturalCorpseAwakeningLetter>
   <!-- EN: {PAWN_nameDef} feels the unnatural corpse growing rapidly stronger. Some horrible consciousness is flickering within it.\n\nSomething awful will happen in the next few days. -->
-  <UnnaturalCorpseAwakeningLetterDesc>يشعر {PAWN_nameDef} بأن الجثة غير الطبيعية تزداد قوة بسرعة. وعي بشع يومض بداخلها.\n\nسيحدث شيء مروع خلال الأيام القليلة القادمة.</UnnaturalCorpseAwakeningLetterDesc>
+  <UnnaturalCorpseAwakeningLetterDesc>{PAWN_gender ? يشعر : تشعر} {PAWN_nameDef} بأن الجثة غير الطبيعية تزداد قوة بسرعة. وعي بشع يومض بداخلها.\n\nسيحدث شيء مروع خلال الأيام القليلة القادمة.</UnnaturalCorpseAwakeningLetterDesc>
   <!-- EN: Destroy the corpse before it's too late. -->
   <UnnaturalCorpseAwakeningLetterExtra_StudyComplete>دمر الجثة قبل فوات الأوان.</UnnaturalCorpseAwakeningLetterExtra_StudyComplete>
   <!-- EN: Study the corpse to learn how to destroy it. -->
@@ -592,7 +592,7 @@
   <!-- EN: Corpse awakened -->
   <UnnaturalCorpseAwokenLetter>استيقاظ الجثة</UnnaturalCorpseAwokenLetter>
   <!-- EN: The unnatural corpse is rising! It intends to attack {PAWN_nameDef}!\n\nThe corpse will follow {PAWN_nameDef} forever no matter how far {PAWN_pronoun} goes.\n\nYou must destroy it now. -->
-  <UnnaturalCorpseAwokenLetterDesc>تنهض الجثة غير الطبيعية! تنوي مهاجمة {PAWN_nameDef}!\n\nستتبع الجثة {PAWN_nameDef} إلى الأبد مهما ابتعد {PAWN_pronoun}.\n\nعليك تدميرها الآن.</UnnaturalCorpseAwokenLetterDesc>
+  <UnnaturalCorpseAwokenLetterDesc>تنهض الجثة غير الطبيعية! تنوي مهاجمة {PAWN_nameDef}!\n\nستتبع الجثة {PAWN_nameDef} إلى الأبد مهما {PAWN_gender ? ابتعد : ابتعدت} {PAWN_pronoun}.\n\nعليك تدميرها الآن.</UnnaturalCorpseAwokenLetterDesc>
 
   <!-- EN: Unnatural corpse destroyed! -->
   <UnnaturalCorpseAwokenDefeatedLetter>دُمرت الجثة غير الطبيعية!</UnnaturalCorpseAwokenDefeatedLetter>
@@ -603,21 +603,21 @@
   <!-- EN: {PAWN_labelShort}'s obsession with the golden cube has intensified. -->
   <MessageGoldenCubeSeverityIncreased>اشتد هوس {PAWN_labelShort} بالمكعب الذهبي.</MessageGoldenCubeSeverityIncreased>
   <!-- EN: {PAWN_labelShort} is experiencing cube withdrawal. -->
-  <MessageGoldenCubeWithdrawal>يعاني {PAWN_labelShort} من انسحاب المكعب.</MessageGoldenCubeWithdrawal>
+  <MessageGoldenCubeWithdrawal>{PAWN_gender ? يعاني : تعاني} {PAWN_labelShort} من انسحاب المكعب.</MessageGoldenCubeWithdrawal>
   <!-- EN: {PAWN_labelShort}'s cube withdrawal has worsened. -->
   <MessageGoldenCubeWithdrawalIncreased>ازداد انسحاب المكعب سوءاً لدى {PAWN_labelShort}.</MessageGoldenCubeWithdrawalIncreased>
   <!-- EN: {PAWN_labelShort} has become intrigued by the golden cube. -->
-  <MessageGoldenCubeInterest>أصبح {PAWN_labelShort} مفتوناً بالمكعب الذهبي.</MessageGoldenCubeInterest>
+  <MessageGoldenCubeInterest>{PAWN_gender ? أصبح : أصبحت} {PAWN_labelShort} {PAWN_gender ? مفتوناً : مفتونة} بالمكعب الذهبي.</MessageGoldenCubeInterest>
   <!-- EN: {PAWN_labelShort} is enraged that {PAWN_possessive} cube sculpture was removed. {PAWN_pronoun} might become violent. -->
-  <MessageGoldenCubeSculptureDestroyed>غضب {PAWN_labelShort} لإزالة منحوتتـ{PAWN_possessive} المكعبة. وقد يصبح {PAWN_pronoun} عنيفاً.</MessageGoldenCubeSculptureDestroyed>
+  <MessageGoldenCubeSculptureDestroyed>{PAWN_gender ? غضب : غضبت} {PAWN_labelShort} لإزالة منحوتتـ{PAWN_possessive} المكعبة. وقد {PAWN_gender ? يصبح : تصبح} {PAWN_pronoun} {PAWN_gender ? عنيفاً : عنيفة}.</MessageGoldenCubeSculptureDestroyed>
 
   <!-- EN: {PAWN_labelShort} refuses to deactivate the golden cube. -->
-  <CannotDisableCube>يرفض {PAWN_labelShort} تعطيل المكعب الذهبي.</CannotDisableCube>
+  <CannotDisableCube>{PAWN_gender ? يرفض : ترفض} {PAWN_labelShort} تعطيل المكعب الذهبي.</CannotDisableCube>
   
   <!-- EN: Cube coma: {PAWN_labelShort} -->
   <LetterLabelGoldenCubeComa>غيبوبة المكعب: {PAWN_labelShort}</LetterLabelGoldenCubeComa>
   <!-- EN: {PAWN_labelShort}'s cube withdrawal has sent {PAWN_objective} into a coma. {PAWN_pronoun} will remain in a coma until the golden cube's psychic link has completely dissipated. -->
-  <LetterGoldenCubeComa>أدخلـ{PAWN_objective} انسحاب المكعب لدى {PAWN_labelShort} في غيبوبة. وسيبقى {PAWN_pronoun} في غيبوبة حتى يتبدد الرابط النفسي للمكعب الذهبي تماماً.</LetterGoldenCubeComa>
+  <LetterGoldenCubeComa>أدخلـ{PAWN_objective} انسحاب المكعب لدى {PAWN_labelShort} في غيبوبة. {PAWN_gender ? وسيبقى : وستبقى} {PAWN_pronoun} في غيبوبة حتى يتبدد الرابط النفسي للمكعب الذهبي تماماً.</LetterGoldenCubeComa>
 
   <!-- EN: Deactivating the golden cube will cause any cube-interested people to enter a violent berserk rage. Any cube-interested people in caravans will be permanently lost. -->
   <CubeDeactivationConfirmation>سيؤدي تعطيل المكعب الذهبي إلى دخول كل من يهتم بالمكعب في هياج عنيف. وسيُفقد للأبد كل مهتم بالمكعب يكون في قافلة.</CubeDeactivationConfirmation>
@@ -630,7 +630,7 @@
   <!-- EN: Cube deactivation -->
   <CubeDeactivationBerserk>تعطيل المكعب</CubeDeactivationBerserk>
   <!-- EN: {PAWN_labelShort} has successfully destroyed the golden cube. The psychic whiplash has driven colonists into a berserk rage! -->
-  <CubeDeactivationBerserkDesc>دمر {PAWN_labelShort} المكعب الذهبي. الارتداد النفسي دفع المستعمرين إلى هياج!</CubeDeactivationBerserkDesc>
+  <CubeDeactivationBerserkDesc>{PAWN_gender ? دمر : دمرت} {PAWN_labelShort} المكعب الذهبي. الارتداد النفسي دفع المستعمرين إلى هياج!</CubeDeactivationBerserkDesc>
   <!-- EN: These people have entered a temporary berserk rage -->
   <CubeDeactivationBerserkPawns>دخل هؤلاء في هياج مؤقت</CubeDeactivationBerserkPawns>
   <!-- EN: These people in caravans have run away in a rage -->
@@ -653,17 +653,17 @@
   
   <!-- Slaughter ability -->
   <!-- EN: Cannot slaughter: {PAWN_labelShort} does not have flesh. -->
-  <MessageSlaughterNoFlesh>لا يمكن الذبح: {PAWN_labelShort} لا يملك لحماً.</MessageSlaughterNoFlesh>
+  <MessageSlaughterNoFlesh>لا يمكن الذبح: {PAWN_labelShort} لا {PAWN_gender ? يملك : تملك} لحماً.</MessageSlaughterNoFlesh>
   <!-- EN: Cannot slaughter: {PAWN_labelShort} is too large. -->
-  <MessageSlaughterTooBig>لا يمكن الذبح: {PAWN_labelShort} كبير جداً.</MessageSlaughterTooBig>
+  <MessageSlaughterTooBig>لا يمكن الذبح: {PAWN_labelShort} {PAWN_gender ? كبير : كبيرة} جداً.</MessageSlaughterTooBig>
   
   <!-- Labyrinth -->
   <!-- EN: Entering the labyrinth -->
   <GeneratingLabyrinth>دخول المتاهة</GeneratingLabyrinth>
   <!-- EN: {PAWN_nameDef} has vanished. -->
-  <MessagePawnVanished>اختفى {PAWN_nameDef}.</MessagePawnVanished>
+  <MessagePawnVanished>{PAWN_gender ? اختفى : اختفت} {PAWN_nameDef}.</MessagePawnVanished>
   <!-- EN: {PAWN_nameDef} has reappeared. -->
-  <MessagePawnReappeared>ظهر {PAWN_nameDef} مجدداً.</MessagePawnReappeared>
+  <MessagePawnReappeared>{PAWN_gender ? ظهر : ظهرت} {PAWN_nameDef} مجدداً.</MessagePawnReappeared>
   
   <!-- EN: Exit direction -->
   <FloorEtchingsInspectorExit>اتجاه الخروج</FloorEtchingsInspectorExit>
@@ -671,17 +671,17 @@
   <!-- EN: Warped obelisk -->
   <LetterLabelObeliskDiscovered>المسلة المشوهة</LetterLabelObeliskDiscovered>
   <!-- EN: {PAWN_nameDef} has discovered a large obelisk. It looks nearly identical to the one that originally brought {PAWN_objective} here. Perhaps it can be activated to return {PAWN_objective} home.\n\nSelect {PAWN_nameDef} and right-click the obelisk to activate it. -->
-  <LetterObeliskDiscovered>اكتشف {PAWN_nameDef} مسلة كبيرة تكاد تتطابق مع المسلة التي أحضرتـ{PAWN_objective} إلى هنا في البداية. ربما يمكن تفعيلها لإعادتـ{PAWN_objective} إلى الديار.\n\nاختر {PAWN_nameDef} وانقر بزر الماوس الأيمن على المسلة لتفعيلها.</LetterObeliskDiscovered>
+  <LetterObeliskDiscovered>{PAWN_gender ? اكتشف : اكتشفت} {PAWN_nameDef} مسلة كبيرة تكاد تتطابق مع المسلة التي أحضرتـ{PAWN_objective} إلى هنا في البداية. ربما يمكن تفعيلها لإعادتـ{PAWN_objective} إلى الديار.\n\nاختر {PAWN_nameDef} وانقر بزر الماوس الأيمن على المسلة لتفعيلها.</LetterObeliskDiscovered>
   
   <!-- EN: Floor etchings -->
   <LetterLabelFloorEtchings>نقوش أرضية</LetterLabelFloorEtchings>
   <!-- EN: {PAWN_nameDef} has managed to decipher the floor etchings.\n\n{RAMBLINGS}\n\nThey seem to indicate that an exit is somewhere {DIRECTION} of here. -->
-  <LetterFloorEtchings>فك {PAWN_nameDef} رموز النقوش الأرضية.\n\n{RAMBLINGS}\n\nيبدو أنها تشير إلى وجود مخرج في مكان ما {DIRECTION} من هنا.</LetterFloorEtchings>
+  <LetterFloorEtchings>{PAWN_gender ? فك : فكت} {PAWN_nameDef} رموز النقوش الأرضية.\n\n{RAMBLINGS}\n\nيبدو أنها تشير إلى وجود مخرج في مكان ما {DIRECTION} من هنا.</LetterFloorEtchings>
 
   <!-- EN: Floor etchings -->
   <LetterLabelFloorEtchingRamblings>نقوش أرضية</LetterLabelFloorEtchingRamblings>
   <!-- EN: {PAWN_nameDef} has managed to decipher the floor etchings. -->
-  <LetterFloorEtchingsRamblings>فك {PAWN_nameDef} رموز النقوش الأرضية.</LetterFloorEtchingsRamblings>
+  <LetterFloorEtchingsRamblings>{PAWN_gender ? فك : فكت} {PAWN_nameDef} رموز النقوش الأرضية.</LetterFloorEtchingsRamblings>
 
   <!-- EN: Colonists returned -->
   <LetterLabelLabyrinthExit>عاد المستعمرون</LetterLabelLabyrinthExit>
@@ -697,7 +697,7 @@
   <!-- EN: No available pawns. -->
   <MonolithActivateDisabledPawns>لا يوجد مستعمرون متاحون.</MonolithActivateDisabledPawns>
   <!-- EN: The monolith's dark metallic surface is warm to the touch, and {PAWN_nameDef} thinks {PAWN_pronoun} can hear a faint hum emanating from inside. The lines on its dusty surface seem to squirm in unsettling patterns.\n\n{PAWN_nameDef} focuses on the shapes, trying to uncover their meaning.\n\nThe hum strengthens. The shapes begin to flow in {PAWN_nameDef}'s vision, but the surface isn't changing. Power begins to uncoil in the empty space all around. A black shape is forming in {PAWN_possessive} mind.\n\nThe Anomaly is stirring... -->
-  <VoidMonolithInvestigatedText>سطح المسلة المعدني الداكن دافئ الملمس، ويسمع {PAWN_nameDef}، أو هكذا يظن {PAWN_pronoun}، طنيناً خافتاً ينبعث من داخلها. تبدو الخطوط على سطحها المغبر وكأنها تتلوى بأنماط مقلقة.\n\nيركز {PAWN_nameDef} على الأشكال محاولاً كشف معناها.\n\nيشتد الطنين. تبدأ الأشكال بالانسياب في مجال رؤية {PAWN_nameDef}، لكن السطح لا يتغير. وتبدأ الطاقة بالانفلات في الفراغ المحيط بها. ويتشكل شكل أسود في عقلـ{PAWN_possessive}.\n\nالشذوذ يتحرك...</VoidMonolithInvestigatedText>
+  <VoidMonolithInvestigatedText>سطح المسلة المعدني الداكن دافئ الملمس، {PAWN_gender ? ويسمع : وتسمع} {PAWN_nameDef}، أو هكذا {PAWN_gender ? يظن : تظن} {PAWN_pronoun}، طنيناً خافتاً ينبعث من داخلها. تبدو الخطوط على سطحها المغبر وكأنها تتلوى بأنماط مقلقة.\n\n{PAWN_gender ? يركز : تركز} {PAWN_nameDef} على الأشكال {PAWN_gender ? محاولاً : محاولة} كشف معناها.\n\nيشتد الطنين. تبدأ الأشكال بالانسياب في مجال رؤية {PAWN_nameDef}، لكن السطح لا يتغير. وتبدأ الطاقة بالانفلات في الفراغ المحيط بها. ويتشكل شكل أسود في عقلـ{PAWN_possessive}.\n\nالشذوذ يتحرك...</VoidMonolithInvestigatedText>
   <!-- EN: Keep focusing on the Anomaly -->
   <VoidMonolithInvestigate>واصل التركيز على الشذوذ</VoidMonolithInvestigate>
   <!-- EN: Walk away -->
@@ -725,7 +725,7 @@
   <!-- EN: Disturbing vision -->
   <VoidMonolithVisionLabel>رؤية مزعجة</VoidMonolithVisionLabel>
   <!-- EN: {PAWN_nameDef} has had a strange dream. In it, {PAWN_pronoun} saw a black shape, unfurling in space and time, growing and consuming. The shape originated from a nearby crumbled monolith.\n\nUpon waking from the vision, {PAWN_nameDef} feels strangely drawn to the monolith. It calls to {PAWN_objective}. -->
-  <VoidMonolithVisionText>حلم {PAWN_nameDef} حلماً غريباً. رأى فيه {PAWN_pronoun} شكلاً أسود ينفتح عبر المكان والزمان، ينمو ويلتهم. وقد نشأ هذا الشكل من مسلة متهدمة قريبة.\n\nوعند الاستيقاظ من الرؤيا، يشعر {PAWN_nameDef} بانجذاب غريب نحو المسلة. إنها تناديـ{PAWN_objective}.</VoidMonolithVisionText>
+  <VoidMonolithVisionText>{PAWN_gender ? حلم : حلمت} {PAWN_nameDef} حلماً غريباً. {PAWN_gender ? رأى : رأت} فيه {PAWN_pronoun} شكلاً أسود ينفتح عبر المكان والزمان، ينمو ويلتهم. وقد نشأ هذا الشكل من مسلة متهدمة قريبة.\n\nوعند الاستيقاظ من الرؤيا، {PAWN_gender ? يشعر : تشعر} {PAWN_nameDef} بانجذاب غريب نحو المسلة. إنها تناديـ{PAWN_objective}.</VoidMonolithVisionText>
   <!-- EN: Choose who should do this -->
   <VoidMonolithChooseActivator>اختر من سيفعل هذا</VoidMonolithChooseActivator>
   <!-- EN: Target is downed -->
@@ -767,7 +767,7 @@
   <!-- EN: Awakening the void monolith will engulf your colony in darkness for days and attract powerful entities. Make sure you are well prepared:\n\n- Stockpile food, building material, and weapons.\n- Make sure your colony is well lit, and has ample power. Avoid relying on solar generators.\n- Ensure your colony is well defended, and your colonists are ready to fight.\n\nOnce you awaken the void monolith, there is no going back.\n\nAre you sure you want to continue? -->
   <VoidAwakeningConfirmationText>سيغمر إيقاظ مسلة الفراغ مستعمرتك بظلام دامس لأيام ويجذب كيانات قوية. تأكد من استعدادك:\n\n- خزّن الطعام ومواد البناء والأسلحة.\n- أنر المستعمرة جيداً ووفّر طاقة كافية. تجنب الاعتماد على المولدات الشمسية.\n- حصن المستعمرة وجهز مستعمريك للقتال.\n\nلا عودة بعد إيقاظ مسلة الفراغ.\n\nهل تريد المتابعة؟</VoidAwakeningConfirmationText>
   <!-- EN: A sphere of writhing psychic energy rises before {PAWN_nameDef}.\n\n{PAWN_nameDef} feels a presence inside {PAWN_possessive} mind, deeper than any normal human sense. {PAWN_pronoun} stands on the shoreline of an infinite black ocean of power. It beckons {PAWN_objective} in...\n\nNearby archotech devices support the sphere along fragile connections. {PAWN_nameDef} could disrupt them, closing this link between worlds.\n\nOr, {PAWN_pronoun} could step into the sphere and merge with the void. It's unknown what dark power could be gained from such an inhuman act. -->
-  <VoidNodeLetter>ترتفع كرة من الطاقة النفسية المتلوية أمام {PAWN_nameDef}.\n\nيشعر {PAWN_nameDef} بحضور داخل عقلـ{PAWN_possessive}، أعمق من أي حاسة بشرية عادية. ويقف {PAWN_pronoun} على شاطئ محيط أسود لا متناهٍ من القوة، يناديـ{PAWN_objective} إلى الدخول...\n\nتدعم أجهزة آركوتيك قريبة الكرة عبر وصلات هشة. يمكن لـ{PAWN_nameDef} تعطيلها وإغلاق هذه الحلقة الواصلة بين العالمين.\n\nأو أن يخطو {PAWN_pronoun} داخل الكرة ويندمج مع الفراغ. ومن يدري أي قوة مظلمة قد تُكتسب من فعل غير بشري كهذا.</VoidNodeLetter>
+  <VoidNodeLetter>ترتفع كرة من الطاقة النفسية المتلوية أمام {PAWN_nameDef}.\n\n{PAWN_gender ? يشعر : تشعر} {PAWN_nameDef} بحضور داخل عقلـ{PAWN_possessive}، أعمق من أي حاسة بشرية عادية. {PAWN_gender ? ويقف : وتقف} {PAWN_pronoun} على شاطئ محيط أسود لا متناهٍ من القوة، يناديـ{PAWN_objective} إلى الدخول...\n\nتدعم أجهزة آركوتيك قريبة الكرة عبر وصلات هشة. يمكن لـ{PAWN_nameDef} تعطيلها وإغلاق هذه الحلقة الواصلة بين العالمين.\n\nأو أن {PAWN_gender ? يخطو : تخطو} {PAWN_pronoun} داخل الكرة ويندمج مع الفراغ. ومن يدري أي قوة مظلمة قد تُكتسب من فعل غير بشري كهذا.</VoidNodeLetter>
   <!-- EN: Disrupt the link -->
   <VoidNodeDisrupt>عطل الرابط</VoidNodeDisrupt>
   <!-- EN: Embrace the void -->
@@ -775,11 +775,11 @@
   <!-- EN: Postpone -->
   <VoidNodePostpone>أجل</VoidNodePostpone>
   <!-- EN: The psychic flows destabilize and the twisted machinery screams. The swirling void flickers. {PAWN_nameDef} feels it shuddering and collapsing into itself.\n\nThe metallic cavern begins to twist, reshaping like the chamber of a massive heart. Before {PAWN_nameDef} has a chance to scream, {PAWN_pronoun} blinks out of existence.\n\n{PAWN_nameDef} has rejected the void.\n\n{PAWN_possessive} story continues... -->
-  <DisruptTheLinkCredits>تفقد التدفقات النفسية استقرارها وتصرخ الآلات الملتوية. يومض الفراغ الدوّار. يشعر {PAWN_nameDef} به يرتجف وينهار على نفسه.\n\nيبدأ الكهف المعدني بالالتواء، وتتشكل جدرانه من جديد كحجرة قلب ضخم. وقبل أن تتاح لـ{PAWN_nameDef} فرصة الصراخ، يختفي {PAWN_pronoun} من الوجود.\n\nلقد رفض {PAWN_nameDef} الفراغ.\n\nوتستمر قصتـ{PAWN_possessive}...</DisruptTheLinkCredits>
+  <DisruptTheLinkCredits>تفقد التدفقات النفسية استقرارها وتصرخ الآلات الملتوية. يومض الفراغ الدوّار. {PAWN_gender ? يشعر : تشعر} {PAWN_nameDef} به يرتجف وينهار على نفسه.\n\nيبدأ الكهف المعدني بالالتواء، وتتشكل جدرانه من جديد كحجرة قلب ضخم. وقبل أن تتاح لـ{PAWN_nameDef} فرصة الصراخ، {PAWN_gender ? يختفي : تختفي} {PAWN_pronoun} من الوجود.\n\nلقد رفض {PAWN_nameDef} الفراغ.\n\nوتستمر قصتـ{PAWN_possessive}...</DisruptTheLinkCredits>
   <!-- EN: {PAWN_nameDef} steps into the void and the black ocean floods into {PAWN_objective}, overwhelming every sense, suffusing every thought in {PAWN_possessive} mind.\n\nThe void node has been refocused away from the world, towards one single person. The void structures scream, then blink out of existence.\n\n{PAWN_nameDef} has embraced the void.\n\n{PAWN_possessive} story continues... -->
-  <EmbraceTheVoidCredits>يخطو {PAWN_nameDef} داخل الفراغ فيفيض المحيط الأسود إليـ{PAWN_objective}، طاغياً على كل حاسة ومغرقاً كل فكرة في عقلـ{PAWN_possessive}.\n\nأُعيد تركيز عقدة الفراغ بعيداً عن العالم نحو شخص واحد فقط. تصرخ بنى الفراغ ثم تختفي من الوجود.\n\nلقد احتضن {PAWN_nameDef} الفراغ.\n\nوتستمر قصتـ{PAWN_possessive}...</EmbraceTheVoidCredits>
+  <EmbraceTheVoidCredits>{PAWN_gender ? يخطو : تخطو} {PAWN_nameDef} داخل الفراغ فيفيض المحيط الأسود إليـ{PAWN_objective}، طاغياً على كل حاسة ومغرقاً كل فكرة في عقلـ{PAWN_possessive}.\n\nأُعيد تركيز عقدة الفراغ بعيداً عن العالم نحو شخص واحد فقط. تصرخ بنى الفراغ ثم تختفي من الوجود.\n\nلقد احتضن {PAWN_nameDef} الفراغ.\n\nوتستمر قصتـ{PAWN_possessive}...</EmbraceTheVoidCredits>
   <!-- EN: {PAWN_nameDef} has finished activating {STRUCTURE_definite} -->
-  <StructureActivatedMessage>أنهى {PAWN_nameDef} تفعيل {STRUCTURE_definite}</StructureActivatedMessage>
+  <StructureActivatedMessage>{PAWN_gender ? أنهى : أنهت} {PAWN_nameDef} تفعيل {STRUCTURE_definite}</StructureActivatedMessage>
   <!-- EN: Structures activated -->
   <StructuresActivatedAlertLabel>بنى مفعّلة</StructuresActivatedAlertLabel>
   <!-- EN: Activate void structures to complete the monolith awakening. -->

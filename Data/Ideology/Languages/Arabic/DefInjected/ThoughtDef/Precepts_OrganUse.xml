@@ -16,6 +16,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: harvested organ -->
   <HarvestedOrgan_Know_Abhorrent.stages.harvested_organ.label>عضو محصود</HarvestedOrgan_Know_Abhorrent.stages.harvested_organ.label>
+  <!-- EN: harvested organ (social) -->
   <HarvestedOrgan_Know_Abhorrent.stages.harvested_organ.labelSocial>{OTHERPAWN_gender ? حصد : حصدت} عضواً</HarvestedOrgan_Know_Abhorrent.stages.harvested_organ.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -27,6 +28,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: harvested organ -->
   <HarvestedOrgan_Know_Horrible.stages.harvested_organ.label>عضو محصود</HarvestedOrgan_Know_Horrible.stages.harvested_organ.label>
+  <!-- EN: harvested organ (social) -->
   <HarvestedOrgan_Know_Horrible.stages.harvested_organ.labelSocial>{OTHERPAWN_gender ? حصد : حصدت} عضواً</HarvestedOrgan_Know_Horrible.stages.harvested_organ.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -44,6 +46,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: installed organ -->
   <InstalledOrgan_Know_Abhorrent.stages.installed_organ.label>عضو مزروع</InstalledOrgan_Know_Abhorrent.stages.installed_organ.label>
+  <!-- EN: installed organ (social) -->
   <InstalledOrgan_Know_Abhorrent.stages.installed_organ.labelSocial>{OTHERPAWN_gender ? زرع : زرعت} عضواً</InstalledOrgan_Know_Abhorrent.stages.installed_organ.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -61,6 +64,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: sold organ -->
   <SoldOrgan_Know_Disapproved.stages.sold_organ.label>عضو مباع</SoldOrgan_Know_Disapproved.stages.sold_organ.label>
+  <!-- EN: sold organ (social) -->
   <SoldOrgan_Know_Disapproved.stages.sold_organ.labelSocial>{OTHERPAWN_gender ? باع : باعت} عضواً</SoldOrgan_Know_Disapproved.stages.sold_organ.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
@@ -78,6 +82,7 @@
   <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
   <!-- EN: traded organ -->
   <TradedOrgan_Know_Abhorrent.stages.traded_organ.label>المتاجرة بعضو</TradedOrgan_Know_Abhorrent.stages.traded_organ.label>
+  <!-- EN: traded organ (social) -->
   <TradedOrgan_Know_Abhorrent.stages.traded_organ.labelSocial>{OTHERPAWN_gender ? باع : باعت} عضواً</TradedOrgan_Know_Abhorrent.stages.traded_organ.labelSocial>
   
   <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->

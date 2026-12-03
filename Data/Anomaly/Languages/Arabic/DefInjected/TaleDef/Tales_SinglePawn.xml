@@ -15,15 +15,15 @@
     <li>desc_sentence->[PAWN_nameDef]'s face betrays that [PAWN_pronoun] is agonising over the choice before [PAWN_objective].</li>
   -->
   <ClosedTheVoid.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يغلق عقدة الفراغ.</li>
-    <li>image->[PAWN_nameFull] يختم الاتصال بالفراغ، ضامناً سلامة المستعمرة [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يقف بتحدٍ أمام عقدة الفراغ، مصمماً على حماية المستعمرة [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يغلق : تغلق} عقدة الفراغ.</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يختم : تختم} الاتصال بالفراغ، {PAWN_gender ? ضامناً : ضامنةً} سلامة المستعمرة [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يقف : تقف} بتحدٍ أمام عقدة الفراغ، {PAWN_gender ? مصمماً : مصممةً} على حماية المستعمرة [circumstance_group]</li>
     <li>circumstance_phrase->وسط طاقة متطايرة</li>
     <li>circumstance_phrase->بينما تصدر عقدة الفراغ وهجاً مؤرقاً</li>
     <li>circumstance_phrase->بينما يهمس الفراغ في الخلفية</li>
     <li>desc_sentence->يضغط المعدن الرمادي من كل جانب.</li>
     <li>desc_sentence->يظهر المستعمرون الآخرون [side_position]، ينتظرون عودة [PAWN_nameDef] بفارغ الصبر.</li>
-    <li>desc_sentence->يفضح وجه [PAWN_nameDef] الحقيقة: ف[PAWN_pronoun] يتعذب حيال الاختيار المطروح أمامـ[PAWN_objective].</li>
+    <li>desc_sentence->يفضح وجه [PAWN_nameDef] الحقيقة: ف[PAWN_pronoun] {PAWN_gender ? يتعذب : تتعذب} حيال الاختيار المطروح أمامـ[PAWN_objective].</li>
  </ClosedTheVoid.rulePack.rulesStrings>
   
   <!-- EN: embraced the void -->
@@ -41,14 +41,14 @@
     <li>desc_sentence->The other colonists are shown [side_position], questioning the wisdom of [PAWN_nameDef]'s choice.</li>
   -->
   <EmbracedTheVoid.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يعتنق الفراغ</li>
-    <li>image->[PAWN_nameFull] يسخر معرفة الفراغ المحرمة، متجاوزاً حدود البشر الفانين، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يستسلم لإغراء الفراغ [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يذعن لهمسات الفراغ الشريرة [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يعتنق : تعتنق} الفراغ</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يسخر : تسخر} معرفة الفراغ المحرمة، {PAWN_gender ? متجاوزاً : متجاوزةً} حدود البشر الفانين، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يستسلم : تستسلم} لإغراء الفراغ [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يذعن : تذعن} لهمسات الفراغ الشريرة [circumstance_group]</li>
     <li>circumstance_phrase->بينما تلتف محاليق الطاقة المظلمة حول أطرافـ[PAWN_possessive]</li>
     <li>circumstance_phrase->وسط دوامة طاقة مضطربة</li>
     <li>circumstance_phrase->بابتسامة مقلقة</li>
-    <li>desc_sentence->يشع [PAWN_nameDef] بهالة من القوة المشؤومة، شهادة على عهد[PAWN_possessive] مع الفراغ.</li>
+    <li>desc_sentence->{PAWN_gender ? يشع : تشع} [PAWN_nameDef] بهالة من القوة المشؤومة، شهادة على عهد[PAWN_possessive] مع الفراغ.</li>
     <li>desc_sentence->تبدأ عينا [PAWN_nameDef] بالتألق بوهج من عالم آخر.</li>
     <li>desc_sentence->يظهر المستعمرون الآخرون [side_position]، متشككين في حكمة اختيار [PAWN_nameDef].</li>
  </EmbracedTheVoid.rulePack.rulesStrings>
@@ -71,17 +71,17 @@
     <li>desc_sentence->The surrounding candles flicker and sputter in the swirling energy.</li>
   -->
   <PerformedPsychicRitual.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يقود طقساً نفسياً</li>
-    <li>image->[PAWN_nameFull] يوجه طاقة ترقص حولـ[PAWN_objective] بينما [PAWN_pronoun] ينسج طقساً نفسياً قوياً، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتلو تعاويذ مظلمة ويستغل قوى غامضة لأداء طقس نفسي، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يركز نظر[PAWN_possessive] بينما [PAWN_pronoun] يؤدي طقساً نفسياً، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يرسم رموزاً معقدة في الهواء، مسخراً طاقات خفية لإظهار طقس نفسي، [circumstance_group]</li>
-    <li>circumstance_phrase->بينما يركز بانتباه على السفر أمامـ[PAWN_objective]</li>
-    <li>circumstance_phrase->بعزيمة مركزة، مظهراً إتقانـ[PAWN_possessive] للفنون النفسية</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يقود : تقود} طقساً نفسياً</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يوجه : توجه} طاقة ترقص حولـ[PAWN_objective] بينما [PAWN_pronoun] {PAWN_gender ? ينسج : تنسج} طقساً نفسياً قوياً، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتلو : تتلو} تعاويذ مظلمة و{PAWN_gender ? يستغل : تستغل} قوى غامضة لأداء طقس نفسي، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يركز : تركز} نظر[PAWN_possessive] بينما [PAWN_pronoun] {PAWN_gender ? يؤدي : تؤدي} طقساً نفسياً، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يرسم : ترسم} رموزاً معقدة في الهواء، {PAWN_gender ? مسخراً : مسخرةً} طاقات خفية لإظهار طقس نفسي، [circumstance_group]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يركز : تركز} بانتباه على السفر أمامـ[PAWN_objective]</li>
+    <li>circumstance_phrase->بعزيمة مركزة، {PAWN_gender ? مظهراً : مظهرةً} إتقانـ[PAWN_possessive] للفنون النفسية</li>
     <li>circumstance_phrase->بابتسامة قاسية</li>
     <li>circumstance_phrase->بينما يصارع صوتـ[PAWN_possessive] ليُسمع فوق هدير الطاقة</li>
     <li>desc_sentence->يمكن رؤية المرددين [side_position] وهم يقدمون دعمهم.</li>
-    <li>desc_sentence->يتلألأ الهواء بينما يكمل [PAWN_nameDef] الطقس النفسي.</li>
+    <li>desc_sentence->يتلألأ الهواء بينما {PAWN_gender ? يكمل : تكمل} [PAWN_nameDef] الطقس النفسي.</li>
     <li>desc_sentence->تتلألأ المسلة في الخلفية.</li>
     <li>desc_sentence->ترتعش الشموع المحيطة وتتطاير شراراتها في الطاقة الدوّارة.</li>
  </PerformedPsychicRitual.rulePack.rulesStrings>

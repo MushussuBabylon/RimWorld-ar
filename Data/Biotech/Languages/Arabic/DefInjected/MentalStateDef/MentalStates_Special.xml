@@ -6,7 +6,7 @@
   <!-- EN: Mental state: Warcall berserk -->
   <BerserkWarcall.baseInspectLine>حالة عقلية: هياج بنداء حرب</BerserkWarcall.baseInspectLine>
   <!-- EN: {0} has been roused by a warcall.\n\n[PAWN_pronoun] will attack any enemy of the colony. -->
-  <BerserkWarcall.beginLetter>أثار نداء حرب غضب {0}.\n\n[PAWN_pronoun] سيهاجم أي عدو للمستعمرة.</BerserkWarcall.beginLetter>
+  <BerserkWarcall.beginLetter>أثار نداء حرب غضب {0}.\n\n[PAWN_pronoun] {PAWN_gender ? سيهاجم : ستهاجم} أي عدو للمستعمرة.</BerserkWarcall.beginLetter>
   <!-- EN: {0}'s rage has come to an end. -->
   <BerserkWarcall.recoveryMessage>انتهى غضب {0}.</BerserkWarcall.recoveryMessage>
   
@@ -15,7 +15,7 @@
   <!-- EN: Mental state: Fleeing fire -->
   <PanicFleeFire.baseInspectLine>حالة عقلية: فرار من النار</PanicFleeFire.baseInspectLine>
   <!-- EN: {0} is fleeing fire. -->
-  <PanicFleeFire.beginLetter>{0} يفر من النار.</PanicFleeFire.beginLetter>
+  <PanicFleeFire.beginLetter>{0} {PAWN_gender ? يفر : تفر} من النار.</PanicFleeFire.beginLetter>
   <!-- EN: fleeing fire -->
   <PanicFleeFire.beginLetterLabel>فرار من النار</PanicFleeFire.beginLetterLabel>
   <!-- EN: {0} is no longer fleeing fire. -->

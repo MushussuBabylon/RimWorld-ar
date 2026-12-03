@@ -24,7 +24,7 @@
   <!-- EN: major psychic breakdown -->
   <PsychicEntropyOverloaded.stages.major_psychic_breakdown.label>انهيار نفسي كبير</PsychicEntropyOverloaded.stages.major_psychic_breakdown.label>
   <!-- EN: My mind has been stir-fried. Dizzy, fuzzy, can't think, always aching. -->
-  <PsychicEntropyOverloaded.stages.major_psychic_breakdown.description>عقلي أصبح مقلياً. دوار، مشوش، لا أستطيع التفكير، أتألم دائماً.</PsychicEntropyOverloaded.stages.major_psychic_breakdown.description>
+  <PsychicEntropyOverloaded.stages.major_psychic_breakdown.description>عقلي أصبح مقلياً. دوار، {PAWN_gender ? مشوش : مشوشة}، لا أستطيع التفكير، أتألم دائماً.</PsychicEntropyOverloaded.stages.major_psychic_breakdown.description>
   <!-- EN: total psychic breakdown -->
   <PsychicEntropyOverloaded.stages.total_psychic_breakdown.label>انهيار نفسي كامل</PsychicEntropyOverloaded.stages.total_psychic_breakdown.label>
   <!-- EN: I'm spinning, it hurts, I'm dizzy, think, can't think, can't think... -->

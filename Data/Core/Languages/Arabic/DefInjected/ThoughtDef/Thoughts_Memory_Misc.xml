@@ -3,7 +3,7 @@
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: ate without table -->
-  <AteWithoutTable.stages.ate_without_table.label>أكل بدون طاولة</AteWithoutTable.stages.ate_without_table.label>
+  <AteWithoutTable.stages.ate_without_table.label>{PAWN_gender ? أكل : أكلت} بدون طاولة</AteWithoutTable.stages.ate_without_table.label>
   <!-- EN: I had to eat a meal off the ground. Can't we get a table around here? -->
   <AteWithoutTable.stages.ate_without_table.description>كان علي أن آكل وجبة على الأرض. ألا يمكننا الحصول على طاولة هنا؟</AteWithoutTable.stages.ate_without_table.description>
   
@@ -21,7 +21,7 @@
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: butchered humanlike corpse -->
-  <ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>جزارة جثة بشرية</ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>
+  <ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>{OTHERPAWN_gender ? قام : قامت} بجزارة جثة بشرية</ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: catharsis -->
@@ -33,7 +33,7 @@
   <!-- EN: colonist banished -->
   <ColonistBanished.stages.colonist_banished.label>تم نفي مستعمر</ColonistBanished.stages.colonist_banished.label>
   <!-- EN: We just banished someone. I hope they make it, but I'm worried. -->
-  <ColonistBanished.stages.colonist_banished.description>لقد قمنا للتو بنفي شخص ما. آمل أن ينجح، لكني قلقة.</ColonistBanished.stages.colonist_banished.description>
+  <ColonistBanished.stages.colonist_banished.description>لقد قمنا للتو بنفي شخص ما. آمل أن ينجح، لكني {PAWN_gender ? قلق : قلقة}.</ColonistBanished.stages.colonist_banished.description>
   
   <!-- Thought_Banished, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN} -->
   <!-- EN: colonist banished to death -->
@@ -49,22 +49,22 @@
   
   <!-- Thought_Memory, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN} -->
   <!-- EN: defeated hostile leader {0} -->
-  <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>هزم القائد المعادي {0}</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>
+  <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>هزيمة القائد المعادي {0}</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>
   <!-- EN: They were leading efforts to destroy us, and I took them down! -->
-  <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>كانوا يقودون جهود تدميرنا، وقد أسقطتهم!</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>
+  <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>{OTHERPAWN_gender ? كان يقود : كانت تقود} جهود تدميرنا، {OTHERPAWN_gender ? وقد أسقطته : وقد أسقطتها}!</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>
   
   <!-- Thought_Tale, ThoughtWorker_Tale. Label: {PAWN}, {OTHERPAWN?} -->
   <!-- EN: defeated hostile leader -->
-  <DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>هزم قائد معادٍ</DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>
+  <DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>{OTHERPAWN_gender ? هزم : هزمت} قائد معادٍ</DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>
   
   <!-- EN: defeated insect hive -->
-  <DefeatedInsectHive.stages.defeated_insect_hive.label>دمر خلية حشرات</DefeatedInsectHive.stages.defeated_insect_hive.label>
+  <DefeatedInsectHive.stages.defeated_insect_hive.label>{PAWN_gender ? دمر : دمرت} خلية حشرات</DefeatedInsectHive.stages.defeated_insect_hive.label>
   <!-- EN: The only good bug is a dead bug! -->
   <DefeatedInsectHive.stages.defeated_insect_hive.description>الحشرة الجيدة الوحيدة هي الحشرة الميتة!</DefeatedInsectHive.stages.defeated_insect_hive.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: defeated mech cluster -->
-  <DefeatedMechCluster.stages.defeated_mech_cluster.label>دمر عنقود ميكانويدات</DefeatedMechCluster.stages.defeated_mech_cluster.label>
+  <DefeatedMechCluster.stages.defeated_mech_cluster.label>{PAWN_gender ? دمر : دمرت} عنقود ميكانويدات</DefeatedMechCluster.stages.defeated_mech_cluster.label>
   <!-- EN: Blood beats metal, you damn machines! -->
   <DefeatedMechCluster.stages.defeated_mech_cluster.description>الدم يهزم المعدن، أيتها الآلات اللعينة!</DefeatedMechCluster.stages.defeated_mech_cluster.description>
   
@@ -76,15 +76,15 @@
   
   <!-- Thought_Memory, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN} -->
   <!-- EN: failed to rescue {0} -->
-  <FailedToRescueRelative.stages.failed_to_rescue.label>فشل في إنقاذ {0}</FailedToRescueRelative.stages.failed_to_rescue.label>
+  <FailedToRescueRelative.stages.failed_to_rescue.label>فشل إنقاذ {0}</FailedToRescueRelative.stages.failed_to_rescue.label>
   <!-- EN: We had a chance to rescue my relative, and failed. I could have helped! -->
-  <FailedToRescueRelative.stages.failed_to_rescue.description>كانت لدينا فرصة لإنقاذ قريبي، وفشلنا. كان بإمكاني المساعدة!</FailedToRescueRelative.stages.failed_to_rescue.description>
+  <FailedToRescueRelative.stages.failed_to_rescue.description>كانت لدينا فرصة لإنقاذ {OTHERPAWN_gender ? قريبي : قريبتي}، وفشلنا. كان بإمكاني المساعدة!</FailedToRescueRelative.stages.failed_to_rescue.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: freed from slavery -->
-  <FreedFromSlavery.stages.freed_from_slavery.label>تحرر من العبودية</FreedFromSlavery.stages.freed_from_slavery.label>
+  <FreedFromSlavery.stages.freed_from_slavery.label>{PAWN_gender ? تحرر : تحررت} من العبودية</FreedFromSlavery.stages.freed_from_slavery.label>
   <!-- EN: I have been freed from slavery. I'm so thankful! -->
-  <FreedFromSlavery.stages.freed_from_slavery.description>لقد تحررت من العبودية. أنا ممتن جداً!</FreedFromSlavery.stages.freed_from_slavery.description>
+  <FreedFromSlavery.stages.freed_from_slavery.description>لقد تحررت من العبودية. أنا {PAWN_gender ? ممتن : ممتنة} جداً!</FreedFromSlavery.stages.freed_from_slavery.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: bloodlust organ harvested -->
@@ -94,7 +94,7 @@
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: killed someone -->
-  <KilledHumanlikeBloodlust.stages.killed_someone.label>قتل شخصاً</KilledHumanlikeBloodlust.stages.killed_someone.label>
+  <KilledHumanlikeBloodlust.stages.killed_someone.label>{PAWN_gender ? قتل : قتلت} شخصاً</KilledHumanlikeBloodlust.stages.killed_someone.label>
   <!-- EN: I killed someone! What a rush! -->
   <KilledHumanlikeBloodlust.stages.killed_someone.description>لقد قتلت شخصاً! يا له من اندفاع!</KilledHumanlikeBloodlust.stages.killed_someone.description>
   
@@ -144,27 +144,27 @@
   <!-- EN: initial optimism -->
   <NewColonyOptimism.stages.initial_optimism.label>تفاؤل أولي</NewColonyOptimism.stages.initial_optimism.label>
   <!-- EN: It's a tough situation, but I'm excited to be founding a new settlement. -->
-  <NewColonyOptimism.stages.initial_optimism.description>إنه وضع صعب، لكني متحمس لتأسيس مستوطنة جديدة.</NewColonyOptimism.stages.initial_optimism.description>
+  <NewColonyOptimism.stages.initial_optimism.description>إنه وضع صعب، لكني {PAWN_gender ? متحمس : متحمسة} لتأسيس مستوطنة جديدة.</NewColonyOptimism.stages.initial_optimism.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: nuzzled -->
-  <Nuzzled.stages.nuzzled-0.label>تلقى تحسساً</Nuzzled.stages.nuzzled-0.label>
+  <Nuzzled.stages.nuzzled-0.label>{PAWN_gender ? تلقى : تلقت} تحسساً</Nuzzled.stages.nuzzled-0.label>
   <!-- EN: A cute animal nuzzled me. -->
   <Nuzzled.stages.nuzzled-0.description>حيوان لطيف تحسس بي.</Nuzzled.stages.nuzzled-0.description>
   <!-- EN: nuzzled -->
-  <Nuzzled.stages.nuzzled-1.label>تلقى تحسساً</Nuzzled.stages.nuzzled-1.label>
+  <Nuzzled.stages.nuzzled-1.label>{PAWN_gender ? تلقى : تلقت} تحسساً</Nuzzled.stages.nuzzled-1.label>
   <!-- EN: It is so cute, and supportive, and loving... I feel fulfilled and refreshed. -->
   <Nuzzled.stages.nuzzled-1.description>إنه لطيف جداً، وداعم، ومحب... أشعر بالرضا والانتعاش.</Nuzzled.stages.nuzzled-1.description>
   
   <!-- Thought_MemoryObservation, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: observed corpse -->
-  <ObservedLayingCorpse.stages.observed_corpse.label>شاهد جثة</ObservedLayingCorpse.stages.observed_corpse.label>
+  <ObservedLayingCorpse.stages.observed_corpse.label>{PAWN_gender ? شاهد : شاهدت} جثة</ObservedLayingCorpse.stages.observed_corpse.label>
   <!-- EN: I saw a dead body laying on the ground. It was disturbing. -->
   <ObservedLayingCorpse.stages.observed_corpse.description>رأيت جثة ملقاة على الأرض. كان الأمر مزعجاً.</ObservedLayingCorpse.stages.observed_corpse.description>
   
   <!-- Thought_MemoryObservation, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: observed rotting corpse -->
-  <ObservedLayingRottingCorpse.stages.observed_rotting_corpse.label>شاهد جثة متعفنة</ObservedLayingRottingCorpse.stages.observed_rotting_corpse.label>
+  <ObservedLayingRottingCorpse.stages.observed_rotting_corpse.label>{PAWN_gender ? شاهد : شاهدت} جثة متعفنة</ObservedLayingRottingCorpse.stages.observed_rotting_corpse.label>
   <!-- EN: I saw a rotting corpse laying on the ground. It was disgusting. -->
   <ObservedLayingRottingCorpse.stages.observed_rotting_corpse.description>رأيت جثة متعفنة ملقاة على الأرض. كان الأمر مقززاً.</ObservedLayingRottingCorpse.stages.observed_rotting_corpse.description>
   
@@ -181,7 +181,7 @@
   <PrisonerBanishedToDie.stages.prisoner_banished_to_death.description>لقد نفينا سجيناً بطريقة تجعل نجاته شبه مستحيلة.</PrisonerBanishedToDie.stages.prisoner_banished_to_death.description>
   
   <!-- EN: used flame weapon -->
-  <PyroUsed.stages.used_flame_weapon.label>استخدم سلاحاً لهبياً</PyroUsed.stages.used_flame_weapon.label>
+  <PyroUsed.stages.used_flame_weapon.label>{PAWN_gender ? استخدم : استخدمت} سلاحاً لهبياً</PyroUsed.stages.used_flame_weapon.label>
   <!-- EN: The searing heat will make my foes beautiful! -->
   <PyroUsed.stages.used_flame_weapon.description>الحرارة الحارقة ستجعل أعدائي جميلين!</PyroUsed.stages.used_flame_weapon.description>
   
@@ -193,13 +193,13 @@
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: rescued -->
-  <Rescued.stages.rescued.label>تم إنقاذه</Rescued.stages.rescued.label>
+  <Rescued.stages.rescued.label>{PAWN_gender ? تم إنقاذه : تم إنقاذها}</Rescued.stages.rescued.label>
   <!-- EN: I was rescued! I almost thought I was done for back there. I'm so thankful. -->
-  <Rescued.stages.rescued.description>لقد تم إنقاذي! كدت أعتقد أن النهاية قد حانت هناك. أنا ممتن جداً.</Rescued.stages.rescued.description>
+  <Rescued.stages.rescued.description>لقد تم إنقاذي! كدت أعتقد أن النهاية قد حانت هناك. أنا {PAWN_gender ? ممتن : ممتنة} جداً.</Rescued.stages.rescued.description>
   
   <!-- Thought_Memory, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN} -->
   <!-- EN: rescued {0} -->
-  <RescuedRelative.stages.rescued.label>أنقذ {0}</RescuedRelative.stages.rescued.label>
+  <RescuedRelative.stages.rescued.label>تم إنقاذ {0}</RescuedRelative.stages.rescued.label>
   <!-- EN: We rescued one of my relatives. Finally, I can breathe a sigh of relief. -->
   <RescuedRelative.stages.rescued.description>أنقذنا أحد أقاربي. أخيراً، يمكنني أن أتنفس الصعداء.</RescuedRelative.stages.rescued.description>
   
@@ -211,71 +211,71 @@
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: slept in the cold -->
-  <SleptInCold.stages.slept_in_the_cold.label>نام في البرد</SleptInCold.stages.slept_in_the_cold.label>
+  <SleptInCold.stages.slept_in_the_cold.label>{PAWN_gender ? نام : نامت} في البرد</SleptInCold.stages.slept_in_the_cold.label>
   <!-- EN: I had to sleep in the cold. We really need some heaters. -->
   <SleptInCold.stages.slept_in_the_cold.description>كان علي أن أنام في البرد. نحن حقاً بحاجة إلى بعض المدافئ.</SleptInCold.stages.slept_in_the_cold.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: slept in the heat -->
-  <SleptInHeat.stages.slept_in_the_heat.label>نام في الحر</SleptInHeat.stages.slept_in_the_heat.label>
+  <SleptInHeat.stages.slept_in_the_heat.label>{PAWN_gender ? نام : نامت} في الحر</SleptInHeat.stages.slept_in_the_heat.label>
   <!-- EN: I had to sleep in unbearable heat. Can't we have air conditioning? -->
   <SleptInHeat.stages.slept_in_the_heat.description>كان علي أن أنام في حر لا يطاق. ألا يمكننا الحصول على تكييف هواء؟</SleptInHeat.stages.slept_in_the_heat.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: slept on ground -->
-  <SleptOnGround.stages.slept_on_ground.label>نام على الأرض</SleptOnGround.stages.slept_on_ground.label>
+  <SleptOnGround.stages.slept_on_ground.label>{PAWN_gender ? نام : نامت} على الأرض</SleptOnGround.stages.slept_on_ground.label>
   <!-- EN: I had to sleep on the ground like an animal. -->
   <SleptOnGround.stages.slept_on_ground.description>كان علي أن أنام على الأرض مثل حيوان.</SleptOnGround.stages.slept_on_ground.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: slept outside -->
-  <SleptOutside.stages.slept_outside.label>نام في الخارج</SleptOutside.stages.slept_outside.label>
+  <SleptOutside.stages.slept_outside.label>{PAWN_gender ? نام : نامت} في الخارج</SleptOutside.stages.slept_outside.label>
   <!-- EN: I had to sleep outdoors without any protection from the elements. -->
   <SleptOutside.stages.slept_outside.description>كان علي أن أنام في العراء دون أي حماية من العوامل الجوية.</SleptOutside.stages.slept_outside.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: soaking wet -->
-  <SoakingWet.stages.soaking_wet.label>مبلل تماماً</SoakingWet.stages.soaking_wet.label>
+  <SoakingWet.stages.soaking_wet.label>{PAWN_gender ? مبلل : مبللة} تماماً</SoakingWet.stages.soaking_wet.label>
   <!-- EN: I'm soaking wet. -->
-  <SoakingWet.stages.soaking_wet.description>أنا مبلل تماماً.</SoakingWet.stages.soaking_wet.description>
+  <SoakingWet.stages.soaking_wet.description>أنا {PAWN_gender ? مبلل : مبللة} تماماً.</SoakingWet.stages.soaking_wet.description>
   
   <!-- Thought_Situational, ThoughtWorker_TravelAnticipation. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: eager to travel -->
-  <TravelAnticipation.stages.eager_to_travel.label>متشوق للسفر</TravelAnticipation.stages.eager_to_travel.label>
+  <TravelAnticipation.stages.eager_to_travel.label>{PAWN_gender ? متشوق : متشوقة} للسفر</TravelAnticipation.stages.eager_to_travel.label>
   <!-- EN: I've been preparing this caravan for a while. I'm looking forward to the upcoming journey. -->
-  <TravelAnticipation.stages.eager_to_travel.description>كنت أحضر هذه القافلة منذ فترة. أنا متطلع للرحلة القادمة.</TravelAnticipation.stages.eager_to_travel.description>
+  <TravelAnticipation.stages.eager_to_travel.description>كنت أحضر هذه القافلة منذ فترة. أنا {PAWN_gender ? متطلع : متطلعة} للرحلة القادمة.</TravelAnticipation.stages.eager_to_travel.description>
   <!-- EN: excited to travel -->
-  <TravelAnticipation.stages.excited_to_travel.label>متحمس للسفر</TravelAnticipation.stages.excited_to_travel.label>
+  <TravelAnticipation.stages.excited_to_travel.label>{PAWN_gender ? متحمس : متحمسة} للسفر</TravelAnticipation.stages.excited_to_travel.label>
   <!-- EN: So much thought and preparation have gone into this adventure. I can't wait to set off! -->
   <TravelAnticipation.stages.excited_to_travel.description>لقد بُذل الكثير من التفكير والتحضير في هذه المغامرة. لا أستطيع الانتظار للانطلاق!</TravelAnticipation.stages.excited_to_travel.description>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: was imprisoned -->
-  <WasImprisoned.stages.was_imprisoned.label>سُجن</WasImprisoned.stages.was_imprisoned.label>
+  <WasImprisoned.stages.was_imprisoned.label>{PAWN_gender ? سُجن : سُجنت}</WasImprisoned.stages.was_imprisoned.label>
   <!-- EN: The colony had me in jail for a while, like a caged animal. -->
   <WasImprisoned.stages.was_imprisoned.description>وضعتني المستعمرة في السجن لفترة، مثل حيوان في قفص.</WasImprisoned.stages.was_imprisoned.description>
   
   <!-- Thought_Memory, null. Label: PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: witnessed ally's death -->
-  <WitnessedDeathAlly.stages.witnessed_allys_death.label>شهد موت حليف</WitnessedDeathAlly.stages.witnessed_allys_death.label>
+  <WitnessedDeathAlly.stages.witnessed_allys_death.label>{PAWN_gender ? شهد : شهدت} موت حليف</WitnessedDeathAlly.stages.witnessed_allys_death.label>
   <!-- EN: I saw one of my people die. They were alive one moment, and dead the next. -->
   <WitnessedDeathAlly.stages.witnessed_allys_death.description>رأيت أحد أبناء شعبي يموت. كانوا على قيد الحياة في لحظة، وفي اللحظة التالية ماتوا.</WitnessedDeathAlly.stages.witnessed_allys_death.description>
   
   <!-- Thought_Memory, null. Label: PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: witnessed death with bloodlust -->
-  <WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.label>شهد موتاً بتعطش للدماء</WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.label>
+  <WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.label>{PAWN_gender ? شهد : شهدت} موتاً بتعطش للدماء</WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.label>
   <!-- EN: I saw someone die! That was intense! -->
   <WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.description>رأيت شخصاً يموت! كان ذلك عنيفاً!</WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.description>
   
   <!-- Thought_Memory, null. Label: PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: witnessed family member's death -->
-  <WitnessedDeathFamily.stages.witnessed_family_members_death.label>شهد موت أحد أفراد العائلة</WitnessedDeathFamily.stages.witnessed_family_members_death.label>
+  <WitnessedDeathFamily.stages.witnessed_family_members_death.label>{PAWN_gender ? شهد : شهدت} موت أحد أفراد العائلة</WitnessedDeathFamily.stages.witnessed_family_members_death.label>
   <!-- EN: I saw a member of my family die. My own flesh and blood... -->
   <WitnessedDeathFamily.stages.witnessed_family_members_death.description>رأيت أحد أفراد عائلتي يموت. لحمي ودمي...</WitnessedDeathFamily.stages.witnessed_family_members_death.description>
   
   <!-- Thought_Memory, null. Label: PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: witnessed outsider's death -->
-  <WitnessedDeathNonAlly.stages.witnessed_outsiders_death.label>شهد موت شخص غريب</WitnessedDeathNonAlly.stages.witnessed_outsiders_death.label>
+  <WitnessedDeathNonAlly.stages.witnessed_outsiders_death.label>{PAWN_gender ? شهد : شهدت} موت شخص غريب</WitnessedDeathNonAlly.stages.witnessed_outsiders_death.label>
   <!-- EN: I saw someone die. They were alive one moment, and dead the next. -->
   <WitnessedDeathNonAlly.stages.witnessed_outsiders_death.description>رأيت شخصاً يموت. كانوا على قيد الحياة في لحظة، وفي اللحظة التالية ماتوا.</WitnessedDeathNonAlly.stages.witnessed_outsiders_death.description>
   

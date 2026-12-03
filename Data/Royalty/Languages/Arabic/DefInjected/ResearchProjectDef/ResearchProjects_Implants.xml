@@ -16,7 +16,7 @@
   <ArtificialMetabolism.generalRules.rulesStrings>
     <li>subject->أيض اصطناعي</li>
     <li>subject_story->تطور لديه جوع ملتهب لدرجة أن تركيب معدة اصطناعية كان الحل الوحيد</li>
-    <li>subject_story->لم يخبر الملكة عن تركيب المعدة المعقمة، لكنه استمر كمتذوق طعامها مع ذلك</li>
+    <li>subject_story->{ANYPAWN_gender ? لم يخبر : لم تخبر} الملكة عن تركيب المعدة المعقمة، {ANYPAWN_gender ? لكنه استمر كمتذوق : لكنها استمرت كمتذوقة} طعامها مع ذلك</li>
     <li>subject_story->تطور لديه كره للطعام. قللت المعدة النووية استهلاك الطعام بشكل كبير، رغم أن النشاط الإشعاعي كان مزعجاً</li>
     <li>subject_gerund->صنع أجهزة إلكترونية حيوية متعلقة بالهضم</li>
     <li>subject_gerund->صنع أمعاء اصطناعية</li>
@@ -73,7 +73,7 @@
   -->
   <CompactWeaponry.generalRules.rulesStrings>
     <li>subject->أسلحة مدمجة</li>
-    <li>subject_story->عمل كمحقق وأنقذته شوكة الركبة المخفية أكثر من مرة</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل كمحقق وأنقذته : عملت كمحققة وأنقذتها} شوكة الركبة المخفية أكثر من مرة</li>
     <li>subject_story->أمضى صيفاً يتعافى من جرح بمخلب يد عبد هارب</li>
     <li>subject_story->كان يعمل في الأمن، يمسح الزوار عند القاعة، عندما حاول السايبورغ الدخول</li>
     <li>subject_gerund->صنع أسلحة إلكترونية حيوية مدمجة</li>
@@ -93,7 +93,7 @@
   <FleshShaping.generalRules.rulesStrings>
     <li>subject->جراحة تجميلية</li>
     <li>subject_story->أوقف الانخفاض السكاني في العالم الحضري، بتوزيع محسنات حب مجانية وعقاقير فاخرة</li>
-    <li>subject_story->تم توظيفه كرئيس مُشكّل أجساد لعيادة تجميل، وأمضى أيامـ[ANYPAWN_possessive] في صنع أطراف ممشوقة</li>
+    <li>subject_story->{ANYPAWN_gender ? تم توظيفه كرئيس مُشكّل : تم توظيفها كرئيسة مُشكّلة} أجساد لعيادة تجميل، و{ANYPAWN_gender ? أمضى : أمضت} أيامـ[ANYPAWN_possessive] في صنع أطراف ممشوقة</li>
     <li>subject_story->جمع أطفال العالم اللامع حول نار المخيم وأخبرهم قصصاً مرعبة عن استعادة أنوفهم غير التجميلية</li>
     <li>subject_gerund->صنع أجهزة إلكترونية حيوية تجميلية</li>
  </FleshShaping.generalRules.rulesStrings>
@@ -191,7 +191,7 @@
     <li>subject->أطراف اصطناعية متخصصة</li>
     <li>subject_story->قابل المزارعين المرتبطين بعقود خدمة في عالم إقطاعي، قبل وبعد تركيب أيدي الحقل لهم</li>
     <li>subject_story->شاهد مقاتل حفرة مزوداً بمخلب طاقة يواجه عامل منجم بذراعي مثقاب</li>
-    <li>subject_story->عمل كجراح على الحافة، مستبدلاً الأذرع المفقودة بكل شيء من اليد الخشبية إلى مخلب الطاقة</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل كجراح : عملت كجراحة} على الحافة، {ANYPAWN_gender ? مستبدلاً : مستبدلةً} الأذرع المفقودة بكل شيء من اليد الخشبية إلى مخلب الطاقة</li>
     <li>subject_gerund->صنع أذرع إلكترونية حيوية متخصصة</li>
  </SpecializedLimbs.generalRules.rulesStrings>
   

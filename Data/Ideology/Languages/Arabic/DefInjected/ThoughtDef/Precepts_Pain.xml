@@ -17,6 +17,6 @@
   <!-- EN: mind-shattering pain -->
   <Pain_Idealized.stages.mindshattering_pain.label>ألم مدمّر للعقل</Pain_Idealized.stages.mindshattering_pain.label>
   <!-- EN: The pain makes me sublime! I wish to become it! -->
-  <Pain_Idealized.stages.mindshattering_pain.description>الألم يجعلني سامياً! أتمنى أن أتحول إلى الألم نفسه!</Pain_Idealized.stages.mindshattering_pain.description>
+  <Pain_Idealized.stages.mindshattering_pain.description>الألم يجعلني {PAWN_gender ? سامياً : سامية}! أتمنى أن أتحول إلى الألم نفسه!</Pain_Idealized.stages.mindshattering_pain.description>
   
 </LanguageData>

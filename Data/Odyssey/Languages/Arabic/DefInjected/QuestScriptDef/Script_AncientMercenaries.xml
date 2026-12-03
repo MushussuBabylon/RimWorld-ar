@@ -7,7 +7,7 @@
     <li>location(atLandmark==false)->The soldiers are hiding out in an ancient structure.</li>
   -->
   <OpportunitySite_AncientMercenaries.questDescriptionRules.rulesStrings>
-    <li>questDescription->[discoveryMethod] موقع سرية سيئة السمعة من المرتزقة. ينتمي هؤلاء الجنود القدماء إلى حقبة منسية منذ زمن بعيد في تاريخ الكوكب. وقد استيقظوا مؤخراً من السبات التجميدي ويثيرون الاضطراب في المنطقة.\n\nيقود السرية [LEADER_nameDef]، الذي يمتلك سلاحاً فريداً [WEAPON_quality]. وتضم المجموعة:\n\n[mercenaryList]\n\nإذا تمكنت من أسر القائد أو قتله، فبإمكانك الاستيلاء على السلاح الفريد.\n\n[location]</li>
+    <li>questDescription->[discoveryMethod] موقع سرية سيئة السمعة من المرتزقة. ينتمي هؤلاء الجنود القدماء إلى حقبة منسية منذ زمن بعيد في تاريخ الكوكب. وقد استيقظوا مؤخراً من السبات التجميدي ويثيرون الاضطراب في المنطقة.\n\nيقود السرية [LEADER_nameDef]، {LEADER_gender ? الذي يمتلك : التي تمتلك} سلاحاً فريداً [WEAPON_quality]. وتضم المجموعة:\n\n[mercenaryList]\n\nإذا تمكنت من أسر القائد أو قتله، فبإمكانك الاستيلاء على السلاح الفريد.\n\n[location]</li>
     <li>location(atLandmark==true)->الجنود مختبئون في مبنى قديم في [landmarkName].</li>
     <li>location(atLandmark==false)->الجنود مختبئون في مبنى قديم.</li>
  </OpportunitySite_AncientMercenaries.questDescriptionRules.rulesStrings>

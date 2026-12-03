@@ -19,7 +19,7 @@
   <ShipBasics.generalRules.rulesStrings>
     <li>subject->الهندسة الإنشائية لسفن الفضاء</li>
     <li>subject_story->قام بتجنيد مهندسي سفن فضاء لأسطول من العوالم اللامعة</li>
-    <li>subject_story->كان مصمماً إنشائياً في حي بناء السفن لعالم حضري</li>
+    <li>subject_story->{ANYPAWN_gender ? كان مصمماً إنشائياً : كانت مصممة إنشائية} في حي بناء السفن لعالم حضري</li>
     <li>subject_story->حصد حطام السفن في حزام الحطام الخاص بعالم ميت</li>
     <li>subject_gerund->بناء هياكل سفن الفضاء</li>
  </ShipBasics.generalRules.rulesStrings>
@@ -123,7 +123,7 @@
   <ShipSensorCluster.generalRules.rulesStrings>
     <li>subject->الملاحة بين النجوم</li>
     <li>subject_story->استخدم نماذج أولية لمستشعرات سفينة فضاء لاكتشاف كويكب قادم بمستوى انقراض وإخلاء الكوكب</li>
-    <li>subject_story->عُين كملاح وطبّاخ على يخت نجومي لعالم لامع</li>
+    <li>subject_story->{ANYPAWN_gender ? عُين كملاح وطبّاخ : عُينت كملاحة وطبّاخة} على يخت نجومي لعالم لامع</li>
     <li>subject_story->حسّن تصميم المستشعرات بعيدة المدى، مما زاد من فائدتها</li>
     <li>subject_gerund->الملاحة في الفضاء بين النجوم</li>
     <li>subject_gerund->بناء مستشعرات سفن الفضاء</li>

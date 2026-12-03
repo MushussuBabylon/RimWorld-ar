@@ -15,10 +15,10 @@
   -->
   <AdvancedPsychicRituals.generalRules.rulesStrings>
     <li>subject->طقوس نفسية متقدمة</li>
-    <li>subject_story->أُدخل إلى حلقة طائفة</li>
-    <li>subject_story->التقى بزعيم طائفة منفي تباهى بأسراره بسعادة</li>
-    <li>subject_story->عمّق فهمـ[ANYPAWN_possessive] للتضحية الطقسية</li>
-    <li>subject_story->عُيّن أستاذاً للتاريخ النفسي في جامعة إكس</li>
+    <li>subject_story->{ANYPAWN_gender ? أُدخل : أُدخلت} إلى حلقة طائفة</li>
+    <li>subject_story->{ANYPAWN_gender ? التقى : التقت} بزعيم طائفة منفي تباهى بأسراره بسعادة</li>
+    <li>subject_story->{ANYPAWN_gender ? عمّق : عمّقت} فهمـ[ANYPAWN_possessive] للتضحية الطقسية</li>
+    <li>subject_story->{ANYPAWN_gender ? عُيّن أستاذاً : عُيّنت أستاذةً} للتاريخ النفسي في جامعة إكس</li>
     <li>subject_gerund->أداء طقوس نفسية متقدمة</li>
  </AdvancedPsychicRituals.generalRules.rulesStrings>
   
@@ -37,10 +37,10 @@
   -->
   <AtmosphericHeater.generalRules.rulesStrings>
     <li>subject->التسخين بالبايوفيرايت</li>
-    <li>subject_story->طوّر محطات حرارية أرضية قديمة</li>
-    <li>subject_story->درس الحرارة الصادرة عن المعادن الحيوية</li>
-    <li>subject_story->بحث في السعة المستحيلة لتخزين الطاقة بتقنية الآركوتيك</li>
-    <li>subject_story->فحص أنظمة التدفئة الأرضية في العوالم الجليدية الكثيفة السكان</li>
+    <li>subject_story->{ANYPAWN_gender ? طوّر : طوّرت} محطات حرارية أرضية قديمة</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الحرارة الصادرة عن المعادن الحيوية</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في السعة المستحيلة لتخزين الطاقة بتقنية الآركوتيك</li>
+    <li>subject_story->{ANYPAWN_gender ? فحص : فحصت} أنظمة التدفئة الأرضية في العوالم الجليدية الكثيفة السكان</li>
     <li>subject_gerund->التدفئة بالبايوفيرايت</li>
     <li>subject_gerund->بناء مدافئ تعمل بوقود البايوفيرايت</li>
  </AtmosphericHeater.generalRules.rulesStrings>
@@ -62,11 +62,11 @@
   -->
   <BasicPsychicRituals.generalRules.rulesStrings>
     <li>subject->طقوس نفسية</li>
-    <li>subject_story->درس طقوس أتباع هوراكس</li>
-    <li>subject_story->أعاد بناء مذابح بدائية</li>
-    <li>subject_story->أرسى أسس التواصل النفسي</li>
-    <li>subject_story->شاهد طقس استفزاز الفراغ يفشل في عالم الموت</li>
-    <li>subject_story->تناجى مع شظية آركوتيك فوق عمود صحراوي</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} طقوس أتباع هوراكس</li>
+    <li>subject_story->{ANYPAWN_gender ? أعاد : أعادت} بناء مذابح بدائية</li>
+    <li>subject_story->{ANYPAWN_gender ? أرسى : أرست} أسس التواصل النفسي</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} طقس استفزاز الفراغ يفشل في عالم الموت</li>
+    <li>subject_story->{ANYPAWN_gender ? تناجى : تناجت} مع شظية آركوتيك فوق عمود صحراوي</li>
     <li>subject_gerund->إقامة طقوس نفسية</li>
     <li>subject_gerund->إنشاء أماكن للطقوس</li>
     <li>subject_gerund->استفزاز كيانات الفراغ</li>
@@ -86,10 +86,10 @@
   -->
   <BioferriteExtraction.generalRules.rulesStrings>
     <li>subject->استخراج البايوفيرايت</li>
-    <li>subject_story->استخلص مركباً عضوياً من عينة لحم سريعة التحول</li>
-    <li>subject_story->نزع لحم شجرة النذير وسلقه</li>
-    <li>subject_story->حقق في تقارير عن ظاهرة آركوتيكية</li>
-    <li>subject_story->اكتشف معدناً عضوياً جديداً</li>
+    <li>subject_story->{ANYPAWN_gender ? استخلص : استخلصت} مركباً عضوياً من عينة لحم سريعة التحول</li>
+    <li>subject_story->{ANYPAWN_gender ? نزع : نزعت} لحم شجرة النذير {ANYPAWN_gender ? وسلقه : وسلقته}</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في تقارير عن ظاهرة آركوتيكية</li>
+    <li>subject_story->{ANYPAWN_gender ? اكتشف : اكتشفت} معدناً عضوياً جديداً</li>
     <li>subject_gerund->استخراج البايوفيرايت</li>
  </BioferriteExtraction.generalRules.rulesStrings>
   
@@ -109,11 +109,11 @@
   -->
   <BioferriteGenerator.generalRules.rulesStrings>
     <li>subject->توليد الطاقة بالبايوفيرايت</li>
-    <li>subject_story->تدرّب على استخدام مصادر طاقة مبتكرة</li>
-    <li>subject_story->استكشف استخدام الوقود القائم على المعادن والألياف</li>
-    <li>subject_story->اكتشف شغفاً بالنار والأشياء التي تحترق</li>
-    <li>subject_story->عمل تقنياً يصون أنظمة الطاقة المدارية</li>
-    <li>subject_story->صهر الحياة البرية في نظام كوكبي كاملاً للحصول على الوقود</li>
+    <li>subject_story->{ANYPAWN_gender ? تدرّب : تدرّبت} على استخدام مصادر طاقة مبتكرة</li>
+    <li>subject_story->{ANYPAWN_gender ? استكشف : استكشفت} استخدام الوقود القائم على المعادن والألياف</li>
+    <li>subject_story->{ANYPAWN_gender ? اكتشف : اكتشفت} شغفاً بالنار والأشياء التي تحترق</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل تقنياً يصون : عملت تقنيةً تصون} أنظمة الطاقة المدارية</li>
+    <li>subject_story->{ANYPAWN_gender ? صهر : صهرت} الحياة البرية في نظام كوكبي كاملاً للحصول على الوقود</li>
     <li>subject_gerund->بناء مولدات تعمل بالبايوفيرايت</li>
     <li>subject_gerund->تشغيل المولدات باستخدام البايوفيرايت</li>
  </BioferriteGenerator.generalRules.rulesStrings>
@@ -132,10 +132,10 @@
   -->
   <BioferriteHarvesting.generalRules.rulesStrings>
     <li>subject->البايوفيرايت</li>
-    <li>subject_story->حقق في مادة ليفية غريبة شبيهة بالمعدن</li>
-    <li>subject_story->أجرى تشريحاً على جثة غولية</li>
-    <li>subject_story->عثر على مخبأ من المعادن العضوية</li>
-    <li>subject_story->راقب حياة برية غريبة موبوءة بالمعدن</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في مادة ليفية غريبة شبيهة بالمعدن</li>
+    <li>subject_story->{ANYPAWN_gender ? أجرى : أجرت} تشريحاً على جثة غولية</li>
+    <li>subject_story->{ANYPAWN_gender ? عثر : عثرت} على مخبأ من المعادن العضوية</li>
+    <li>subject_story->{ANYPAWN_gender ? راقب : راقبت} حياة برية غريبة موبوءة بالمعدن</li>
     <li>subject_gerund->حصاد البايوفيرايت</li>
  </BioferriteHarvesting.generalRules.rulesStrings>
   
@@ -155,10 +155,10 @@
   <BioferriteIgnition.generalRules.rulesStrings>
     <li>subject->احتراق البايوفيرايت</li>
     <li>subject->أسلحة البايوفيرايت</li>
-    <li>subject_story->عمل في منصة استخراج على كويكب آركوتيك</li>
-    <li>subject_story->بحث في نقاط احتراق المواد الغريبة</li>
-    <li>subject_story->انضم إلى ذراع الأبحاث في شركة أسلحة بعالم عسكري</li>
-    <li>subject_story->أزال ألغاماً حيوية في صحراء آركوتيك</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في منصة استخراج على كويكب آركوتيك</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في نقاط احتراق المواد الغريبة</li>
+    <li>subject_story->{ANYPAWN_gender ? انضم : انضمت} إلى ذراع الأبحاث في شركة أسلحة بعالم عسكري</li>
+    <li>subject_story->{ANYPAWN_gender ? أزال : أزالت} ألغاماً حيوية في صحراء آركوتيك</li>
     <li>subject_gerund->بناء أسلحة قائمة على البايوفيرايت</li>
  </BioferriteIgnition.generalRules.rulesStrings>
   
@@ -177,11 +177,11 @@
   -->
   <BioferriteShaping.generalRules.rulesStrings>
     <li>subject->تشكيل البايوفيرايت</li>
-    <li>subject_story->تعلم تقنيات فريدة للقولبة والنحت</li>
-    <li>subject_story->تدرّب على التشكيل بالحرارة</li>
-    <li>subject_story->عمل في مسبك للمواد الغريبة</li>
-    <li>subject_story->ساعد عالم مواد آركوتيك </li>
-    <li>subject_story->درس تشكّل القطع الأثرية الآركوتيكية</li>
+    <li>subject_story->{ANYPAWN_gender ? تعلم : تعلمت} تقنيات فريدة للقولبة والنحت</li>
+    <li>subject_story->{ANYPAWN_gender ? تدرّب : تدرّبت} على التشكيل بالحرارة</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في مسبك للمواد الغريبة</li>
+    <li>subject_story->{ANYPAWN_gender ? ساعد : ساعدت} عالم مواد آركوتيك </li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} تشكّل القطع الأثرية الآركوتيكية</li>
     <li>subject_gerund->تشكيل البايوفيرايت</li>
  </BioferriteShaping.generalRules.rulesStrings>
   
@@ -199,9 +199,9 @@
   -->
   <BlissLobotomy.generalRules.rulesStrings>
     <li>subject->استئصال الفص الجبهي</li>
-    <li>subject_story->خضع في النهاية لاستئصال الفص الجبهي بسبب جرائم فكرية ضد الدولة</li>
-    <li>subject_story->أعاد تأهيل القلة الناجية من تجربة إلدوف</li>
-    <li>subject_story->تدرّب كجراح مخ وحلاق</li>
+    <li>subject_story->{ANYPAWN_gender ? خضع : خضعت} في النهاية لاستئصال الفص الجبهي بسبب جرائم فكرية ضد الدولة</li>
+    <li>subject_story->{ANYPAWN_gender ? أعاد : أعادت} تأهيل القلة الناجية من تجربة إلدوف</li>
+    <li>subject_story->{ANYPAWN_gender ? تدرّب كجراح مخ وحلاق : تدرّبت كجراحة مخ وحلاقة}</li>
     <li>subject_gerund->إجراء عمليات استئصال الفص الجبهي</li>
     <li>subject_gerund->استئصال أنسجة الدماغ</li>
  </BlissLobotomy.generalRules.rulesStrings>
@@ -220,10 +220,10 @@
   -->
   <BloodRain.generalRules.rulesStrings>
     <li>subject->مطر الدم</li>
-    <li>subject_story->حقق في أساطير ربوبية قديمة عن هطول المواد العضوية</li>
-    <li>subject_story->درس المسارات العصبية للمصابين بالغضب</li>
-    <li>subject_story->أخذ عينات من تدفقات السائل النفسي في عالم إكس المتسامي</li>
-    <li>subject_story->تعرض لوابل من السائل النفسي وامتلأ بغضب لا يمكن السيطرة عليه</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في أساطير ربوبية قديمة عن هطول المواد العضوية</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} المسارات العصبية للمصابين بالغضب</li>
+    <li>subject_story->{ANYPAWN_gender ? أخذ : أخذت} عينات من تدفقات السائل النفسي في عالم إكس المتسامي</li>
+    <li>subject_story->{ANYPAWN_gender ? تعرض : تعرضت} لوابل من السائل النفسي {ANYPAWN_gender ? وامتلأ : وامتلأت} بغضب لا يمكن السيطرة عليه</li>
     <li>subject_gerund->التسبب في هطول مطر من الدم</li>
  </BloodRain.generalRules.rulesStrings>
   
@@ -242,10 +242,10 @@
   -->
   <Brainwipe.generalRules.rulesStrings>
     <li>subject->محو العقل</li>
-    <li>subject_story->درس قصصاً عن فقدان الذاكرة العرضي</li>
-    <li>subject_story->عمل في عيادة مع الناجين من إصابات الدماغ</li>
-    <li>subject_story->بحث في المسارات العصبية لفاقدي الذاكرة</li>
-    <li>subject_story->أدار منشأة لغسل الأدمغة بعد الحروب المنسية</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} قصصاً عن فقدان الذاكرة العرضي</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في عيادة مع الناجين من إصابات الدماغ</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في المسارات العصبية لفاقدي الذاكرة</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} منشأة لغسل الأدمغة بعد الحروب المنسية</li>
     <li>subject_gerund->محو عقل شخص</li>
     <li>subject_gerund->إقامة طقس لمحو عقل شخص</li>
  </Brainwipe.generalRules.rulesStrings>
@@ -266,10 +266,10 @@
   -->
   <Chronophagy.generalRules.rulesStrings>
     <li>subject->أكل الزمن</li>
-    <li>subject_story->درس التنكس المرتبط بالعمر</li>
-    <li>subject_story->نسخ تدميرياً بنى سليمة من كائن إلى آخر</li>
-    <li>subject_story->نظّر حول الطقوس المختلفة التي تتيحها الآركوتيك المشبعة</li>
-    <li>subject_story->راقب علاجات إطالة العمر للأثرياء في عيادات العالم اللامع</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} التنكس المرتبط بالعمر</li>
+    <li>subject_story->{ANYPAWN_gender ? نسخ : نسخت} تدميرياً بنى سليمة من كائن إلى آخر</li>
+    <li>subject_story->{ANYPAWN_gender ? نظّر : نظّرت} حول الطقوس المختلفة التي تتيحها الآركوتيك المشبعة</li>
+    <li>subject_story->{ANYPAWN_gender ? راقب : راقبت} علاجات إطالة العمر للأثرياء في عيادات العالم اللامع</li>
     <li>subject_gerund->سرقة الشباب</li>
     <li>subject_gerund->استحضار أكل الزمن</li>
     <li>subject_gerund->إقامة طقس أكل الزمن</li>
@@ -290,10 +290,10 @@
   -->
   <DeadlifeDust.generalRules.rulesStrings>
     <li>subject->غبار الحياة الميتة</li>
-    <li>subject_story->صنّع نظام نشر هباء للروبوتات النانوية</li>
-    <li>subject_story->استخدم أجهزة طرد مركزي ذرية لفصل درجات مختلفة من الآركايت</li>
-    <li>subject_story->شاهد هجوماً مميتاً لمترنحين في مقطع مصور من عالم حضري</li>
-    <li>subject_story->طوّر جهاز تحكم بالآركايت بأنظمة تمييز صديق/عدو ذاتية الضبط</li>
+    <li>subject_story->{ANYPAWN_gender ? صنّع : صنّعت} نظام نشر هباء للروبوتات النانوية</li>
+    <li>subject_story->{ANYPAWN_gender ? استخدم : استخدمت} أجهزة طرد مركزي ذرية لفصل درجات مختلفة من الآركايت</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} هجوماً مميتاً لمترنحين في مقطع مصور من عالم حضري</li>
+    <li>subject_story->{ANYPAWN_gender ? طوّر : طوّرت} جهاز تحكم بالآركايت بأنظمة تمييز صديق/عدو ذاتية الضبط</li>
     <li>subject_gerund->صنع غبار الحياة الميتة</li>
     <li>subject_gerund->نشر الآركايتات لصنع المترنحين</li>
  </DeadlifeDust.generalRules.rulesStrings>
@@ -313,10 +313,10 @@
   -->
   <DeathRefusal.generalRules.rulesStrings>
     <li>subject->استحضار رفض الموت</li>
-    <li>subject_story->حقق في حكايات النجاة المستحيلة</li>
-    <li>subject_story->شهد اللحظات الأخيرة لضحايا المعركة الأخيرة السابعة الكثيرين</li>
-    <li>subject_story->شارك في محاولة إحياء النبي الأول لأكسهور</li>
-    <li>subject_story->جمع أدلة على رفض الموت في مكتبات عالم مركزي</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في حكايات النجاة المستحيلة</li>
+    <li>subject_story->{ANYPAWN_gender ? شهد : شهدت} اللحظات الأخيرة لضحايا المعركة الأخيرة السابعة الكثيرين</li>
+    <li>subject_story->{ANYPAWN_gender ? شارك : شاركت} في محاولة إحياء النبي الأول لأكسهور</li>
+    <li>subject_story->{ANYPAWN_gender ? جمع : جمعت} أدلة على رفض الموت في مكتبات عالم مركزي</li>
     <li>subject_gerund->درء الموت</li>
     <li>subject_gerund->إقامة طقس لتوبيخ الموت</li>
  </DeathRefusal.generalRules.rulesStrings>
@@ -338,10 +338,10 @@
   <DisruptorFlares.generalRules.rulesStrings>
     <li>subject->مشاعل البايوفيرايت</li>
     <li>subject->الإضاءة قصيرة الأمد</li>
-    <li>subject_story->درس الطيف الكهرومغناطيسي غير المرئي</li>
-    <li>subject_story->عطّل مراكز الإبصار لدى أفراد التجربة</li>
-    <li>subject_story->درس تقنيات التلألؤ الحيوي لدى حيوانات عالم ليلي</li>
-    <li>subject_story->ضيّق الطيف الكهرومغناطيسي لانبعاثات طاقة الآركايت</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الطيف الكهرومغناطيسي غير المرئي</li>
+    <li>subject_story->{ANYPAWN_gender ? عطّل : عطّلت} مراكز الإبصار لدى أفراد التجربة</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} تقنيات التلألؤ الحيوي لدى حيوانات عالم ليلي</li>
+    <li>subject_story->{ANYPAWN_gender ? ضيّق : ضيّقت} الطيف الكهرومغناطيسي لانبعاثات طاقة الآركايت</li>
     <li>subject_gerund->تعزيز الرؤية مؤقتاً</li>
     <li>subject_gerund->صنع مشاعل البايوفيرايت</li>
  </DisruptorFlares.generalRules.rulesStrings>
@@ -361,10 +361,10 @@
   -->
   <Electroharvester.generalRules.rulesStrings>
     <li>subject->توليد الطاقة المستمدة من الكيانات</li>
-    <li>subject_story->بحث في مضخات الأيونات في أغشية الخلايا</li>
-    <li>subject_story->درس حياة الأنقليس الكهربائي الأرضي النادر</li>
-    <li>subject_story->استفز الآركايتات ودرس خرجها الحراري</li>
-    <li>subject_story->نظّر حول الإمكانات الطاقية للآركوتيك</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في مضخات الأيونات في أغشية الخلايا</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} حياة الأنقليس الكهربائي الأرضي النادر</li>
+    <li>subject_story->{ANYPAWN_gender ? استفز : استفزت} الآركايتات {ANYPAWN_gender ? ودرس : ودرست} خرجها الحراري</li>
+    <li>subject_story->{ANYPAWN_gender ? نظّر : نظّرت} حول الإمكانات الطاقية للآركوتيك</li>
     <li>subject_gerund->الحصاد من الكيانات</li>
     <li>subject_gerund->بناء حاصدات كهربائية</li>
  </Electroharvester.generalRules.rulesStrings>
@@ -384,10 +384,10 @@
   -->
   <EntityContainment.generalRules.rulesStrings>
     <li>subject->احتواء الكيانات</li>
-    <li>subject_story->عمل في منشأة أبحاث على عالم سجن</li>
-    <li>subject_story->أُسر على عالم سجن</li>
-    <li>subject_story->عمل مع حركة حرب عصابات لاقتحام مرافق الاحتجاز</li>
-    <li>subject_story->بنى مصانع تعليب اللحوم في سلاسل عوالم الديناصورات</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في منشأة أبحاث على عالم سجن</li>
+    <li>subject_story->{ANYPAWN_gender ? أُسر : أُسرت} على عالم سجن</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} مع حركة حرب عصابات لاقتحام مرافق الاحتجاز</li>
+    <li>subject_story->{ANYPAWN_gender ? بنى : بنت} مصانع تعليب اللحوم في سلاسل عوالم الديناصورات</li>
     <li>subject_gerund->احتواء الكيانات</li>
     <li>subject_gerund->بناء منشآت احتواء الكيانات</li>
  </EntityContainment.generalRules.rulesStrings>
@@ -407,10 +407,10 @@
   -->
   <FrenzyInducer.generalRules.rulesStrings>
     <li>subject->محفزات الهياج الآركوتيكية</li>
-    <li>subject_story->عمل معالجاً تحفيزياً</li>
-    <li>subject_story->قرع الطبول على سفينة تجديف في عالم متوحش</li>
-    <li>subject_story->بحث في تأثيرات حقول الآركوتيك المتنوعة على الوعي البشري</li>
-    <li>subject_story->أدار محطة موسيقى ترانس في نادٍ سري تحت الأرض في عالم حضري</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل معالجاً تحفيزياً : عملت معالجةً تحفيزيةً}</li>
+    <li>subject_story->{ANYPAWN_gender ? قرع : قرعت} الطبول على سفينة تجديف في عالم متوحش</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في تأثيرات حقول الآركوتيك المتنوعة على الوعي البشري</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} محطة موسيقى ترانس في نادٍ سري تحت الأرض في عالم حضري</li>
     <li>subject_gerund->إحداث الهياج</li>
     <li>subject_gerund->بناء محفزات الهياج من الآركوتيك</li>
  </FrenzyInducer.generalRules.rulesStrings>
@@ -428,9 +428,9 @@
   -->
   <GhoulEnhancements.generalRules.rulesStrings>
     <li>subject->تحسينات الغول</li>
-    <li>subject_story->أجرى تجارب على الموتى ومن ماتوا مرتين</li>
-    <li>subject_story->زرع عناصر أكثر غرابة في الغيلان</li>
-    <li>subject_story->بحث في أطراف اصطناعية أكثر تعقيداً للغيلان</li>
+    <li>subject_story->{ANYPAWN_gender ? أجرى : أجرت} تجارب على الموتى ومن ماتوا مرتين</li>
+    <li>subject_story->{ANYPAWN_gender ? زرع : زرعت} عناصر أكثر غرابة في الغيلان</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في أطراف اصطناعية أكثر تعقيداً للغيلان</li>
     <li>subject_gerund->تحسين غول بأطراف اصطناعية من البايوفيرايت</li>
  </GhoulEnhancements.generalRules.rulesStrings>
   
@@ -448,9 +448,9 @@
   -->
   <GhoulInfusion.generalRules.rulesStrings>
     <li>subject->صنع الغول</li>
-    <li>subject_story->زوّد صراعات العوالم الحضرية بسكان محكومين من عالم سجن</li>
-    <li>subject_story->عسكر حقن الآركايت ضمن برنامج تجريبي</li>
-    <li>subject_story->درس الحياة الميتة المتوحشة في أطلال عالم ميت</li>
+    <li>subject_story->{ANYPAWN_gender ? زوّد : زوّدت} صراعات العوالم الحضرية بسكان محكومين من عالم سجن</li>
+    <li>subject_story->{ANYPAWN_gender ? عسكر : عسكرت} حقن الآركايت ضمن برنامج تجريبي</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الحياة الميتة المتوحشة في أطلال عالم ميت</li>
     <li>subject_gerund->حقن شظية آركوتيك في شخص حي</li>
     <li>subject_gerund->صنع غول</li>
  </GhoulInfusion.generalRules.rulesStrings>
@@ -470,10 +470,10 @@
   -->
   <GhoulResurrection.generalRules.rulesStrings>
     <li>subject->إحياء الغول</li>
-    <li>subject_story->طوّر طريقة جديدة لإحياء الغيلان</li>
-    <li>subject_story->حقن الجثث بمركبات آركوتيك متنوعة</li>
-    <li>subject_story->بحث في تأثير تركيزات الآركوتيك الأعلى على الغيلان</li>
-    <li>subject_story->شهد إحياء غول مراراً</li>
+    <li>subject_story->{ANYPAWN_gender ? طوّر : طوّرت} طريقة جديدة لإحياء الغيلان</li>
+    <li>subject_story->{ANYPAWN_gender ? حقن : حقنت} الجثث بمركبات آركوتيك متنوعة</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في تأثير تركيزات الآركوتيك الأعلى على الغيلان</li>
+    <li>subject_story->{ANYPAWN_gender ? شهد : شهدت} إحياء غول مراراً</li>
     <li>subject_gerund->إحياء غول</li>
     <li>subject_gerund->تخليق مصل لإحياء الغيلان</li>
  </GhoulResurrection.generalRules.rulesStrings>
@@ -492,10 +492,10 @@
   -->
   <InsanityWeaponry.generalRules.rulesStrings>
     <li>subject->أسلحة الجنون الآركوتيكية</li>
-    <li>subject_story->استكشف الحرب النفسية لأطروحتـ[ANYPAWN_possessive]</li>
-    <li>subject_story->شاهد كتيبة إمبراطورية تنهزم وتعلم قيمة الخوف</li>
-    <li>subject_story->عمل في مصحة لضحايا الآركوتيك</li>
-    <li>subject_story->شرّح حيوانات برية موبوءة بالآركايت وهي حية لفهم التأثيرات على دماغ الثدييات</li>
+    <li>subject_story->{ANYPAWN_gender ? استكشف : استكشفت} الحرب النفسية لأطروحتـ[ANYPAWN_possessive]</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} كتيبة إمبراطورية تنهزم {ANYPAWN_gender ? وتعلم : وتعلمت} قيمة الخوف</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في مصحة لضحايا الآركوتيك</li>
+    <li>subject_story->{ANYPAWN_gender ? شرّح : شرّحت} حيوانات برية موبوءة بالآركايت وهي حية لفهم التأثيرات على دماغ الثدييات</li>
     <li>subject_gerund->إعادة هيكلة الآركوتيك إلى أسلحة تسبب الجنون</li>
  </InsanityWeaponry.generalRules.rulesStrings>
   
@@ -513,10 +513,10 @@
   -->
   <JuggernautSerum.generalRules.rulesStrings>
     <li>subject->مصل الجبار</li>
-    <li>subject_story->مُنع من دوريات العالم المركزي بعد أن ضُبط [ANYPAWN_pronoun] وهو يعطي فريقاً مصل الجبار كمنشّط</li>
-    <li>subject_story->أعطى الجنود مصل الجبار عندما نفدت ذخيرتهم</li>
-    <li>subject_story->بحث في استخدام المصل بين قطاعات البناء الخاضعة لعقود العبودية</li>
-    <li>subject_story->سقط في برميل من مصل الجبار</li>
+    <li>subject_story->{ANYPAWN_gender ? مُنع : مُنعت} من دوريات العالم المركزي بعد أن {ANYPAWN_gender ? ضُبط : ضُبطت} [ANYPAWN_pronoun] {ANYPAWN_gender ? وهو يعطي : وهي تعطي} فريقاً مصل الجبار كمنشّط</li>
+    <li>subject_story->{ANYPAWN_gender ? أعطى : أعطت} الجنود مصل الجبار عندما نفدت ذخيرتهم</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في استخدام المصل بين قطاعات البناء الخاضعة لعقود العبودية</li>
+    <li>subject_story->{ANYPAWN_gender ? سقط : سقطت} في برميل من مصل الجبار</li>
     <li>subject_gerund->تخليق مصل الجبار</li>
  </JuggernautSerum.generalRules.rulesStrings>
   
@@ -534,10 +534,10 @@
   -->
   <MetalbloodSerum.generalRules.rulesStrings>
     <li>subject->مصل الدم المعدني</li>
-    <li>subject_story->بحث في السوائل التفاعلية لاستخدامها في دروع العوالم العسكرية</li>
-    <li>subject_story->كان رائداً مبكراً في تقنيات استبدال الدم</li>
-    <li>subject_story->اكتشف موزع دم معدني على عالم ميت مقفر</li>
-    <li>subject_story->نشر قاذفات اللهب ضد ميليشيا تستخدم الدم المعدني</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في السوائل التفاعلية لاستخدامها في دروع العوالم العسكرية</li>
+    <li>subject_story->{ANYPAWN_gender ? كان رائداً مبكراً : كانت رائدةً مبكرةً} في تقنيات استبدال الدم</li>
+    <li>subject_story->{ANYPAWN_gender ? اكتشف : اكتشفت} موزع دم معدني على عالم ميت مقفر</li>
+    <li>subject_story->{ANYPAWN_gender ? نشر : نشرت} قاذفات اللهب ضد ميليشيا تستخدم الدم المعدني</li>
     <li>subject_gerund->تخليق مصل الدم المعدني</li>
  </MetalbloodSerum.generalRules.rulesStrings>
   
@@ -555,10 +555,10 @@
   -->
   <MindNumbSerum.generalRules.rulesStrings>
     <li>subject->مصل تخدير العقل</li>
-    <li>subject_story->خرّب عرضاً عاطفياً بتخدير المغني الرئيسي سراً</li>
-    <li>subject_story->ضخ جرعة منخفضة من مصل تخدير العقل في إمدادات مياه مصحة</li>
-    <li>subject_story->وزّع مصل تخدير العقل على صغار الجنود قبل المعركة وبعدها</li>
-    <li>subject_story->حقق في استخدام الآركوتيك لتخدير الألم</li>
+    <li>subject_story->{ANYPAWN_gender ? خرّب : خرّبت} عرضاً عاطفياً بتخدير المغني الرئيسي سراً</li>
+    <li>subject_story->{ANYPAWN_gender ? ضخ : ضخّت} جرعة منخفضة من مصل تخدير العقل في إمدادات مياه مصحة</li>
+    <li>subject_story->{ANYPAWN_gender ? وزّع : وزّعت} مصل تخدير العقل على صغار الجنود قبل المعركة وبعدها</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في استخدام الآركوتيك لتخدير الألم</li>
     <li>subject_gerund->تخليق مصل تخدير العقل</li>
  </MindNumbSerum.generalRules.rulesStrings>
   
@@ -580,11 +580,11 @@
   <MutationWeaponry.generalRules.rulesStrings>
     <li>subject->استحداث الطفرات</li>
     <li>subject->أسلحة الطفرة الآركوتيكية</li>
-    <li>subject_story->حلم بحياة جديدة مشبعة بالآركايت</li>
-    <li>subject_story->شهد الآركوتيك وهي تشوّه الحياة النباتية</li>
-    <li>subject_story->جرّب أسلحة جديدة</li>
-    <li>subject_story->درس الحياة الجديدة على العوالم المتسامية</li>
-    <li>subject_story->نمّى حياة قائمة على الآركايت في المختبر</li>
+    <li>subject_story->{ANYPAWN_gender ? حلم : حلمت} بحياة جديدة مشبعة بالآركايت</li>
+    <li>subject_story->{ANYPAWN_gender ? شهد : شهدت} الآركوتيك وهي تشوّه الحياة النباتية</li>
+    <li>subject_story->{ANYPAWN_gender ? جرّب : جرّبت} أسلحة جديدة</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الحياة الجديدة على العوالم المتسامية</li>
+    <li>subject_story->{ANYPAWN_gender ? نمّى : نمّت} حياة قائمة على الآركايت في المختبر</li>
     <li>subject_gerund->إحداث الطفرات</li>
     <li>subject_gerund->إعادة هيكلة الآركوتيك إلى أسلحة تسبب الطفرات</li>
  </MutationWeaponry.generalRules.rulesStrings>
@@ -606,10 +606,10 @@
   <NeurosisPulse.generalRules.rulesStrings>
     <li>subject->نبضة العصاب</li>
     <li>subject->حتمية العمل</li>
-    <li>subject_story->انضم إلى طائفة عمال في عالم حضري</li>
-    <li>subject_story->شعر بالضغط النفسي لطقس أثناء العمل</li>
-    <li>subject_story->درس المسارات العصبية للعصابيين</li>
-    <li>subject_story->حقق في التقاطع بين أنماط الإدارة وطقوس الطوائف</li>
+    <li>subject_story->{ANYPAWN_gender ? انضم : انضمت} إلى طائفة عمال في عالم حضري</li>
+    <li>subject_story->{ANYPAWN_gender ? شعر : شعرت} بالضغط النفسي لطقس أثناء العمل</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} المسارات العصبية للعصابيين</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في التقاطع بين أنماط الإدارة وطقوس الطوائف</li>
     <li>subject_gerund->إحداث العصاب نفسياً</li>
     <li>subject_gerund->إقامة طقس لرفع إنتاجية العمال</li>
  </NeurosisPulse.generalRules.rulesStrings>
@@ -631,10 +631,10 @@
   <Philophagy.generalRules.rulesStrings>
     <li>subject->أكل المهارة</li>
     <li>subject->نقل المهارة</li>
-    <li>subject_story->تتبع أثر ضحايا خلّفهم آكل مهارات</li>
-    <li>subject_story->بحث في عمليات النسخ العصبي في مختبرات العالم اللامع</li>
-    <li>subject_story->حقق في العقول المتضررة لضحايا الطوائف</li>
-    <li>subject_story->وجد مهاراتـ[ANYPAWN_possessive] ضعيفة بعد هجوم نفسي</li>
+    <li>subject_story->{ANYPAWN_gender ? تتبع : تتبعت} أثر ضحايا خلّفهم آكل مهارات</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في عمليات النسخ العصبي في مختبرات العالم اللامع</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في العقول المتضررة لضحايا الطوائف</li>
+    <li>subject_story->{ANYPAWN_gender ? وجد : وجدت} مهاراتـ[ANYPAWN_possessive] ضعيفة بعد هجوم نفسي</li>
     <li>subject_gerund->نقل ما تعلمه شخص</li>
     <li>subject_gerund->إقامة طقس لسرقة مهارات ضحية</li>
  </Philophagy.generalRules.rulesStrings>
@@ -654,10 +654,10 @@
   -->
   <PleasurePulse.generalRules.rulesStrings>
     <li>subject->استحضار المتعة</li>
-    <li>subject_story->قرأ قصة أرضية قديمة تتباهى بطعام معجزة يسمى سوما</li>
-    <li>subject_story->بحث في أسطورة آكلي اللوتس</li>
-    <li>subject_story->عمل مع فلاسفة اجتماعيين لابتكار طقس نفعي</li>
-    <li>subject_story->انضم إلى طائفة آركوتيك نادرة مكرسة للترف والمتعة</li>
+    <li>subject_story->{ANYPAWN_gender ? قرأ : قرأت} قصة أرضية قديمة تتباهى بطعام معجزة يسمى سوما</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في أسطورة آكلي اللوتس</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} مع فلاسفة اجتماعيين لابتكار طقس نفعي</li>
+    <li>subject_story->{ANYPAWN_gender ? انضم : انضمت} إلى طائفة آركوتيك نادرة مكرسة للترف والمتعة</li>
     <li>subject_gerund->إحداث المتعة نفسياً</li>
     <li>subject_gerund->إقامة طقس نفسي لإحداث المتعة</li>
  </PleasurePulse.generalRules.rulesStrings>
@@ -679,10 +679,10 @@
   <ProximityDetector.generalRules.rulesStrings>
     <li>subject->كواشف القرب</li>
     <li>subject->مستشعرات الحركة</li>
-    <li>subject_story->شاهد أشرطة ترفيه قديمة واستلهم منها</li>
-    <li>subject_story->صمم نماذج أولية لأجهزة بسيطة محصنة ضد القدرات النفسية</li>
-    <li>subject_story->صان أنظمة الإنذار المبكر في موقع متقدم على عالم موت</li>
-    <li>subject_story->درس الماسحات متعددة النطاقات لكشف الأنماط عبر الأنظمة</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} أشرطة ترفيه قديمة {ANYPAWN_gender ? واستلهم : واستلهمت} منها</li>
+    <li>subject_story->{ANYPAWN_gender ? صمم : صممت} نماذج أولية لأجهزة بسيطة محصنة ضد القدرات النفسية</li>
+    <li>subject_story->{ANYPAWN_gender ? صان : صانت} أنظمة الإنذار المبكر في موقع متقدم على عالم موت</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الماسحات متعددة النطاقات لكشف الأنماط عبر الأنظمة</li>
     <li>subject_gerund->كشف غير المرئي</li>
     <li>subject_gerund->كشف المخلوقات الخفية</li>
  </ProximityDetector.generalRules.rulesStrings>
@@ -702,10 +702,10 @@
   -->
   <Psychophagy.generalRules.rulesStrings>
     <li>subject->أكل النفس</li>
-    <li>subject_story->درس إزالة الحساسية المُدارة للتأثيرات النفسية</li>
-    <li>subject_story->أدار نقل الآركايت من أشخاص متوفين</li>
-    <li>subject_story->جمع إشاعات عن طقوس النقل النفسي</li>
-    <li>subject_story->شهد طائفة هوراكس تستنزف قوة نبيل إمبراطوري</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} إزالة الحساسية المُدارة للتأثيرات النفسية</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} نقل الآركايت من أشخاص متوفين</li>
+    <li>subject_story->{ANYPAWN_gender ? جمع : جمعت} إشاعات عن طقوس النقل النفسي</li>
+    <li>subject_story->{ANYPAWN_gender ? شهد : شهدت} طائفة هوراكس تستنزف قوة نبيل إمبراطوري</li>
     <li>subject_gerund->سرقة القدرات النفسية</li>
     <li>subject_gerund->إقامة طقس أكل النفس</li>
  </Psychophagy.generalRules.rulesStrings>
@@ -725,10 +725,10 @@
   -->
   <RevenantInvisibility.generalRules.rulesStrings>
     <li>subject->الخفاء</li>
-    <li>subject_story->زرع عموداً فقرياً لوحش في إنسان دون التفكير في العواقب</li>
-    <li>subject_story->كتب رواية عن الأخلاق المتلاشية لشخص خفي</li>
-    <li>subject_story->اكتشف عموداً فقرياً معدنياً غريباً في نظام نجم ميت</li>
-    <li>subject_story->حلم بجيش من المحاربين الخفيين</li>
+    <li>subject_story->{ANYPAWN_gender ? زرع : زرعت} عموداً فقرياً لوحش في إنسان دون التفكير في العواقب</li>
+    <li>subject_story->{ANYPAWN_gender ? كتب : كتبت} رواية عن الأخلاق المتلاشية لشخص خفي</li>
+    <li>subject_story->{ANYPAWN_gender ? اكتشف : اكتشفت} عموداً فقرياً معدنياً غريباً في نظام نجم ميت</li>
+    <li>subject_story->{ANYPAWN_gender ? حلم : حلمت} بجيش من المحاربين الخفيين</li>
     <li>subject_gerund->تكييف عمود فقري للعائد من الموت</li>
     <li>subject_gerund->زرع عمود فقري للعائد من الموت في إنسان</li>
  </RevenantInvisibility.generalRules.rulesStrings>
@@ -747,10 +747,10 @@
   -->
   <SerumSynthesis.generalRules.rulesStrings>
     <li>subject->تخليق المصل</li>
-    <li>subject_story->حُقن بالآركايت لفهم تأثيراتها</li>
-    <li>subject_story->اكتشف بركة من سائل أسود زيتي في معبد على عالم ميت</li>
-    <li>subject_story->نجا من سقوط خطير بفضل مصل</li>
-    <li>subject_story->أدار برنامج اختبار مصل للواء من عالم مركزي</li>
+    <li>subject_story->{ANYPAWN_gender ? حُقن : حُقنت} بالآركايت لفهم تأثيراتها</li>
+    <li>subject_story->{ANYPAWN_gender ? اكتشف : اكتشفت} بركة من سائل أسود زيتي في معبد على عالم ميت</li>
+    <li>subject_story->{ANYPAWN_gender ? نجا : نجت} من سقوط خطير بفضل مصل</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} برنامج اختبار مصل للواء من عالم مركزي</li>
     <li>subject_gerund->تخليق الأمصال</li>
  </SerumSynthesis.generalRules.rulesStrings>
   
@@ -771,10 +771,10 @@
   <SkipAbductionPlayer.generalRules.rulesStrings>
     <li>subject->الاختطاف النفسي</li>
     <li>subject->الاختطاف الآني</li>
-    <li>subject_story->شهد محاولة اختطاف لنبيل إمبراطوري</li>
-    <li>subject_story->افتُدي من قبل جامعي خردة الخلد الترابي</li>
-    <li>subject_story->راقب طقس نقل مكاني فاشلاً أجراه زعيم طائفة</li>
-    <li>subject_story->بحث في النقل عبر المكان الذي تتوسطه الآركوتيك</li>
+    <li>subject_story->{ANYPAWN_gender ? شهد : شهدت} محاولة اختطاف لنبيل إمبراطوري</li>
+    <li>subject_story->{ANYPAWN_gender ? افتُدي : افتُديت} من قبل جامعي خردة الخلد الترابي</li>
+    <li>subject_story->{ANYPAWN_gender ? راقب : راقبت} طقس نقل مكاني فاشلاً أجراه زعيم طائفة</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في النقل عبر المكان الذي تتوسطه الآركوتيك</li>
     <li>subject_gerund->اختطاف الأعداء عبر طقس نفسي</li>
     <li>subject_gerund->إقامة طقس الاختطاف الآني</li>
  </SkipAbductionPlayer.generalRules.rulesStrings>
@@ -795,11 +795,11 @@
   -->
   <SleepSuppressor.generalRules.rulesStrings>
     <li>subject->تثبيط النوم</li>
-    <li>subject_story->درس الحرمان من النوم لدى عمال المصانع</li>
-    <li>subject_story->بحث في استخدام المنشطات بين الجنود الإمبراطوريين</li>
-    <li>subject_story->بحث في تأثيرات حقول الآركوتيك المتنوعة على الوعي البشري</li>
-    <li>subject_story->عمل في مختبر نوم أبدي في العالم اللامع، حيث يحلم الأثرياء بحياتهم حتى تضيع</li>
-    <li>subject_story->أدار نداء الاستيقاظ في مخيم عمل على عالم سجن</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الحرمان من النوم لدى عمال المصانع</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في استخدام المنشطات بين الجنود الإمبراطوريين</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في تأثيرات حقول الآركوتيك المتنوعة على الوعي البشري</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في مختبر نوم أبدي في العالم اللامع، حيث يحلم الأثرياء بحياتهم حتى تضيع</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} نداء الاستيقاظ في مخيم عمل على عالم سجن</li>
     <li>subject_gerund->بناء مثبطات نوم من الآركوتيك</li>
     <li>subject_gerund->تثبيط النوم بالآركوتيك</li>
  </SleepSuppressor.generalRules.rulesStrings>
@@ -818,10 +818,10 @@
   -->
   <SummonAnimals.generalRules.rulesStrings>
     <li>subject->استحضار التدافع</li>
-    <li>subject_story->عمل راعياً بين جبال عالم بدائي</li>
-    <li>subject_story->تعلم التناجي مع وحوش الحقول</li>
-    <li>subject_story->جرّب تأثيرات الآركايت على سلالات حيوانية مختلفة</li>
-    <li>subject_story->شاهد طائفة طبيعة تتناجى مع قطعانها</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل راعياً : عملت راعيةً} بين جبال عالم بدائي</li>
+    <li>subject_story->{ANYPAWN_gender ? تعلم : تعلمت} التناجي مع وحوش الحقول</li>
+    <li>subject_story->{ANYPAWN_gender ? جرّب : جرّبت} تأثيرات الآركايت على سلالات حيوانية مختلفة</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} طائفة طبيعة تتناجى مع قطعانها</li>
     <li>subject_gerund->استدعاء قطعان الحيوانات</li>
  </SummonAnimals.generalRules.rulesStrings>
   
@@ -841,11 +841,11 @@
   -->
   <SummonFleshbeastsPlayer.generalRules.rulesStrings>
     <li>subject->استدعاء وحوش اللحم</li>
-    <li>subject_story->قرأ أسفاراً قديمة عن أصول الحياة</li>
-    <li>subject_story->عاش بنفسه التولد التلقائي لدى الجرذان المتفجرة في سيهي</li>
-    <li>subject_story->شاهد فيلماً قديماً عن اندماج اللحم واستلهم منه</li>
-    <li>subject_story->درس نقل الوعي وانفصاله في الاندماج العضوي</li>
-    <li>subject_story->راقب مجتمعاً من الخلد الترابي واجه وحوشاً مرعبة تحت الأرض</li>
+    <li>subject_story->{ANYPAWN_gender ? قرأ : قرأت} أسفاراً قديمة عن أصول الحياة</li>
+    <li>subject_story->{ANYPAWN_gender ? عاش بنفسه : عاشت بنفسها} التولد التلقائي لدى الجرذان المتفجرة في سيهي</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} فيلماً قديماً عن اندماج اللحم {ANYPAWN_gender ? واستلهم : واستلهمت} منه</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} نقل الوعي وانفصاله في الاندماج العضوي</li>
+    <li>subject_story->{ANYPAWN_gender ? راقب : راقبت} مجتمعاً من الخلد الترابي واجه وحوشاً مرعبة تحت الأرض</li>
     <li>subject_gerund->استدعاء وحوش اللحم</li>
     <li>subject_gerund->إقامة طقس لاستدعاء وحوش اللحم</li>
  </SummonFleshbeastsPlayer.generalRules.rulesStrings>
@@ -865,10 +865,10 @@
   -->
   <SummonPitGate.generalRules.rulesStrings>
     <li>subject->استحضار بوابة الحفرة</li>
-    <li>subject_story->بحث في غزوات اندماج اللحم</li>
-    <li>subject_story->جمع حكايات عن كائنات جشطلتية</li>
-    <li>subject_story->أدار مكتبة الأسفار في مدرسة طائفة على عالم ميت</li>
-    <li>subject_story->ترأس طقس الهبوط</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في غزوات اندماج اللحم</li>
+    <li>subject_story->{ANYPAWN_gender ? جمع : جمعت} حكايات عن كائنات جشطلتية</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} مكتبة الأسفار في مدرسة طائفة على عالم ميت</li>
+    <li>subject_story->{ANYPAWN_gender ? ترأس : ترأست} طقس الهبوط</li>
     <li>subject_gerund->إقامة طقس لإنشاء بوابة حفرة</li>
     <li>subject_gerund->استدعاء بوابة حفرة</li>
  </SummonPitGate.generalRules.rulesStrings>
@@ -888,10 +888,10 @@
   -->
   <SummonShamblers.generalRules.rulesStrings>
     <li>subject->طقوس استدعاء المترنحين</li>
-    <li>subject_story->درس طوائف الموت في العوالم الميتة من أمان مكتبة جامعية</li>
-    <li>subject_story->جمع قصصاً عن هجمات المترنحين</li>
-    <li>subject_story->درس تشكّل خيوط الآركايت في الكائنات الميتة</li>
-    <li>subject_story->رأى أشياء غريبة من كل نوع بصفته أمين متحف في عالم موت</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} طوائف الموت في العوالم الميتة من أمان مكتبة جامعية</li>
+    <li>subject_story->{ANYPAWN_gender ? جمع : جمعت} قصصاً عن هجمات المترنحين</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} تشكّل خيوط الآركايت في الكائنات الميتة</li>
+    <li>subject_story->{ANYPAWN_gender ? رأى : رأت} أشياء غريبة من كل نوع {ANYPAWN_gender ? بصفته أمين : بصفتها أمينة} متحف في عالم موت</li>
     <li>subject_gerund->استدعاء المترنحين</li>
     <li>subject_gerund->استدعاء المترنحين عبر الطقوس</li>
  </SummonShamblers.generalRules.rulesStrings>
@@ -914,11 +914,11 @@
   <VoidSculptures.generalRules.rulesStrings>
     <li>subject->منحوتات الفراغ</li>
     <li>subject->نحت البايوفيرايت</li>
-    <li>subject_story->نمذج بالحاسوب فضاءات الاحتمالات الآركوتيكية</li>
-    <li>subject_story->عُيّن لدى عرافة لنحت أحلامها</li>
-    <li>subject_story->أراد بث الحياة في المنحوتات</li>
-    <li>subject_story->حلم بمحيط لا نهاية له صاغته أيدٍ بشرية</li>
-    <li>subject_story->راقب مستخدمي القدرات النفسية الإمبراطوريين أثناء عملهم</li>
+    <li>subject_story->{ANYPAWN_gender ? نمذج : نمذجت} بالحاسوب فضاءات الاحتمالات الآركوتيكية</li>
+    <li>subject_story->{ANYPAWN_gender ? عُيّن : عُيّنت} لدى عرافة لنحت أحلامها</li>
+    <li>subject_story->{ANYPAWN_gender ? أراد : أرادت} بث الحياة في المنحوتات</li>
+    <li>subject_story->{ANYPAWN_gender ? حلم : حلمت} بمحيط لا نهاية له صاغته أيدٍ بشرية</li>
+    <li>subject_story->{ANYPAWN_gender ? راقب : راقبت} مستخدمي القدرات النفسية الإمبراطوريين أثناء عملهم</li>
     <li>subject_gerund->النحت بالبايوفيرايت</li>
     <li>subject_gerund->صنع منحوتات طقسية من البايوفيرايت</li>
  </VoidSculptures.generalRules.rulesStrings>

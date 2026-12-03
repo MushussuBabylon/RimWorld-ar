@@ -104,7 +104,7 @@
   <!-- EN: Gives hemogen supply. -->
   <Hemogenic.customEffectDescriptions.0>يمنح مخزوناً من الهيموجين.</Hemogenic.customEffectDescriptions.0>
   <!-- EN: A reserve of biological strength which can be gained and spent in a variety of ways.\n\nHemogen can be increased by bloodfeeding from a human or consuming hemogen packs. You can obtain hemogen packs using the 'extract hemogen pack' medical operation on a non-hemogenic human.\n\nIf hemogen reaches zero, {PAWN_nameDef} will become very unhappy. -->
-  <Hemogenic.resourceDescription>مخزون من القوة البيولوجية يمكن اكتسابه وإنفاقه بطرق متنوعة.\n\nيمكن زيادة الهيموجين بالتغذي على دم بشري أو بتناول حقائب الهيموجين. ويمكنك الحصول على حقائب الهيموجين عبر العملية الطبية "استخراج حقيبة هيموجين" على بشري غير مولّد للهيموجين.\n\nإذا بلغ الهيموجين الصفر، فسيصبح {PAWN_nameDef} بالغ التعاسة.</Hemogenic.resourceDescription>
+  <Hemogenic.resourceDescription>مخزون من القوة البيولوجية يمكن اكتسابه وإنفاقه بطرق متنوعة.\n\nيمكن زيادة الهيموجين بالتغذي على دم بشري أو بتناول حقائب الهيموجين. ويمكنك الحصول على حقائب الهيموجين عبر العملية الطبية "استخراج حقيبة هيموجين" على بشري غير مولّد للهيموجين.\n\nإذا بلغ الهيموجين الصفر، {PAWN_gender ? فسيصبح : فستصبح} {PAWN_nameDef} {PAWN_gender ? بالغ : بالغة} التعاسة.</Hemogenic.resourceDescription>
   <!-- EN: hemogen -->
   <Hemogenic.resourceLabel>هيموجين</Hemogenic.resourceLabel>
   <!-- EN: hemo -->

@@ -172,42 +172,75 @@
     <li>r_statue_description->تمثال [carvedVerb] [carvedAdverb] لـ[SUBJECT_nameFull]. إنه [statueDepicts] [SUBJECT_indefinite] [statueSubjectDesc]. [statueFaceDesc] [style_group_statue]</li>
     <li>r_statue_description->تمثال يظهر [SUBJECT_nameFull] [statueSubjectDesc]. [statueFaceDesc] [style_group_statue]</li>
     <li>r_statue_description->تمثال [statueAdj] لـ[SUBJECT_nameFull]. [statueFaceDesc] [style_group_statue]</li>
-    <li>statueSubjectDesc->يقف منتصباً ممسكاً بـ[prop] بكلتا يديه</li>
-    <li>statueSubjectDesc->يقف شامخاً ويحدق بنبل نحو البعيد</li>
-    <li>statueSubjectDesc->يدفع بقبضة نحو السماء</li>
-    <li>statueSubjectDesc->يمد يده لأعلى، ممسكاً بشيء غير مرئي</li>
-    <li>statueSubjectDesc->يميل إلى الجانب وكأنه على وشك السقوط[maybeInsult]</li>
-    <li>statueSubjectDesc->يقف على قدم واحدة[maybeInsult]</li>
-    <li>statueSubjectDesc->ينحني بعمق</li>
-    <li>statueSubjectDesc->يستعد لمواجهة الريح</li>
-    <li>statueSubjectDesc->يجثو مصلياً</li>
-    <li>statueSubjectDesc->مع رفع اليدين كما لو كان في صلاة</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تقف منتصبةً ممسكةً بـ[prop] بكلتا يديها</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يقف منتصباً ممسكاً بـ[prop] بكلتا يديه</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تقف شامخةً وتحدق بنبل نحو البعيد</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يقف شامخاً ويحدق بنبل نحو البعيد</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تدفع بقبضة نحو السماء</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يدفع بقبضة نحو السماء</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تمد يدها لأعلى، ممسكةً بشيء غير مرئي</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يمد يده لأعلى، ممسكاً بشيء غير مرئي</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تميل إلى الجانب وكأنها على وشك السقوط[maybeInsult]</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يميل إلى الجانب وكأنه على وشك السقوط[maybeInsult]</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تقف على قدم واحدة[maybeInsult]</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يقف على قدم واحدة[maybeInsult]</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تنحني بعمق</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->ينحني بعمق</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تستعد لمواجهة الريح</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يستعد لمواجهة الريح</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تجثو مصليةً</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يجثو مصلياً</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->مع رفع اليدين كما لو كانت في صلاة</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->مع رفع اليدين كما لو كان في صلاة</li>
     <li>statueSubjectDesc->مع ضم اليدين معاً في امتنان</li>
-    <li>statueSubjectDesc->يجري بأقصى سرعة</li>
-    <li>statueSubjectDesc->بذراعين مفتوحتين، ينظر نحو السماء</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تجري بأقصى سرعة</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يجري بأقصى سرعة</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->بذراعين مفتوحتين، تنظر نحو السماء</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->بذراعين مفتوحتين، ينظر نحو السماء</li>
     <li>statueSubjectDesc->مع وضع اليدين على الخصر</li>
-    <li>statueSubjectDesc->مع رفع ذراعيه في انتصار</li>
-    <li>statueSubjectDesc->يمسك بـ[prop] في يد واحدة[maybeOtherHand]</li>
-    <li>statueSubjectDesc->يؤدي التحية بيد واحدة[maybeOtherHand]</li>
-    <li>statueSubjectDesc->يشير نحو الأفق[maybeOtherHand]</li>
-    <li>statueSubjectDesc->يمد يداً ترحيباً[maybeOtherHand]</li>
-    <li>statueSubjectDesc->يشير إلى الأفق بيد واحدة[maybeOtherHand]</li>
-    <li>statueSubjectDesc->يرقص بشكل مغرٍ</li>
-    <li>statueSubjectDesc->يسترخي بأسلوب جذاب</li>
-    <li>statueSubjectDesc->يستعد للقتال</li>
-    <li>statueSubjectDesc->يقفز في الهواء، متجمداً في منتصف القفزة</li>
-    <li>statueSubjectDesc->يلقي شبكة صيد في مياه غير مرئية</li>
-    <li>statueSubjectDesc->يتناول وجبة فاخرة</li>
-    <li>statueSubjectDesc->في منتصف صراع، متحرراً من القيود</li>
-    <li>statueSubjectDesc->يهمس بسر صامت</li>
-    <li>statueSubjectDesc->يحدق في النجوم، وعيناه مليئتان بالدهشة</li>
-    <li>statueSubjectDesc->يرمي رمحاً غير مرئي</li>
-    <li>statueSubjectDesc->يمزق قطعة من الورق في تحدٍّ</li>
-    <li>statueSubjectDesc->يخوض في مياه عميقة</li>
-    <li>statueSubjectDesc->يمسك بـ[prop] كبير في كلتا يديه</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->مع رفع ذراعيها في انتصار</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->مع رفع ذراعيه في انتصار</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تمسك بـ[prop] في يد واحدة[maybeOtherHand]</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يمسك بـ[prop] في يد واحدة[maybeOtherHand]</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تؤدي التحية بيد واحدة[maybeOtherHand]</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يؤدي التحية بيد واحدة[maybeOtherHand]</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تشير نحو الأفق[maybeOtherHand]</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يشير نحو الأفق[maybeOtherHand]</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تمد يداً ترحيباً[maybeOtherHand]</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يمد يداً ترحيباً[maybeOtherHand]</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تشير إلى الأفق بيد واحدة[maybeOtherHand]</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يشير إلى الأفق بيد واحدة[maybeOtherHand]</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->ترقص بشكل مغرٍ</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يرقص بشكل مغرٍ</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تسترخي بأسلوب جذاب</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يسترخي بأسلوب جذاب</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تستعد للقتال</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يستعد للقتال</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تقفز في الهواء، متجمدةً في منتصف القفزة</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يقفز في الهواء، متجمداً في منتصف القفزة</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تلقي شبكة صيد في مياه غير مرئية</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يلقي شبكة صيد في مياه غير مرئية</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تتناول وجبة فاخرة</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يتناول وجبة فاخرة</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->في منتصف صراع، متحررةً من القيود</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->في منتصف صراع، متحرراً من القيود</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تهمس بسر صامت</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يهمس بسر صامت</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تحدق في النجوم، وعيناها مليئتان بالدهشة</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يحدق في النجوم، وعيناه مليئتان بالدهشة</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->ترمي رمحاً غير مرئي</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يرمي رمحاً غير مرئي</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تمزق قطعة من الورق في تحدٍّ</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يمزق قطعة من الورق في تحدٍّ</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تخوض في مياه عميقة</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يخوض في مياه عميقة</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تمسك بـ[prop] كبير في كلتا يديها</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يمسك بـ[prop] كبير في كلتا يديه</li>
     <li>statueSubjectDesc->بلا أسنان[maybeInsult]</li>
-    <li>statueSubjectDesc->يغمض عينيه نصف إغماضة في وجه الشمس[maybeInsult]</li>
-    <li>statueSubjectDesc->يستنشق باقة زهور[maybeNoNose]</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تغمض عينيها نصف إغماضة في وجه الشمس[maybeInsult]</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يغمض عينيه نصف إغماضة في وجه الشمس[maybeInsult]</li>
+    <li>statueSubjectDesc(SUBJECT_gender==Female)->تستنشق باقة زهور[maybeNoNose]</li>
+    <li>statueSubjectDesc(SUBJECT_gender!=Female)->يستنشق باقة زهور[maybeNoNose]</li>
     <li>maybeOtherHand->. [otherHand]</li>
     <li>maybeOtherHand-></li>
     <li>otherHand->يد التمثال الأخرى تمسك بـ[prop]</li>
@@ -222,14 +255,20 @@
     <li>maybeInsult(p=3)-></li>
     <li>statueFaceDesc(p=2)->وجه التمثال يحمل نظرة [facialLook].</li>
     <li>statueFaceDesc(p=2)->[facialLook] تظهر في وجه [SUBJECT_indefinite].</li>
-    <li>statueFaceDesc->[SUBJECT_indefinite] لديه نظرة [facialLook].</li>
+    <li>statueFaceDesc(SUBJECT_gender==Female)->[SUBJECT_indefinite] لديها نظرة [facialLook].</li>
+    <li>statueFaceDesc(SUBJECT_gender!=Female)->[SUBJECT_indefinite] لديه نظرة [facialLook].</li>
     <li>statueFaceDesc->وجه [SUBJECT_indefinite] [depicts] [facialLook].</li>
-    <li>statueFaceDesc->[SUBJECT_indefinite] لديه ملامح حكيمة ومتأملة.</li>
-    <li>statueFaceDesc->[SUBJECT_indefinite] يصرخ، وفمه مفتوح في صرخة صامتة.</li>
-    <li>statueFaceDesc->[SUBJECT_indefinite] ينظر بحزن إلى البعيد.</li>
+    <li>statueFaceDesc(SUBJECT_gender==Female)->[SUBJECT_indefinite] لديها ملامح حكيمة ومتأملة.</li>
+    <li>statueFaceDesc(SUBJECT_gender!=Female)->[SUBJECT_indefinite] لديه ملامح حكيمة ومتأملة.</li>
+    <li>statueFaceDesc(SUBJECT_gender==Female)->[SUBJECT_indefinite] تصرخ، وفمها مفتوح في صرخة صامتة.</li>
+    <li>statueFaceDesc(SUBJECT_gender!=Female)->[SUBJECT_indefinite] يصرخ، وفمه مفتوح في صرخة صامتة.</li>
+    <li>statueFaceDesc(SUBJECT_gender==Female)->[SUBJECT_indefinite] تنظر بحزن إلى البعيد.</li>
+    <li>statueFaceDesc(SUBJECT_gender!=Female)->[SUBJECT_indefinite] ينظر بحزن إلى البعيد.</li>
     <li>statueFaceDesc->التمثال [depicts] [SUBJECT_indefinite] بنظرة تصميم مميزة.</li>
-    <li>statueFaceDesc->التمثال [depicts] [SUBJECT_indefinite] يضحك بشكل جنوني.</li>
-    <li>statueFaceDesc->[SUBJECT_indefinite] لديه [facialFeature].</li>
+    <li>statueFaceDesc(SUBJECT_gender==Female)->التمثال [depicts] [SUBJECT_indefinite] تضحك بشكل جنوني.</li>
+    <li>statueFaceDesc(SUBJECT_gender!=Female)->التمثال [depicts] [SUBJECT_indefinite] يضحك بشكل جنوني.</li>
+    <li>statueFaceDesc(SUBJECT_gender==Female)->[SUBJECT_indefinite] لديها [facialFeature].</li>
+    <li>statueFaceDesc(SUBJECT_gender!=Female)->[SUBJECT_indefinite] لديه [facialFeature].</li>
     <li>statueFaceDesc->التمثال لديه [facialFeature].</li>
     <li>statueFaceDesc->من اللافت أن للتمثال [facialFeature]</li>
     <li>facialLook->فرح حقيقي</li>
@@ -260,13 +299,16 @@
     <li>style_group_statue->[artextra_clause_statue].</li>
     <li>style_group_statue-></li>
     <li>artextra_clause_statue->قاعدة التمثال تحدها [subimageplural]</li>
-    <li>artextra_clause_statue->محفورة على جلد صاحب التمثال [subimageplural]</li>
+    <li>artextra_clause_statue(SUBJECT_gender==Female)->محفورة على جلد صاحبة التمثال [subimageplural]</li>
+    <li>artextra_clause_statue(SUBJECT_gender!=Female)->محفورة على جلد صاحب التمثال [subimageplural]</li>
     <li>artextra_clause_statue->عدة نقوش أصغر تحيط بالتمثال. كل منها تشبه [subimagesingle]</li>
     <li>artextra_clause_statue->ساقا التمثال تحجبهما [subimageplural]</li>
     <li>artextra_clause_statue->[carvedVerb] في وجه التمثال صورة لـ[subimageany]</li>
-    <li>artextra_clause_statue->[SUBJECT_indefinite] يقف في وسط [Community]</li>
+    <li>artextra_clause_statue(SUBJECT_gender==Female)->[SUBJECT_indefinite] تقف في وسط [Community]</li>
+    <li>artextra_clause_statue(SUBJECT_gender!=Female)->[SUBJECT_indefinite] يقف في وسط [Community]</li>
     <li>artextra_clause_statue->قاعدة التمثال تبدو وكأنها [TerrainFeature]</li>
-    <li>artextra_clause_statue->[SUBJECT_indefinite] يبدو وكأنه يصعد من [TerrainFeature]</li>
+    <li>artextra_clause_statue(SUBJECT_gender==Female)->[SUBJECT_indefinite] تبدو وكأنها تصعد من [TerrainFeature]</li>
+    <li>artextra_clause_statue(SUBJECT_gender!=Female)->[SUBJECT_indefinite] يبدو وكأنه يصعد من [TerrainFeature]</li>
     <li>artextra_clause_statue(p=0.571)->يظهر [CharacterMale] صغير [side_position_statue]</li>
     <li>artextra_clause_statue(p=0.429)->تظهر [CharacterFem] صغيرة [side_position_statue]</li>
     <li>artextra_clause_statue(p=0.571)->يظهر [CharacterMale] [pawn_adjMale] [side_position_statue]</li>
@@ -413,8 +455,8 @@
     <li>r_statue_name->تمثال [SUBJECT_indefinite]</li>
     <li>r_statue_name->دراسة لـ[SUBJECT_indefinite]</li>
     <li>r_statue_name->دراسة في [statueIdea]</li>
-    <li>r_statue_name->[SUBJECT_indefinite] [statueAdj]</li>
-    <li>r_statue_name->[SUBJECT_indefinite]، الـ[statueAdj]</li>
+    <li>r_statue_name->[SUBJECT_indefinite] [statueAdjSubject]</li>
+    <li>r_statue_name->[SUBJECT_indefinite]، الـ[statueAdjSubject]</li>
     <li>r_statue_name->[subjectNoun] [statueAdj]</li>
     <li>r_statue_name->[subjectNoun] [statueAdj]</li>
     <li>r_statue_name->شكل [statueIdea]</li>
@@ -441,15 +483,95 @@
     <li>statueAdj->حزين</li>
     <li>statueAdj->متجمد</li>
     <li>statueAdj->متهالك</li>
-    <li>subjectNoun(p=2)->[PersonJob]</li>
-    <li>subjectNoun(p=2)->[PersonFamily]</li>
-    <li>subjectNoun(p=2)->[PersonAlly]</li>
-    <li>subjectNoun(p=2)->[PersonBadass]</li>
-    <li>subjectNoun->مراقب</li>
-    <li>subjectNoun->بطل</li>
+    <li>statueAdjSubject(p=5,SUBJECT_gender==Female)->[AdjectiveAnyFem]</li>
+    <li>statueAdjSubject(p=5,SUBJECT_gender!=Female)->[AdjectiveAnyMale]</li>
+    <li>statueAdjSubject->أكبر من الحياة</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->شاهقة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->شاهق</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->فخمة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->فخم</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->كبيرة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->كبير</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->نابضة بالحياة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->نابض بالحياة</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->مهيبة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->مهيب</li>
+    <li>statueAdjSubject->وقور</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->مهيبة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->مهيب</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->نبيلة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->نبيل</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->هادئة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->هادئ</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->متهالكة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->متهالك</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->متواضعة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->متواضع</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->كاشفة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->كاشف</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->خشنة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->خشن</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->مثيرة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->مثير</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->مستفزة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->مستفز</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->موحية</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->موحٍ</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->مشوّهة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->مشوّه</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->مرعبة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->مرعب</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->جليلة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->جليل</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->منحوتة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->منحوت</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->صامتة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->صامت</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->أبدية</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->أبدي</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->كاملة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->كامل</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->محفورة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->محفور</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->خالدة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->خالد</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->صامدة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->صامد</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->رنانة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->رنان</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->مثالية</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->مثالي</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->بشرية</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->بشري</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->معيبة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->معيب</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->يقظة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->يقظ</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->رنانة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->رنان</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->حزينة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->حزين</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->متجمدة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->متجمد</li>
+    <li>statueAdjSubject(SUBJECT_gender==Female)->متهالكة</li>
+    <li>statueAdjSubject(SUBJECT_gender!=Female)->متهالك</li>
+    <li>subjectNoun(p=2,SUBJECT_gender==Female)->[PersonJobFem]</li>
+    <li>subjectNoun(p=2,SUBJECT_gender!=Female)->[PersonJob]</li>
+    <li>subjectNoun(p=2,SUBJECT_gender==Female)->[PersonFamilyFem]</li>
+    <li>subjectNoun(p=2,SUBJECT_gender!=Female)->[PersonFamily]</li>
+    <li>subjectNoun(p=2,SUBJECT_gender==Female)->[PersonAllyFem]</li>
+    <li>subjectNoun(p=2,SUBJECT_gender!=Female)->[PersonAlly]</li>
+    <li>subjectNoun(p=2,SUBJECT_gender==Female)->[PersonBadassFem]</li>
+    <li>subjectNoun(p=2,SUBJECT_gender!=Female)->[PersonBadass]</li>
+    <li>subjectNoun(SUBJECT_gender==Female)->مراقبة</li>
+    <li>subjectNoun(SUBJECT_gender!=Female)->مراقب</li>
+    <li>subjectNoun(SUBJECT_gender==Female)->بطلة</li>
+    <li>subjectNoun(SUBJECT_gender!=Female)->بطل</li>
     <li>subjectNoun->أسطورة</li>
-    <li>subjectNoun->مدافع</li>
-    <li>subjectNoun->حارس</li>
+    <li>subjectNoun(SUBJECT_gender==Female)->مدافعة</li>
+    <li>subjectNoun(SUBJECT_gender!=Female)->مدافع</li>
+    <li>subjectNoun(SUBJECT_gender==Female)->حارسة</li>
+    <li>subjectNoun(SUBJECT_gender!=Female)->حارس</li>
     <li>subjectNoun->أدونيس</li>
     <li>subjectNoun->روح</li>
     <li>subjectNoun->شكل</li>

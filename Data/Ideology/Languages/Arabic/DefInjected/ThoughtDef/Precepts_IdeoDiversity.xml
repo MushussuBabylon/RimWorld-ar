@@ -41,11 +41,11 @@
   <!-- EN: {ADJECTIVE}-style surroundings -->
   <IdeoDiversity_Abhorrent_StyleDominance.stages.style_surroundings.label>محيط بنمط {ADJECTIVE}</IdeoDiversity_Abhorrent_StyleDominance.stages.style_surroundings.label>
   <!-- EN: I am surrounded by constructions which match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
-  <IdeoDiversity_Abhorrent_StyleDominance.stages.style_surroundings.description>أنا محاط بمبانٍ تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Abhorrent_StyleDominance.stages.style_surroundings.description>
+  <IdeoDiversity_Abhorrent_StyleDominance.stages.style_surroundings.description>أنا {PAWN_gender ? محاط : محاطة} بمبانٍ تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Abhorrent_StyleDominance.stages.style_surroundings.description>
   <!-- EN: Non-{ADJECTIVE}-style surroundings -->
   <IdeoDiversity_Abhorrent_StyleDominance.stages.Nonstyle_surroundings.label>محيط ليس بنمط {ADJECTIVE}</IdeoDiversity_Abhorrent_StyleDominance.stages.Nonstyle_surroundings.label>
   <!-- EN: I am surrounded by constructions that do not match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
-  <IdeoDiversity_Abhorrent_StyleDominance.stages.Nonstyle_surroundings.description>أنا محاط بمبانٍ لا تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Abhorrent_StyleDominance.stages.Nonstyle_surroundings.description>
+  <IdeoDiversity_Abhorrent_StyleDominance.stages.Nonstyle_surroundings.description>أنا {PAWN_gender ? محاط : محاطة} بمبانٍ لا تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Abhorrent_StyleDominance.stages.Nonstyle_surroundings.description>
   
   <!-- EN: uniform thoughts -->
   <IdeoDiversity_Abhorrent_Uniform.stages.uniform_thoughts.label>أفكار موحدة</IdeoDiversity_Abhorrent_Uniform.stages.uniform_thoughts.label>
@@ -100,11 +100,11 @@
   <!-- EN: {ADJECTIVE}-style surroundings -->
   <IdeoDiversity_Disapproved_StyleDominance.stages.style_surroundings.label>محيط بنمط {ADJECTIVE}</IdeoDiversity_Disapproved_StyleDominance.stages.style_surroundings.label>
   <!-- EN: I am surrounded by constructions which match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
-  <IdeoDiversity_Disapproved_StyleDominance.stages.style_surroundings.description>أنا محاط بمبانٍ تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Disapproved_StyleDominance.stages.style_surroundings.description>
+  <IdeoDiversity_Disapproved_StyleDominance.stages.style_surroundings.description>أنا {PAWN_gender ? محاط : محاطة} بمبانٍ تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Disapproved_StyleDominance.stages.style_surroundings.description>
   <!-- EN: Non-{ADJECTIVE}-style surroundings -->
   <IdeoDiversity_Disapproved_StyleDominance.stages.Nonstyle_surroundings.label>محيط ليس بنمط {ADJECTIVE}</IdeoDiversity_Disapproved_StyleDominance.stages.Nonstyle_surroundings.label>
   <!-- EN: I am surrounded by constructions that do not match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
-  <IdeoDiversity_Disapproved_StyleDominance.stages.Nonstyle_surroundings.description>أنا محاط بمبانٍ لا تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Disapproved_StyleDominance.stages.Nonstyle_surroundings.description>
+  <IdeoDiversity_Disapproved_StyleDominance.stages.Nonstyle_surroundings.description>أنا {PAWN_gender ? محاط : محاطة} بمبانٍ لا تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Disapproved_StyleDominance.stages.Nonstyle_surroundings.description>
   
   <!-- EN: uniform thoughts -->
   <IdeoDiversity_Disapproved_Uniform.stages.uniform_thoughts.label>أفكار موحدة</IdeoDiversity_Disapproved_Uniform.stages.uniform_thoughts.label>
@@ -114,15 +114,15 @@
   <!-- EN: diverse thoughts -->
   <IdeoDiversity_Exalted.stages.diverse_thoughts-0.label>أفكار متنوعة</IdeoDiversity_Exalted.stages.diverse_thoughts-0.label>
   <!-- EN: Some others here have different beliefs. I'm so proud to be part of such a community. -->
-  <IdeoDiversity_Exalted.stages.diverse_thoughts-0.description>بعض الآخرين هنا لديهم معتقدات مختلفة. أنا فخور جداً بأن أكون جزءاً من هذا المجتمع.</IdeoDiversity_Exalted.stages.diverse_thoughts-0.description>
+  <IdeoDiversity_Exalted.stages.diverse_thoughts-0.description>بعض الآخرين هنا لديهم معتقدات مختلفة. أنا {PAWN_gender ? فخور : فخورة} جداً بأن أكون جزءاً من هذا المجتمع.</IdeoDiversity_Exalted.stages.diverse_thoughts-0.description>
   <!-- EN: diverse thoughts -->
   <IdeoDiversity_Exalted.stages.diverse_thoughts-1.label>أفكار متنوعة</IdeoDiversity_Exalted.stages.diverse_thoughts-1.label>
   <!-- EN: Many others here have different beliefs. I'm so proud to be part of such a community. -->
-  <IdeoDiversity_Exalted.stages.diverse_thoughts-1.description>الكثير من الآخرين هنا لديهم معتقدات مختلفة. أنا فخور جداً بأن أكون جزءاً من هذا المجتمع.</IdeoDiversity_Exalted.stages.diverse_thoughts-1.description>
+  <IdeoDiversity_Exalted.stages.diverse_thoughts-1.description>الكثير من الآخرين هنا لديهم معتقدات مختلفة. أنا {PAWN_gender ? فخور : فخورة} جداً بأن أكون جزءاً من هذا المجتمع.</IdeoDiversity_Exalted.stages.diverse_thoughts-1.description>
   <!-- EN: diverse thoughts -->
   <IdeoDiversity_Exalted.stages.diverse_thoughts-2.label>أفكار متنوعة</IdeoDiversity_Exalted.stages.diverse_thoughts-2.label>
   <!-- EN: Almost all others here have different beliefs. I'm so proud to be part of such a community. -->
-  <IdeoDiversity_Exalted.stages.diverse_thoughts-2.description>تقريباً كل الآخرين هنا لديهم معتقدات مختلفة. أنا فخور جداً بأن أكون جزءاً من هذا المجتمع.</IdeoDiversity_Exalted.stages.diverse_thoughts-2.description>
+  <IdeoDiversity_Exalted.stages.diverse_thoughts-2.description>تقريباً كل الآخرين هنا لديهم معتقدات مختلفة. أنا {PAWN_gender ? فخور : فخورة} جداً بأن أكون جزءاً من هذا المجتمع.</IdeoDiversity_Exalted.stages.diverse_thoughts-2.description>
   
   <!-- Thought_Situational, ThoughtWorker_StyleDominance. Label: {ADJECTIVE}. Description: {ADJECTIVE}, {STYLES} -->
   <!-- EN: {ADJECTIVE} surroundings -->
@@ -132,7 +132,7 @@
   <!-- EN: Non-{ADJECTIVE} surroundings -->
   <IdeoDiversity_Exalted_StyleDominance.stages.Non_surroundings.label>محيط غير {ADJECTIVE}</IdeoDiversity_Exalted_StyleDominance.stages.Non_surroundings.label>
   <!-- EN: My surroundings are not at all {ADJECTIVE}. I'm very happy to be part of this diverse community. -->
-  <IdeoDiversity_Exalted_StyleDominance.stages.Non_surroundings.description>محيطي ليس {ADJECTIVE} على الإطلاق. أنا سعيد جداً بأن أكون جزءاً من هذا المجتمع المتنوع.</IdeoDiversity_Exalted_StyleDominance.stages.Non_surroundings.description>
+  <IdeoDiversity_Exalted_StyleDominance.stages.Non_surroundings.description>محيطي ليس {ADJECTIVE} على الإطلاق. أنا {PAWN_gender ? سعيد : سعيدة} جداً بأن أكون جزءاً من هذا المجتمع المتنوع.</IdeoDiversity_Exalted_StyleDominance.stages.Non_surroundings.description>
   
   <!-- EN: diverse thoughts -->
   <IdeoDiversity_Horrible.stages.diverse_thoughts-0.label>أفكار متنوعة</IdeoDiversity_Horrible.stages.diverse_thoughts-0.label>
@@ -159,11 +159,11 @@
   <!-- EN: {ADJECTIVE}-style surroundings -->
   <IdeoDiversity_Horrible_StyleDominance.stages.style_surroundings.label>محيط بنمط {ADJECTIVE}</IdeoDiversity_Horrible_StyleDominance.stages.style_surroundings.label>
   <!-- EN: I am surrounded by constructions which match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
-  <IdeoDiversity_Horrible_StyleDominance.stages.style_surroundings.description>أنا محاط بمبانٍ تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Horrible_StyleDominance.stages.style_surroundings.description>
+  <IdeoDiversity_Horrible_StyleDominance.stages.style_surroundings.description>أنا {PAWN_gender ? محاط : محاطة} بمبانٍ تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Horrible_StyleDominance.stages.style_surroundings.description>
   <!-- EN: Non-{ADJECTIVE}-style surroundings -->
   <IdeoDiversity_Horrible_StyleDominance.stages.Nonstyle_surroundings.label>محيط ليس بنمط {ADJECTIVE}</IdeoDiversity_Horrible_StyleDominance.stages.Nonstyle_surroundings.label>
   <!-- EN: I am surrounded by constructions that do not match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
-  <IdeoDiversity_Horrible_StyleDominance.stages.Nonstyle_surroundings.description>أنا محاط بمبانٍ لا تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Horrible_StyleDominance.stages.Nonstyle_surroundings.description>
+  <IdeoDiversity_Horrible_StyleDominance.stages.Nonstyle_surroundings.description>أنا {PAWN_gender ? محاط : محاطة} بمبانٍ لا تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Horrible_StyleDominance.stages.Nonstyle_surroundings.description>
   
   <!-- EN: uniform thoughts -->
   <IdeoDiversity_Horrible_Uniform.stages.uniform_thoughts.label>أفكار موحدة</IdeoDiversity_Horrible_Uniform.stages.uniform_thoughts.label>
@@ -191,16 +191,16 @@
   <!-- EN: Non-{ADJECTIVE} surroundings -->
   <IdeoDiversity_Respected_StyleDominance.stages.Non_surroundings.label>محيط غير {ADJECTIVE}</IdeoDiversity_Respected_StyleDominance.stages.Non_surroundings.label>
   <!-- EN: My surroundings are not at all {ADJECTIVE}. I am happy to be a part of a diverse community. -->
-  <IdeoDiversity_Respected_StyleDominance.stages.Non_surroundings.description>محيطي ليس {ADJECTIVE} على الإطلاق. أنا سعيد بأن أكون جزءاً من مجتمع متنوع.</IdeoDiversity_Respected_StyleDominance.stages.Non_surroundings.description>
+  <IdeoDiversity_Respected_StyleDominance.stages.Non_surroundings.description>محيطي ليس {ADJECTIVE} على الإطلاق. أنا {PAWN_gender ? سعيد : سعيدة} بأن أكون جزءاً من مجتمع متنوع.</IdeoDiversity_Respected_StyleDominance.stages.Non_surroundings.description>
   
   <!-- Thought_Situational, ThoughtWorker_StyleDominance. Label: {ADJECTIVE}. Description: {ADJECTIVE}, {STYLES} -->
   <!-- EN: {ADJECTIVE}-style surroundings -->
   <IdeoDiversity_Standard_StyleDominance.stages.style_surroundings.label>محيط بنمط {ADJECTIVE}</IdeoDiversity_Standard_StyleDominance.stages.style_surroundings.label>
   <!-- EN: I am surrounded by constructions which match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
-  <IdeoDiversity_Standard_StyleDominance.stages.style_surroundings.description>أنا محاط بمبانٍ تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Standard_StyleDominance.stages.style_surroundings.description>
+  <IdeoDiversity_Standard_StyleDominance.stages.style_surroundings.description>أنا {PAWN_gender ? محاط : محاطة} بمبانٍ تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Standard_StyleDominance.stages.style_surroundings.description>
   <!-- EN: Non-{ADJECTIVE}-style surroundings -->
   <IdeoDiversity_Standard_StyleDominance.stages.Nonstyle_surroundings.label>محيط ليس بنمط {ADJECTIVE}</IdeoDiversity_Standard_StyleDominance.stages.Nonstyle_surroundings.label>
   <!-- EN: I am surrounded by non-{ADJECTIVE} constructions. That's fine, but I'd prefer being in a more {ADJECTIVE} environment with constructions that match style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
-  <IdeoDiversity_Standard_StyleDominance.stages.Nonstyle_surroundings.description>أنا محاط بمبانٍ ليست {ADJECTIVE}. هذا جيد، لكنني أفضل أن أكون في بيئة {ADJECTIVE} أكثر مع مبانٍ تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Standard_StyleDominance.stages.Nonstyle_surroundings.description>
+  <IdeoDiversity_Standard_StyleDominance.stages.Nonstyle_surroundings.description>أنا {PAWN_gender ? محاط : محاطة} بمبانٍ ليست {ADJECTIVE}. هذا جيد، لكنني أفضل أن أكون في بيئة {ADJECTIVE} أكثر مع مبانٍ تتناسب مع النمط (أو الأنماط) الذي يعكس معتقداتي {ADJECTIVE}. تنعكس معتقداتي في هذه الأنماط: {STYLES}</IdeoDiversity_Standard_StyleDominance.stages.Nonstyle_surroundings.description>
   
 </LanguageData>

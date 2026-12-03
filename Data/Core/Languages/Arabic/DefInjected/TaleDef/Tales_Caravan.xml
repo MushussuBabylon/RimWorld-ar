@@ -30,17 +30,17 @@
   <CaravanAmbushDefeated.rulePack.rulesStrings>
     <li>tale_noun->دفاع ناجح عن قافلة [PAWN_nameDef]</li>
     <li>tale_noun->قافلة [PAWN_nameDef] تصد كميناً</li>
-    <li>image->[PAWN_nameFull] ينظم المقاومة بينما [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يحمل [Weapon] دفاعياً بينما [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يرد بـ[Weapon][PAWN_possessive] بينما [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يقف شامخاً مثل مبنى بينما [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يرتدي تعبيراً [AdjectiveBadass] بينما [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يرتدي تعبيراً [AdjectiveAngsty] بينما [circumstance_group]</li>
-    <li>circumstance_phrase->متأهباً ضد الحشد المتقدم</li>
-    <li>circumstance_phrase->يدور حول العربات</li>
-    <li>circumstance_phrase->يزأر منتصراً</li>
-    <li>circumstance_phrase->يلوح بـ[Weapon]s</li>
-    <li>circumstance_phrase->مغطى بـ[Gore]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينظم : تنظم} المقاومة بينما [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحمل : تحمل} [Weapon] دفاعياً بينما [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يرد : ترد} بـ[Weapon][PAWN_possessive] بينما [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يقف : تقف} شامخاً مثل مبنى بينما [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يرتدي : ترتدي} تعبيراً [AdjectiveBadass] بينما [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يرتدي : ترتدي} تعبيراً [AdjectiveAngsty] بينما [circumstance_group]</li>
+    <li>circumstance_phrase->{PAWN_gender ? متأهباً : متأهبة} ضد الحشد المتقدم</li>
+    <li>circumstance_phrase->{PAWN_gender ? يدور : تدور} حول العربات</li>
+    <li>circumstance_phrase->{PAWN_gender ? يزأر : تزأر} منتصراً</li>
+    <li>circumstance_phrase->{PAWN_gender ? يلوح : تلوح} بـ[Weapon]s</li>
+    <li>circumstance_phrase->{PAWN_gender ? مغطى : مغطاة} بـ[Gore]</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Enemy]s يتقدمون، يلوحون بـ[Weapon]s.</li>
     <li>desc_sentence->[Enemy] ضخم يتقدم، يلوح بـ[Weapon].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Enemy]s يتقدمون بنظرة [AdjectiveBadass] في أعينهم.</li>
@@ -75,14 +75,16 @@
   -->
   <CaravanAssaultSuccessful.rulePack.rulesStrings>
     <li>tale_noun->قافلة [PAWN_nameDef] تهزم معقلاً للأعداء</li>
-    <li>image->[PAWN_nameFull] يركض نحو [Enemy]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يحمل [Weapon]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يلوح بـ[Weapon]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يقف شامخاً مثل مبنى، [circumstance_group]</li>
-    <li>circumstance_phrase->مرتدياً نظرة [AdjectiveBadass] في عينيـ[PAWN_possessive]</li>
-    <li>circumstance_phrase->مرتدياً نظرة [AdjectiveAngsty] في عينيـ[PAWN_possessive]</li>
-    <li>circumstance_phrase->يزأر منتصراً</li>
-    <li>circumstance_phrase->مغطى بـ[Gore]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يركض : تركض} نحو [Enemy]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحمل : تحمل} [Weapon]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يلوح : تلوح} بـ[Weapon]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يقف : تقف} شامخاً مثل مبنى، [circumstance_group]</li>
+    <li>circumstance_phrase(PAWN_gender==Female)->مرتديةً نظرة [AdjectiveBadass] في عينيـ[PAWN_possessive]</li>
+    <li>circumstance_phrase(PAWN_gender!=Female)->مرتدياً نظرة [AdjectiveBadass] في عينيـ[PAWN_possessive]</li>
+    <li>circumstance_phrase(PAWN_gender==Female)->مرتديةً نظرة [AdjectiveAngsty] في عينيـ[PAWN_possessive]</li>
+    <li>circumstance_phrase(PAWN_gender!=Female)->مرتدياً نظرة [AdjectiveAngsty] في عينيـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يزأر : تزأر} منتصراً</li>
+    <li>circumstance_phrase->{PAWN_gender ? مغطى : مغطاة} بـ[Gore]</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Enemy]s يرتعدون من الهجوم.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Enemy]s يفرون من المنطقة.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Enemy]s مصابون بوضوح.</li>
@@ -122,11 +124,11 @@
     <li>tale_noun->قافلة [PAWN_nameDef] تهرب من الخطر</li>
     <li>tale_noun->قافلة [PAWN_nameDef] تنجو بأعجوبة من الخطر</li>
     <li>tale_noun->قافلة [PAWN_nameDef] يطاردها الأعداء</li>
-    <li>image->[PAWN_nameFull] يركض بذعر [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يعدو [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] مختبئ خلف [TerrainFeature]، متخفٍ [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينسحب مقاتلاً [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يبتعد متسكعاً [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يركض : تركض} بذعر [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يعدو : تعدو} [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? مختبئ : مختبئة} خلف [TerrainFeature]، متخفٍ [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينسحب : تنسحب} مقاتلاً [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يبتعد : تبتعد} متسكعاً [circumstance_group]</li>
     <li>circumstance_phrase->بينما [Quantity_adjphrase] من [Enemy]s يطاردون</li>
     <li>circumstance_phrase->بينما [Quantity_adjphrase] من [Enemy]s يبحثون</li>
     <li>circumstance_phrase->من [Quantity_adjphrase] من [Enemy]s</li>
@@ -136,8 +138,8 @@
     <li>desc_sentence->مطاردو [PAWN_nameDef] محاطون بدخان [Color].</li>
     <li>desc_sentence->مطاردو [PAWN_nameDef] يرتدون تعابير [AdjectiveAngsty].</li>
     <li>desc_sentence->مطاردو [PAWN_nameDef] يلوحون بـ[Weapon]s.</li>
-    <li>desc_sentence->[PAWN_nameDef] يتصبب عرقاً.</li>
-    <li>desc_sentence->[PAWN_nameDef] يلهث بحثاً عن الهواء.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يتصبب : تتصبب} عرقاً.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يلهث : تلهث} بحثاً عن الهواء.</li>
  </CaravanFled.rulePack.rulesStrings>
   
   <!-- EN: caravan formed -->
@@ -162,15 +164,15 @@
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s wander peacefully.</li>
   -->
   <CaravanFormed.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] ينطلق في مغامرة</li>
-    <li>tale_noun->[PAWN_nameDef] يشكل قافلة</li>
-    <li>image->[PAWN_nameFull] يخطو للأمام بعزم [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينظر نحو الأفق [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يحزم المؤن لرحلة [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يخطط لرحلة [circumstance_group]</li>
-    <li>circumstance_phrase->ومجهز للقتال</li>
-    <li>circumstance_phrase->ومجهز للبقاء</li>
-    <li>circumstance_phrase->ومجهز للاستكشاف</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? ينطلق : تنطلق} في مغامرة</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يشكل : تشكل} قافلة</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يخطو : تخطو} للأمام بعزم [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينظر : تنظر} نحو الأفق [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحزم : تحزم} المؤن لرحلة [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يخطط : تخطط} لرحلة [circumstance_group]</li>
+    <li>circumstance_phrase->{PAWN_gender ? ومجهز : ومجهزة} للقتال</li>
+    <li>circumstance_phrase->{PAWN_gender ? ومجهز : ومجهزة} للبقاء</li>
+    <li>circumstance_phrase->{PAWN_gender ? ومجهز : ومجهزة} للاستكشاف</li>
     <li>circumstance_phrase->بنظرة تواقة في عينيـ[PAWN_possessive]</li>
     <li>circumstance_phrase->بنظرة [AdjectiveAny] في عينيـ[PAWN_possessive]</li>
     <li>desc_sentence->[Quantity_adjphrase] من [ally]s يراقبون الاستعدادات.</li>
@@ -204,22 +206,22 @@
   -->
   <CaravanRemoteMining.rulePack.rulesStrings>
     <li>tale_noun->قافلة [PAWN_nameDef] تعدّن عرقاً غنياً من [MATERIAL_label] في أرض أجنبية</li>
-    <li>image->[PAWN_nameFull] يعمل على جدار [MATERIAL_label] بأدوات تعدين، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يحمل كتلة من [MATERIAL_label]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يستند على جدار من [MATERIAL_label]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينسق فريق حفر ضد عرق غني من [MATERIAL_label]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يفحص بعناية عرقاً غنياً من [MATERIAL_label]، [circumstance_group]</li>
-    <li>circumstance_phrase->يتصبب عرقاً بغزارة</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يعمل : تعمل} على جدار [MATERIAL_label] بأدوات تعدين، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحمل : تحمل} كتلة من [MATERIAL_label]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يستند : تستند} على جدار من [MATERIAL_label]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينسق : تنسق} فريق حفر ضد عرق غني من [MATERIAL_label]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يفحص : تفحص} بعناية عرقاً غنياً من [MATERIAL_label]، [circumstance_group]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يتصبب : تتصبب} عرقاً بغزارة</li>
     <li>circumstance_phrase->مرتدياً تعبيراً [AdjectiveFriendly]</li>
-    <li>circumstance_phrase->يبتسم بفخر</li>
+    <li>circumstance_phrase->{PAWN_gender ? يبتسم : تبتسم} بفخر</li>
     <li>circumstance_phrase->تعبير راضٍ على وجهـ[PAWN_possessive]</li>
-    <li>circumstance_phrase->ينظر حوله بحذر بحثاً عن الخطر</li>
+    <li>circumstance_phrase->{PAWN_gender ? ينظر : تنظر} حوله بحذر بحثاً عن الخطر</li>
     <li>desc_sentence->[Quantity_adjphrase] من [ally]s يساعدون.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s يتجولون في المنطقة.</li>
     <li>desc_sentence->يوجد مأوى مؤقت في الخلفية.</li>
     <li>desc_sentence->[Quantity_adjphrase] عروق أخرى مرئية في المسافة.</li>
     <li>desc_sentence->[TerrainFeature] مرئي في المسافة.</li>
-    <li>desc_sentence->[PAWN_nameDef] متعرق ومتسخ من العمل.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? متعرق : متعرقة} {PAWN_gender ? ومتسخ : ومتسخة} من العمل.</li>
  </CaravanRemoteMining.rulePack.rulesStrings>
   
 </LanguageData>

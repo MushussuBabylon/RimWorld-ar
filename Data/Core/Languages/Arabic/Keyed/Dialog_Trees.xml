@@ -4,11 +4,11 @@
   <!-- EN: {0} hurls some epithets into the microphone and disconnects. -->
   <FactionGreetingHostile>يطلق {0} بعض الشتائم عبر الميكروفون ثم يقطع الاتصال.</FactionGreetingHostile>
   <!-- EN: {0} demands that you make a gesture of goodwill, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed. Until then, {0_pronoun} is unwilling to talk.\n\nMuttering an insult, {0_pronoun} disconnects. -->
-  <FactionGreetingHostileAppreciative>يطالبك {0} ببادرة حسن نية، مثل جلب الهدايا إلى إحدى مستوطناتـ{0_possessive} أو إطلاق سراح أسرى فصيلـ{0_possessive} دون أذى. وحتى ذلك الحين، لا يرغب {0_pronoun} في التحدث.\n\nثم يقطع {0_pronoun} الاتصال متمتماً بإهانة.</FactionGreetingHostileAppreciative>
+  <FactionGreetingHostileAppreciative>{0_gender ? يطالبك : تطالبك} {0} ببادرة حسن نية، مثل جلب الهدايا إلى إحدى مستوطناتـ{0_possessive} أو إطلاق سراح أسرى فصيلـ{0_possessive} دون أذى. وحتى ذلك الحين، لا {0_gender ? يرغب : ترغب} {0_pronoun} في التحدث.\n\nثم {0_gender ? يقطع : تقطع} {0_pronoun} الاتصال {0_gender ? متمتماً : متمتمة} بإهانة.</FactionGreetingHostileAppreciative>
   <!-- EN: {0} greets {NEGOTIATOR_labelShort} and asks what business you want to handle. -->
   <FactionGreetingWary>يرحب {0} بـ{NEGOTIATOR_labelShort} ويسأل عن الأمر الذي تريد مناقشته.</FactionGreetingWary>
   <!-- EN: {0} greets {NEGOTIATOR_labelShort} warmly and asks what {LEADER_pronoun} can do to help you. -->
-  <FactionGreetingWarm>يرحب {0} بـ{NEGOTIATOR_labelShort} بحفاوة ويسأل عما يمكن أن يفعله {LEADER_pronoun} لمساعدتك.</FactionGreetingWarm>
+  <FactionGreetingWarm>{LEADER_gender ? يرحب : ترحب} {0} بـ{NEGOTIATOR_labelShort} بحفاوة {LEADER_gender ? ويسأل : وتسأل} عما يمكن أن {LEADER_gender ? يفعله : تفعله} {LEADER_pronoun} لمساعدتك.</FactionGreetingWarm>
 
   <!-- EN: won't do {0} -->
   <WorkTypeDisablesOption>لن يقوم بـ{0}</WorkTypeDisablesOption>

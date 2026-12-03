@@ -5,6 +5,7 @@
   <Anesthetic.label>مخدر</Anesthetic.label>
   <!-- EN: Sleep drugs in the bloodstream. Anesthetic renders creatures unconscious. -->
   <Anesthetic.description>عقاقير منومة في مجرى الدم. المخدر يجعل المخلوقات تفقد الوعي.</Anesthetic.description>
+  <Anesthetic.labelNoun>تخدير</Anesthetic.labelNoun>
   <!-- EN: wearing off -->
   <Anesthetic.stages.wearing_off.label>يزول</Anesthetic.stages.wearing_off.label>
   <!-- EN: woozy -->
@@ -16,6 +17,7 @@
   <BloodLoss.label>فقدان الدم</BloodLoss.label>
   <!-- EN: A reduction in the normal blood volume. Minor blood loss has relatively mild effects, but when blood loss becomes severe, oxygen transport becomes badly impaired and the victim loses the ability to move. Extreme blood loss leads to death.\n\nBlood loss naturally recovers over time as the body slowly regenerates its blood supply. -->
   <BloodLoss.description>انخفاض في حجم الدم الطبيعي. لفقدان الدم الطفيف تأثيرات خفيفة نسبياً، لكن عندما يصبح فقدان الدم حاداً، يضعف نقل الأكسجين بشدة ويفقد المصاب القدرة على الحركة. يؤدي فقدان الدم الشديد إلى الموت.\n\nيتعافى فقدان الدم طبيعياً مع مرور الوقت بينما يعيد الجسم إنتاج مخزونه من الدم ببطء.</BloodLoss.description>
+  <BloodLoss.labelNoun>فقدان الدم</BloodLoss.labelNoun>
   <!-- EN: minor -->
   <BloodLoss.stages.minor-0.label>طفيف</BloodLoss.stages.minor-0.label>
   <!-- EN: minor -->
@@ -52,6 +54,7 @@
   <CryptosleepSickness.description>آثار لاحقة لاستخدام كبسولة سبات تجميدي. يعلق السبات التجميدي ويستبدل العديد من وظائف الجسم لمنع الشيخوخة والموت. عند الخروج من السبات التجميدي، يستغرق الجسم وقتاً لإعادة بدء وإعادة توازن عملياته الاستقلابية الطبيعية. بينما يستمر هذا، يعاني المريض من الغثيان والدوار وإحساس بالتشوش في العقل.</CryptosleepSickness.description>
   <!-- EN: After-effects of using a cryptosleep pod including dizziness, nausea, and vomiting. -->
   <CryptosleepSickness.descriptionShort>آثار لاحقة لاستخدام كبسولة سبات تجميدي تشمل الدوار والغثيان والقيء.</CryptosleepSickness.descriptionShort>
+  <CryptosleepSickness.labelNoun>مرض السبات التجميدي</CryptosleepSickness.labelNoun>
   
   <!-- EN: drug overdose -->
   <DrugOverdose.label>جرعة عقاقير زائدة</DrugOverdose.label>
@@ -74,6 +77,7 @@
   <FoodPoisoning.label>تسمم غذائي</FoodPoisoning.label>
   <!-- EN: Gastrointestinal illness caused by consuming decayed or unclean food. It can be caused by eating rotten food, by incompetent cooks accidentally poisoning meals, or by eating from unsafe wild sources. The patient will vomit and feel sick for some time. -->
   <FoodPoisoning.description>مرض معدي معوي ناتج عن تناول طعام متعفن أو غير نظيف. يمكن أن يحدث بسبب أكل طعام فاسد، أو بسبب طهاة غير أكفاء يسممون الوجبات عن طريق الخطأ، أو بسبب الأكل من مصادر برية غير آمنة. سيتقيأ المريض ويشعر بالمرض لبعض الوقت.</FoodPoisoning.description>
+  <FoodPoisoning.labelNoun>تسمم غذائي</FoodPoisoning.labelNoun>
   <!-- EN: recovering -->
   <FoodPoisoning.stages.recovering.label>يتعافى</FoodPoisoning.stages.recovering.label>
   <!-- EN: major -->
@@ -143,6 +147,7 @@
   <ResurrectionSickness.label>مرض البعث</ResurrectionSickness.label>
   <!-- EN: After-effects of resurrection. Artificially-restarted body processes take time to rebalance themselves. -->
   <ResurrectionSickness.description>آثار لاحقة للبعث. العمليات الجسمية التي تمت إعادة تشغيلها اصطناعياً تستغرق وقتاً لإعادة توازن نفسها.</ResurrectionSickness.description>
+  <ResurrectionSickness.labelNoun>مرض البعث</ResurrectionSickness.labelNoun>
   
   <!-- EN: toxic buildup -->
   <ToxicBuildup.label>تراكم السموم</ToxicBuildup.label>
@@ -150,6 +155,7 @@
   <ToxicBuildup.description>سم في مجرى الدم. يمكن أن يأتي من مصادر مختلفة، بما في ذلك السموم البيئية، أو العضات السامة، أو الأسلحة المسمومة.\n\nفي الجرعات العالية، يكون تراكم السموم مميتاً. حتى في الجرعات المنخفضة، يمكن أن يولد سرطانات.\n\nإذا مات مخلوق مع تراكم سموم، فهناك احتمال أنه لا يمكن أكله. كلما زاد تراكم السموم، زاد الاحتمال.</ToxicBuildup.description>
   <!-- EN: {PAWN_nameDef} is showing early signs of toxic buildup. Keep {PAWN_objective} away from sources of toxins. -->
   <ToxicBuildup.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>تظهر على {PAWN_nameDef} علامات مبكرة لتراكم السموم. أبقـ{PAWN_objective} بعيداً عن مصادر السموم.</ToxicBuildup.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <ToxicBuildup.labelNoun>تراكم السموم</ToxicBuildup.labelNoun>
   <!-- EN: initial -->
   <ToxicBuildup.stages.initial-0.label>أولي</ToxicBuildup.stages.initial-0.label>
   <!-- EN: initial -->

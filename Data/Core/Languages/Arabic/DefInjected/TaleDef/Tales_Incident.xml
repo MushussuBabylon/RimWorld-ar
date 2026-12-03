@@ -36,10 +36,10 @@
     <li>circumstance_phrase->تضيء [TerrainFeature]</li>
     <li>circumstance_phrase->تطفو فوق [Community]</li>
     <li>circumstance_phrase->محتضنة بين [TerrainFeature] و[TerrainFeature]</li>
-    <li>desc_sentence->في الأسفل، [PAWN_nameDef] يلعب [Game] بنظرة [AdjectiveFriendly].</li>
-    <li>desc_sentence->[PAWN_nameDef] يشاهد بذهول على وجهـ[PAWN_possessive].</li>
+    <li>desc_sentence->في الأسفل، [PAWN_nameDef] {PAWN_gender ? يلعب : تلعب} [Game] بنظرة [AdjectiveFriendly].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشاهد : تشاهد} بذهول على وجهـ[PAWN_possessive].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يشاهدون من الأسفل.</li>
-    <li>desc_sentence->[PAWN_nameDef] يجلس قرب [TerrainFeature]، محدقاً في السماء.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يجلس : تجلس} قرب [TerrainFeature]، محدقاً في السماء.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s تتجول بسلام.</li>
     <li>desc_sentence->لا يوجد أي [Enemy] في الأفق.</li>
  </Aurora.rulePack.rulesStrings>
@@ -69,22 +69,22 @@
   -->
   <CaravanAmbushedByHumanlike.rulePack.rulesStrings>
     <li>tale_noun->قافلة [PAWN_nameDef] تتعرض لكمين</li>
-    <li>image->[PAWN_nameFull] يرتعد خوفاً [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتحرك لحماية حليف [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتحرك للهجوم [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يهاجم [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يصرخ بصوت عال [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يجري [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتصارع مع خصم [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يدافع عن نفسـ[PAWN_objective] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يرتعد : ترتعد} خوفاً [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتحرك : تتحرك} لحماية حليف [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتحرك : تتحرك} للهجوم [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يهاجم : تهاجم} [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يصرخ : تصرخ} بصوت عال [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يجري : تجري} [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتصارع : تتصارع} مع خصم [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يدافع : تدافع} عن نفسـ[PAWN_objective] [circumstance_group]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveBadass]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveBadass]</li>
-    <li>circumstance_phrase->بينما يشهر سلاحـ[PAWN_possessive]</li>
-    <li>circumstance_phrase->بينما يتصبب عرقاً من الجهد</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يشهر : تشهر} سلاحـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يتصبب : تتصبب} عرقاً من الجهد</li>
     <li>desc_sentence->[Quantity_adjphrase] شخصيات بعيدة تقترب من خلف [TerrainFeature].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Enemy]s يمكن رؤيتهم على البعد.</li>
-    <li>desc_sentence->[PAWN_nameDef] محاصر عملياً من [Enemy]s.</li>
-    <li>desc_sentence->[PAWN_nameDef] يواجهه [Enemy].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? محاصر : محاصرة} {PAWN_gender ? عملياً : عملية} من [Enemy]s.</li>
+    <li>desc_sentence->[PAWN_nameDef] يواجهـ[PAWN_objective] [Enemy].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s يفرون من مشهد النزاع خوفاً.</li>
     <li>desc_sentence->على البعد، يراقب أحد [PersonJob].</li>
  </CaravanAmbushedByHumanlike.rulePack.rulesStrings>
@@ -112,16 +112,16 @@
   -->
   <CaravanAmbushedByManhunter.rulePack.rulesStrings>
     <li>tale_noun->قافلة [PAWN_nameDef] تتعرض لكمين</li>
-    <li>image->[PAWN_nameFull] يرتعد خوفاً [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتحرك لحماية حليف [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتحرك للهجوم [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يهاجم [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يصرخ بصوت عال [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يجري [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يرتعد : ترتعد} خوفاً [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتحرك : تتحرك} لحماية حليف [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتحرك : تتحرك} للهجوم [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يهاجم : تهاجم} [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يصرخ : تصرخ} بصوت عال [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يجري : تجري} [circumstance_group]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveBadass]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveBadass]</li>
-    <li>circumstance_phrase->بينما يشهر سلاحـ[PAWN_possessive]</li>
-    <li>circumstance_phrase->بينما يتصبب عرقاً من الجهد</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يشهر : تشهر} سلاحـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يتصبب : تتصبب} عرقاً من الجهد</li>
     <li>circumstance_phrase->بينما هو مغطى بـ[Gore]</li>
     <li>desc_sentence->[Quantity_adjphrase] من الحيوانات البعيدة تقترب من خلف [TerrainFeature].</li>
     <li>desc_sentence->[Gore] يغطي الأرض.</li>
@@ -159,17 +159,18 @@
   <CaravanDemand.rulePack.rulesStrings>
     <li>tale_noun->قافلة [PAWN_nameDef] تتلقى طلباً</li>
     <li>tale_noun->قافلة [PAWN_nameDef] تتعرض للتهديد</li>
-    <li>image->[PAWN_nameFull] يرتعد خوفاً [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يصرخ بصوت عال [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يفكر [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يحدق بغضب [circumstance_group]</li>
-    <li>image->[PAWN_nameFull]، مهدد من قبل [PersonJob]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يشهر [Weapon] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يرتعد : ترتعد} خوفاً [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يصرخ : تصرخ} بصوت عال [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يفكر : تفكر} [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحدق : تحدق} بغضب [circumstance_group]</li>
+    <li>image(PAWN_gender==Female)->[PAWN_nameFull]، مهددة من قبل [PersonJob]، [circumstance_group]</li>
+    <li>image(PAWN_gender!=Female)->[PAWN_nameFull]، مهدد من قبل [PersonJob]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يشهر : تشهر} [Weapon] [circumstance_group]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveBadass]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveAngsty]</li>
-    <li>circumstance_phrase->بينما يراقب الآخرون</li>
-    <li>circumstance_phrase->بينما يتعرض للتهديد من [Enemy]s</li>
-    <li>desc_sentence->[PAWN_nameDef] محاصر عملياً من [Enemy]s.</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يراقب : تراقب} الآخرون</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يتعرض : تتعرض} للتهديد من [Enemy]s</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? محاصر : محاصرة} {PAWN_gender ? عملياً : عملية} من [Enemy]s.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Enemy]s قريبون، [action].</li>
     <li>desc_sentence->تغرب الشمس خلف [TerrainFeature].</li>
     <li>desc_sentence->تشرق الشمس فوق [TerrainFeature].</li>
@@ -210,17 +211,17 @@
   -->
   <CaravanMeeting.rulePack.rulesStrings>
     <li>tale_noun->قافلة [PAWN_nameDef] يلتقي بها آخرون</li>
-    <li>image->[PAWN_nameFull] يحيي [PersonJob] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتفحص [PersonJob] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينادي على [PersonJob] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يسير نحو [PersonJob] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتحدث بهدوء [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يصرخ بصوت عال [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يلعب [Game] مع [PersonJob] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحيي : تحيي} [PersonJob] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتفحص : تتفحص} [PersonJob] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينادي : تنادي} على [PersonJob] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يسير : تسير} نحو [PersonJob] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتحدث : تتحدث} بهدوء [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يصرخ : تصرخ} بصوت عال [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يلعب : تلعب} [Game] مع [PersonJob] [circumstance_group]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveFriendly]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveFriendly]</li>
     <li>circumstance_phrase->بينما [VerbFriendly]</li>
-    <li>circumstance_phrase->بينما يراقب الآخرون</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يراقب : تراقب} الآخرون</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s [event].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s [event].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s تحيط بالمجموعة.</li>
@@ -263,10 +264,10 @@
     <li>circumstance_phrase->غسق يغطي [TerrainFeature] قريب</li>
     <li>circumstance_phrase->غسق يغطي [Quantity_adjphrase] من [TerrainFeature]s القريبة</li>
     <li>circumstance_phrase->مع ظهور النجوم</li>
-    <li>desc_sentence->في الأسفل، [PAWN_nameDef] يلعب [Game] بنظرة [AdjectiveFriendly].</li>
-    <li>desc_sentence->[PAWN_nameDef] يشاهد بذهول على وجهـ[PAWN_possessive].</li>
+    <li>desc_sentence->في الأسفل، [PAWN_nameDef] {PAWN_gender ? يلعب : تلعب} [Game] بنظرة [AdjectiveFriendly].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشاهد : تشاهد} بذهول على وجهـ[PAWN_possessive].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يشاهدون من الأسفل.</li>
-    <li>desc_sentence->[PAWN_nameDef] يجلس قرب [TerrainFeature]، محدقاً في السماء.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يجلس : تجلس} قرب [TerrainFeature]، محدقاً في السماء.</li>
     <li>desc_sentence->[Community] من المتفرجين تشاهد السماء بسلام.</li>
     <li>desc_sentence->لا يوجد أي [Enemy] في الأفق.</li>
  </Eclipse.rulePack.rulesStrings>
@@ -303,14 +304,14 @@
     <li>desc_sentence->A spaceship is visible in the far distance.</li>
   -->
   <EndGame_ShipEscape.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يتلقى رسالة من صديق قديم</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يتلقى : تتلقى} رسالة من صديق قديم</li>
     <li>tale_noun->فرصة تصل إلى [Community] التابع لـ[PAWN_nameDef]</li>
-    <li>image->[PAWN_nameDef] يفتح رسالة أوصلها [delivery_method] بينما [circumstance_group]</li>
-    <li>image->[PAWN_nameDef] يستخدم بلورة بيانات أوصلها [delivery_method] بينما [circumstance_group]</li>
-    <li>image->[PAWN_nameDef] يفك لفافة أوصلها [delivery_method] بينما [circumstance_group]</li>
-    <li>image->[PAWN_nameDef] يتلقى إرسالاً من [transmission_source] بينما [circumstance_group]</li>
-    <li>image->[PAWN_nameDef] يتلقى رسالة من [transmission_source] بينما [circumstance_group]</li>
-    <li>image->[PAWN_nameDef] يستمع إلى رسالة من [transmission_source] بينما [circumstance_group]</li>
+    <li>image->[PAWN_nameDef] {PAWN_gender ? يفتح : تفتح} رسالة أوصلها [delivery_method] بينما [circumstance_group]</li>
+    <li>image->[PAWN_nameDef] {PAWN_gender ? يستخدم : تستخدم} بلورة بيانات أوصلها [delivery_method] بينما [circumstance_group]</li>
+    <li>image->[PAWN_nameDef] {PAWN_gender ? يفك : تفك} لفافة أوصلها [delivery_method] بينما [circumstance_group]</li>
+    <li>image->[PAWN_nameDef] {PAWN_gender ? يتلقى : تتلقى} إرسالاً من [transmission_source] بينما [circumstance_group]</li>
+    <li>image->[PAWN_nameDef] {PAWN_gender ? يتلقى : تتلقى} رسالة من [transmission_source] بينما [circumstance_group]</li>
+    <li>image->[PAWN_nameDef] {PAWN_gender ? يستمع : تستمع} إلى رسالة من [transmission_source] بينما [circumstance_group]</li>
     <li>delivery_method->[Animal]</li>
     <li>delivery_method->[PersonJob]</li>
     <li>delivery_method->[Quantity_adjphrase] من [Animal]s</li>
@@ -319,15 +320,15 @@
     <li>transmission_source->إشارة منخفضة الطاقة</li>
     <li>transmission_source->إشارة بعيدة المدى</li>
     <li>transmission_source->إشارة غامضة</li>
-    <li>circumstance_phrase->يقف وحيداً قرب [TerrainFeature]</li>
-    <li>circumstance_phrase->يستكشف [TerrainFeature]</li>
-    <li>circumstance_phrase->يعتني بالمحاصيل</li>
-    <li>circumstance_phrase->يمر [Animal] متجولاً</li>
-    <li>circumstance_phrase->يلعب [Game]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يقف : تقف} وحيداً قرب [TerrainFeature]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يستكشف : تستكشف} [TerrainFeature]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يعتني : تعتني} بالمحاصيل</li>
+    <li>circumstance_phrase->{PAWN_gender ? يمر : تمر} [Animal] متجولاً</li>
+    <li>circumstance_phrase->{PAWN_gender ? يلعب : تلعب} [Game]</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s تتجول في الجوار، غير مدركة.</li>
-    <li>desc_sentence->بينما يقرأ [PAWN_pronoun]، يبدأ [PAWN_pronoun] في [VerbFriendly].</li>
+    <li>desc_sentence->بينما {PAWN_gender ? يقرأ : تقرأ} [PAWN_pronoun]، {PAWN_gender ? يبدأ : تبدأ} [PAWN_pronoun] في [VerbFriendly].</li>
     <li>desc_sentence->[PersonJob] طيفي يراقب من السحاب.</li>
-    <li>desc_sentence->[PAWN_nameDef] يجلس قرب [TerrainFeature].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يجلس : تجلس} قرب [TerrainFeature].</li>
     <li>desc_sentence->يمكن رؤية [Community] على بعد مسافة شاسعة.</li>
     <li>desc_sentence->يمكن رؤية سفينة فضاء على بعد مسافة شاسعة.</li>
  </EndGame_ShipEscape.rulePack.rulesStrings>
@@ -367,13 +368,13 @@
     <li>behavior->جدار</li>
     <li>behavior->جدار متقدم</li>
     <li>behavior->جدار مقترب</li>
-    <li>circumstance_phrase->يتقدم نحو [Community]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يتقدم : تتقدم} نحو [Community]</li>
     <li>circumstance_phrase->تحت سحابة مخيفة</li>
-    <li>circumstance_phrase->يكاد يغلف [TerrainFeature]</li>
-    <li>circumstance_phrase->يكاد يغلف [Quantity_adjphrase] من [TerrainFeature]s</li>
-    <li>desc_sentence->[PAWN_nameDef] يشاهد بخوف واضح.</li>
-    <li>desc_sentence->[PAWN_nameDef] يشاهد بذهول على وجهـ[PAWN_possessive].</li>
-    <li>desc_sentence->[PAWN_nameDef] ينسق إجراءات دفاعية.</li>
+    <li>circumstance_phrase->{PAWN_gender ? يكاد : تكاد} يغلف [TerrainFeature]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يكاد : تكاد} يغلف [Quantity_adjphrase] من [TerrainFeature]s</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشاهد : تشاهد} بخوف واضح.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشاهد : تشاهد} بذهول على وجهـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينسق : تنسق} إجراءات دفاعية.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يهرعون للاستعداد.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s يفرون من المنطقة.</li>
     <li>desc_sentence->لقد غادرت كل الحياة الحيوانية المنطقة.</li>
@@ -414,12 +415,12 @@
     <li>circumstance_phrase->تهاجم [Quantity_adjphrase] من [PersonJob]s</li>
     <li>circumstance_phrase->تنبثق من الأرض</li>
     <li>circumstance_phrase->تذبح [Quantity_adjphrase] من [Animal]s</li>
-    <li>desc_sentence->[PAWN_nameDef] ينظم مقاومة.</li>
-    <li>desc_sentence->[PAWN_nameDef] يشهر [Weapon] دفاعياً.</li>
-    <li>desc_sentence->[PAWN_nameDef] يرقد على الأرض، مصاباً.</li>
-    <li>desc_sentence->[PAWN_nameDef] يرد بـ[Weapon][PAWN_possessive].</li>
-    <li>desc_sentence->[PAWN_nameDef] يرتدي تعبيراً [AdjectiveBadass].</li>
-    <li>desc_sentence->[PAWN_nameDef] يرتدي تعبيراً [AdjectiveAngsty].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينظم : تنظم} مقاومة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشهر : تشهر} [Weapon] دفاعياً.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرقد : ترقد} على الأرض، مصاباً.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرد : ترد} بـ[Weapon][PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرتدي : ترتدي} تعبيراً [AdjectiveBadass].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرتدي : ترتدي} تعبيراً [AdjectiveAngsty].</li>
     <li>desc_sentence->الأرض مغطاة بـ[Gore].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يفرون من المنطقة.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s يفرون من المنطقة.</li>
@@ -472,12 +473,12 @@
     <li>hate_emotion->كراهية</li>
     <li>hate_emotion->غضب</li>
     <li>hate_emotion->غيظ</li>
-    <li>desc_sentence->[PAWN_nameDef] ينظم مقاومة.</li>
-    <li>desc_sentence->[PAWN_nameDef] يشهر [Weapon] دفاعياً.</li>
-    <li>desc_sentence->[PAWN_nameDef] يرقد على الأرض، مصاباً.</li>
-    <li>desc_sentence->[PAWN_nameDef] يرد بـ[Weapon][PAWN_possessive].</li>
-    <li>desc_sentence->[PAWN_nameDef] يرتدي تعبيراً [AdjectiveBadass].</li>
-    <li>desc_sentence->[PAWN_nameDef] يرتدي تعبيراً [AdjectiveAngsty].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينظم : تنظم} مقاومة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشهر : تشهر} [Weapon] دفاعياً.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرقد : ترقد} على الأرض، مصاباً.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرد : ترد} بـ[Weapon][PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرتدي : ترتدي} تعبيراً [AdjectiveBadass].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرتدي : ترتدي} تعبيراً [AdjectiveAngsty].</li>
     <li>desc_sentence->الأرض مغطاة بـ[Gore].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يفرون من المنطقة.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s يفرون من المنطقة.</li>
@@ -527,9 +528,9 @@
     <li>ground_circumstance->محاطة بحطام منصهر</li>
     <li>ground_circumstance->مطمورة جزئياً في الأرض</li>
     <li>ground_circumstance->ترقد في فوهة متشققة</li>
-    <li>desc_sentence->[PAWN_nameDef] ينظر بدهشة.</li>
-    <li>desc_sentence->[PAWN_nameDef] ينظر بحماس.</li>
-    <li>desc_sentence->[PAWN_nameDef] ينظر بصدمة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينظر : تنظر} بدهشة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينظر : تنظر} بحماس.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينظر : تنظر} بصدمة.</li>
     <li>desc_sentence->[Quantity_adjphrase] شخصيات تقترب من [TerrainFeature] قريب.</li>
     <li>desc_sentence->[Quantity_adjphrase] شخصيات يعدون الأدوات والمعدات.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s تتسكع بقلق.</li>
@@ -585,20 +586,21 @@
     <li>circumstance_phrase->تزأر منتشية بالنصر</li>
     <li>circumstance_phrase->تشهر [Weapon]s</li>
     <li>circumstance_phrase->مغطاة بـ[Gore]</li>
-    <li>desc_sentence->[PAWN_nameDef] ينظم مقاومة بينما [defender_circumstance].</li>
-    <li>desc_sentence->[PAWN_nameDef] يشهر [Weapon] دفاعياً بينما [defender_circumstance].</li>
-    <li>desc_sentence->[PAWN_nameDef] يرقد على الأرض، مصاباً.</li>
-    <li>desc_sentence->[PAWN_nameDef] يرد بـ[Weapon][PAWN_possessive] بينما [defender_circumstance].</li>
-    <li>desc_sentence->[PAWN_nameDef] يقف بطول مبنى، [defender_circumstance].</li>
-    <li>desc_sentence->[PAWN_nameDef] يرتدي تعبيراً [AdjectiveBadass].</li>
-    <li>desc_sentence->[PAWN_nameDef] يرتدي تعبيراً [AdjectiveAngsty].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينظم : تنظم} مقاومة بينما [defender_circumstance].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشهر : تشهر} [Weapon] دفاعياً بينما [defender_circumstance].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرقد : ترقد} على الأرض، مصاباً.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرد : ترد} بـ[Weapon][PAWN_possessive] بينما [defender_circumstance].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يقف : تقف} بطول مبنى، [defender_circumstance].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرتدي : ترتدي} تعبيراً [AdjectiveBadass].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرتدي : ترتدي} تعبيراً [AdjectiveAngsty].</li>
     <li>desc_sentence->الأرض مغطاة بـ[Gore].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يفرون من المنطقة.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s يفرون من المنطقة.</li>
-    <li>defender_circumstance->يصرخ منتشياً</li>
-    <li>defender_circumstance->يتوهج [Color]</li>
-    <li>defender_circumstance->يرفع قبضة يده متحدياً</li>
-    <li>defender_circumstance->يستعرض عضلاتـ[PAWN_possessive]</li>
+    <li>defender_circumstance->{PAWN_gender ? يصرخ : تصرخ} {PAWN_gender ? منتشياً : منتشية}</li>
+    <li>defender_circumstance->{PAWN_gender ? يتوهج : تتوهج} [Color]</li>
+    <li>defender_circumstance->{PAWN_gender ? يرفع : ترفع} قبضة {PAWN_gender ? يده : يدها} {PAWN_gender ? متحدياً : متحدية}</li>
+    <li>defender_circumstance(PAWN_gender==Female)->تستعرض عضلاتـ[PAWN_possessive]</li>
+    <li>defender_circumstance(PAWN_gender!=Female)->يستعرض عضلاتـ[PAWN_possessive]</li>
  </Raid.rulePack.rulesStrings>
   
   <!-- EN: ship part crash -->
@@ -651,21 +653,22 @@
     <li>circumstance_phrase->تذبح [Quantity_adjphrase] من [Animal]s</li>
     <li>circumstance_phrase->مغطاة بـ[Gore]</li>
     <li>circumstance_phrase->منبعجة وتطلق شراراً</li>
-    <li>desc_sentence->[PAWN_nameDef] ينظم مقاومة بينما [defender_circumstance].</li>
-    <li>desc_sentence->[PAWN_nameDef] يشهر [Weapon] دفاعياً بينما [defender_circumstance].</li>
-    <li>desc_sentence->[PAWN_nameDef] يرقد على الأرض، مصاباً.</li>
-    <li>desc_sentence->[PAWN_nameDef] يرد بـ[Weapon][PAWN_possessive] بينما [defender_circumstance].</li>
-    <li>desc_sentence->[PAWN_nameDef] يقف بطول مبنى، [defender_circumstance].</li>
-    <li>desc_sentence->[PAWN_nameDef] يرتدي تعبيراً [AdjectiveBadass].</li>
-    <li>desc_sentence->[PAWN_nameDef] يرتدي تعبيراً [AdjectiveAngsty].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينظم : تنظم} مقاومة بينما [defender_circumstance].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشهر : تشهر} [Weapon] دفاعياً بينما [defender_circumstance].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرقد : ترقد} على الأرض، مصاباً.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرد : ترد} بـ[Weapon][PAWN_possessive] بينما [defender_circumstance].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يقف : تقف} بطول مبنى، [defender_circumstance].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرتدي : ترتدي} تعبيراً [AdjectiveBadass].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرتدي : ترتدي} تعبيراً [AdjectiveAngsty].</li>
     <li>desc_sentence->الأرض مغطاة بـ[Gore].</li>
     <li>desc_sentence->الأرض مغطاة بخردة معدنية.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يفرون من المنطقة.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s يفرون من المنطقة.</li>
-    <li>defender_circumstance->يصرخ منتشياً</li>
-    <li>defender_circumstance->يتوهج [Color]</li>
-    <li>defender_circumstance->يرفع قبضة يده متحدياً</li>
-    <li>defender_circumstance->يستعرض عضلاتـ[PAWN_possessive]</li>
+    <li>defender_circumstance->{PAWN_gender ? يصرخ : تصرخ} {PAWN_gender ? منتشياً : منتشية}</li>
+    <li>defender_circumstance->{PAWN_gender ? يتوهج : تتوهج} [Color]</li>
+    <li>defender_circumstance->{PAWN_gender ? يرفع : ترفع} قبضة {PAWN_gender ? يده : يدها} {PAWN_gender ? متحدياً : متحدية}</li>
+    <li>defender_circumstance(PAWN_gender==Female)->تستعرض عضلاتـ[PAWN_possessive]</li>
+    <li>defender_circumstance(PAWN_gender!=Female)->يستعرض عضلاتـ[PAWN_possessive]</li>
  </ShipPartCrash.rulePack.rulesStrings>
   
   <!-- EN: tornado -->
@@ -703,13 +706,13 @@
     <li>behavior->مقترب</li>
     <li>behavior->سريع الحركة</li>
     <li>behavior->دوار</li>
-    <li>circumstance_phrase->يحمل الحطام معه</li>
-    <li>circumstance_phrase->يمر فوق [TerrainFeature]</li>
-    <li>circumstance_phrase->يحجب [TerrainFeature]</li>
-    <li>circumstance_phrase->يغلف [TerrainFeature]</li>
-    <li>desc_sentence->[PAWN_nameDef] يشاهد بخوف واضح.</li>
-    <li>desc_sentence->[PAWN_nameDef] يشاهد بذهول على وجهـ[PAWN_possessive].</li>
-    <li>desc_sentence->[PAWN_nameDef] ينسق إجراءات دفاعية.</li>
+    <li>circumstance_phrase->{PAWN_gender ? يحمل : تحمل} الحطام معه</li>
+    <li>circumstance_phrase->{PAWN_gender ? يمر : تمر} فوق [TerrainFeature]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يحجب : تحجب} [TerrainFeature]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يغلف : تغلف} [TerrainFeature]</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشاهد : تشاهد} بخوف واضح.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشاهد : تشاهد} بذهول على وجهـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينسق : تنسق} إجراءات دفاعية.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يهرعون للاستعداد.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s يفرون من المنطقة.</li>
     <li>desc_sentence->لقد غادرت كل الحياة الحيوانية المنطقة.</li>
@@ -756,11 +759,11 @@
     <li>circumstance_phrase->يمر فوق [TerrainFeature]</li>
     <li>circumstance_phrase->يحجب [TerrainFeature]</li>
     <li>circumstance_phrase->يغلف [TerrainFeature]</li>
-    <li>desc_sentence->[COLONIST_nameDef] يشاهد بخوف واضح.</li>
-    <li>desc_sentence(p=0.5)->[COLONIST_nameDef] يشاهد بذهول على وجهـ[COLONIST_possessive].</li>
-    <li>desc_sentence(p=0.5)->[ATTACKER_nameDef] يشاهد بذهول على وجهـ[ATTACKER_possessive].</li>
-    <li>desc_sentence->[COLONIST_nameDef] ينسق إجراءات دفاعية.</li>
-    <li>desc_sentence->[ATTACKER_nameDef] يقهقه بسرور.</li>
+    <li>desc_sentence->[COLONIST_nameDef] {COLONIST_gender ? يشاهد : تشاهد} بخوف واضح.</li>
+    <li>desc_sentence(p=0.5)->[COLONIST_nameDef] {COLONIST_gender ? يشاهد : تشاهد} بذهول على وجهـ[COLONIST_possessive].</li>
+    <li>desc_sentence(p=0.5)->[ATTACKER_nameDef] {ATTACKER_gender ? يشاهد : تشاهد} بذهول على وجهـ[ATTACKER_possessive].</li>
+    <li>desc_sentence->[COLONIST_nameDef] {COLONIST_gender ? ينسق : تنسق} إجراءات دفاعية.</li>
+    <li>desc_sentence->[ATTACKER_nameDef] {ATTACKER_gender ? يقهقه : تقهقه} بسرور.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يهرعون للاستعداد.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s يفرون من المنطقة.</li>
     <li>desc_sentence->لقد غادرت كل الحياة الحيوانية المنطقة.</li>
@@ -800,10 +803,10 @@
     <li>circumstance_phrase->مغطاة ببريق خافت من الغبار المضيء</li>
     <li>circumstance_phrase->مرتبة بنمط يوحي بالعظام</li>
     <li>circumstance_phrase->تنتظر توقف السم</li>
-    <li>desc_sentence->[PAWN_nameDef] يرقد على الأرض، جسمـ[PAWN_possessive] ملتوي بزاوية غير اعتيادية.</li>
-    <li>desc_sentence->[PAWN_nameDef] يختبئ قرب [TerrainFeature]، يحدق بنظرة [AdjectiveAngsty].</li>
-    <li>desc_sentence->[PAWN_nameDef] ينظر بصدمة.</li>
-    <li>desc_sentence->[PAWN_nameDef] يستريح بهدوء مع طبقة من العرق على وجهـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرقد : ترقد} على الأرض، جسمـ[PAWN_possessive] ملتوي بزاوية غير اعتيادية.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يختبئ : تختبئ} قرب [TerrainFeature]، يحدق بنظرة [AdjectiveAngsty].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينظر : تنظر} بصدمة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يستريح : تستريح} بهدوء مع طبقة من العرق على وجهـ[PAWN_possessive].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s الميتة ترقد على الأرض.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s المحتضرة ترقد على الأرض.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s تتسكع بقلق.</li>
@@ -838,10 +841,11 @@
     <li>circumstance_phrase->مع انعدام الحياة في الأفق</li>
     <li>circumstance_phrase->بالكاد مضاءة بأعمدة رفيعة من الضوء</li>
     <li>circumstance_phrase->مضاءة بشكل صارخ بضوء أزرق بارد</li>
-    <li>desc_sentence->[PAWN_nameDef] يتكوم قرب نار.</li>
-    <li>desc_sentence->ليبقى دافئاً، يرتدي [PAWN_nameDef] [Quantity_adjphrase] من [Apparel]s.</li>
-    <li>desc_sentence->[PAWN_nameDef] يجلس بالقرب، منهك بشكل واضح من المحنة.</li>
-    <li>desc_sentence->[PAWN_nameDef] يختبئ قرب [TerrainFeature]، يحدق بنظرة [AdjectiveAngsty].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يتكوم : تتكوم} قرب نار.</li>
+    <li>desc_sentence(PAWN_gender==Female)->لتبقى دافئةً، ترتدي [PAWN_nameDef] [Quantity_adjphrase] من [Apparel]s.</li>
+    <li>desc_sentence(PAWN_gender!=Female)->ليبقى دافئاً، يرتدي [PAWN_nameDef] [Quantity_adjphrase] من [Apparel]s.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يجلس : تجلس} بالقرب، منهك بشكل واضح من المحنة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يختبئ : تختبئ} قرب [TerrainFeature]، يحدق بنظرة [AdjectiveAngsty].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]ات المتضورة جوعاً تحيط بالمشهد.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]ات المرتجفة تحيط بالمشهد.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]ات المحتضرة ترقد على الأرض.</li>
