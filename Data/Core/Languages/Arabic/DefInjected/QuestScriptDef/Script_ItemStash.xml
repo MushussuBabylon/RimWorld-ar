@@ -7,7 +7,7 @@
   -->
   <OpportunitySite_ItemStash.questDescriptionRules.rulesStrings>
     <li>questDescription(askerIsNull==true)->لقد اعترضنا رسائل حول مجموعة من العناصر القيمة بقيمة [itemStashContentsValue] ليست بعيدة عن [map_definite]. تتكون المجموعة من:\n\n[itemStashContents]\n\nيبدو أن [allSitePartsDescriptionsExceptFirst]</li>
-    <li>questDescription(asker_factionLeader==True)->أبلغنا [asker_nameDef]، [asker_faction_leaderTitle] من [asker_faction_name]، عن مجموعة من العناصر القيمة بقيمة [itemStashContentsValue] ليست بعيدة عنا. تتكون المجموعة من:\n\n[itemStashContents]\n\nيقول [asker_label] إن [allSitePartsDescriptionsExceptFirst]</li>
+    <li>questDescription(asker_factionLeader==True)->{asker_gender ? أبلغنا : أبلغتنا} [asker_nameDef]، [asker_faction_leaderTitle] من [asker_faction_name]، عن مجموعة من العناصر القيمة بقيمة [itemStashContentsValue] ليست بعيدة عنا. تتكون المجموعة من:\n\n[itemStashContents]\n\n{asker_gender ? يقول : تقول} [asker_label] إن [allSitePartsDescriptionsExceptFirst]</li>
  </OpportunitySite_ItemStash.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName(priority=1)->[asker_nameDef]'s [stash] of [treasure]</li>

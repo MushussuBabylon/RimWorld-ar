@@ -13,7 +13,7 @@
   <!-- EN: The headache is almost gone. -->
   <Hungover.stages.mild_hangover.description>الصداع تقريباً اختفى.</Hungover.stages.mild_hangover.description>
   <!-- EN: serious hangover -->
-  <Hungover.stages.serious_hangover.label>صداع شديد</Hungover.stages.serious_hangover.label>
+  <Hungover.stages.serious_hangover.label>صداع خطير</Hungover.stages.serious_hangover.label>
   <!-- EN: My head hurts from all that liquor. -->
   <Hungover.stages.serious_hangover.description>رأسي يؤلمني من كل ذاك الخمر.</Hungover.stages.serious_hangover.description>
   <!-- EN: pounding hangover -->
@@ -26,15 +26,15 @@
   <!-- EN: I just feel a bit more relaxed after that drink. That's good. -->
   <Inebriated.stages.alcohol_warmth.description>أشعر بالاسترخاء قليلاً بعد ذلك الشراب. هذا جيد.</Inebriated.stages.alcohol_warmth.description>
   <!-- EN: quite inebriated -->
-  <Inebriated.stages.quite_inebriated.label>ثمل تماماً</Inebriated.stages.quite_inebriated.label>
+  <Inebriated.stages.quite_inebriated.label>{PAWN_gender ? ثمل : ثملة} تماماً</Inebriated.stages.quite_inebriated.label>
   <!-- EN: I'm a bit wobbly! And this is quite enjoyable. -->
-  <Inebriated.stages.quite_inebriated.description>أنا مترنح قليلاً! وهذا ممتع للغاية.</Inebriated.stages.quite_inebriated.description>
+  <Inebriated.stages.quite_inebriated.description>أنا {PAWN_gender ? مترنح : مترنحة} قليلاً! وهذا ممتع للغاية.</Inebriated.stages.quite_inebriated.description>
   <!-- EN: drunk -->
-  <Inebriated.stages.drunk.label>سكران</Inebriated.stages.drunk.label>
+  <Inebriated.stages.drunk.label>{PAWN_gender ? سكران : سكرى}</Inebriated.stages.drunk.label>
   <!-- EN: I feel so uninhibited and unafraid! This is a great time! -->
   <Inebriated.stages.drunk.description>أشعر بتحرر كبير وبلا خوف! هذا وقت رائع!</Inebriated.stages.drunk.description>
   <!-- EN: hammered -->
-  <Inebriated.stages.hammered.label>ثمل للغاية</Inebriated.stages.hammered.label>
+  <Inebriated.stages.hammered.label>{PAWN_gender ? ثمل : ثملة} للغاية</Inebriated.stages.hammered.label>
   <!-- EN: Wooo! What's going on? -->
   <Inebriated.stages.hammered.description>وووو! ماذا يحدث؟</Inebriated.stages.hammered.description>
   

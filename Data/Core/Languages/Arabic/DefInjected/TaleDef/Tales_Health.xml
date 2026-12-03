@@ -46,14 +46,14 @@
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] على يد [KILLER_nameDef]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] بـ[WEAPON_label]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef]</li>
-    <li>image->[VICTIM_nameFull] يتم [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
+    <li>image->[VICTIM_nameFull] [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
     <li>image->[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
     <li>image->[KILLER_nameFull] بشكل وحشي [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-    <li>image->[VICTIM_nameFull] يتم [wound_name_past] [with_weapon_optional]</li>
-    <li>wound_name_past->مُعاق</li>
-    <li>wound_name_past->مُقعد</li>
-    <li>wound_name_past->فاقد الوعي</li>
-    <li>wound_name_past->معطل</li>
+    <li>image->[VICTIM_nameFull] [wound_name_past] [with_weapon_optional]</li>
+    <li>wound_name_past->{VICTIM_gender ? مُعاق : مُعاقة}</li>
+    <li>wound_name_past->{VICTIM_gender ? مُقعد : مُقعدة}</li>
+    <li>wound_name_past->{VICTIM_gender ? فاقد الوعي : فاقدة الوعي}</li>
+    <li>wound_name_past->{VICTIM_gender ? معطل : معطلة}</li>
     <li>wound_name_present->إعاقة</li>
     <li>wound_name_present->إيذاء</li>
     <li>wound_name_present->إفقاد الوعي</li>
@@ -69,13 +69,18 @@
     <li>circumstance_phrase->بطريقة جبانة وفاترة</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s يراقبون.</li>
     <li>desc_sentence->أحد [PersonJob] يراقب بصمت [side_position].</li>
-    <li>desc_sentence->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
+    <li>desc_sentence(VICTIM_gender==Female)->تبدو [VICTIM_nameDef] [AdjectiveAngstyFem].</li>
+    <li>desc_sentence(VICTIM_gender!=Female)->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
     <li>desc_sentence->عيون [VICTIM_nameDef] مغلقة.</li>
-    <li>desc_sentence->[KILLER_nameDef] يكشف عن أسنانـ[KILLER_possessive].</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] راضياً.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منتصراً.</li>
+    <li>desc_sentence->[KILLER_nameDef] {KILLER_gender ? يكشف : تكشف} عن أسنانـ[KILLER_possessive].</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] راضيةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] راضياً.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منزعجةً مما تفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] مسرورةً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منتصرةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منتصراً.</li>
  </Downed.rulePack.rulesStrings>
   
   <!-- EN: exhausted -->
@@ -98,12 +103,12 @@
     <li>desc_sentence->The scene takes place inside a newly-built [Community].</li>
   -->
   <Exhausted.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] ينهار من الإرهاق</li>
-    <li>image->[PAWN_nameFull] ينهار على الأرض [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] راقد على الأرض [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] راقد في السرير [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] منهار على كرسي [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] نائم بسلام [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? ينهار : تنهار} من الإرهاق</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينهار : تنهار} على الأرض [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? راقد : راقدة} على الأرض [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? راقد : راقدة} في السرير [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? منهار : منهارة} على كرسي [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? نائم : نائمة} بسلام [circumstance_group]</li>
     <li>circumstance_phrase->بعينين مغلقتين</li>
     <li>circumstance_phrase->بإرهاق واضح على ملامحه</li>
     <li>circumstance_phrase->وهو مغطى بالعرق</li>
@@ -145,9 +150,12 @@
     <li>baby->مولود</li>
     <li>baby->طفل</li>
     <li>circumstance_phrase->[CHILD_nameFull]، وهو ملطخ بالدماء ويبكي</li>
-    <li>circumstance_phrase->[CHILD_nameFull]، الذي يتوهج بلطف [Color]</li>
-    <li>circumstance_phrase->[CHILD_nameFull]، الذي يحاول بالفعل جر نفسـ[CHILD_objective] في أرجاء المكان</li>
-    <li>circumstance_phrase->[CHILD_nameFull]، الذي ينظر حوله بتعبير مطمئن</li>
+    <li>circumstance_phrase(CHILD_gender==Female)->[CHILD_nameFull]، التي تتوهج بلطف [Color]</li>
+    <li>circumstance_phrase(CHILD_gender!=Female)->[CHILD_nameFull]، الذي يتوهج بلطف [Color]</li>
+    <li>circumstance_phrase(CHILD_gender==Female)->[CHILD_nameFull]، التي تحاول بالفعل جر نفسـ[CHILD_objective] في أرجاء المكان</li>
+    <li>circumstance_phrase(CHILD_gender!=Female)->[CHILD_nameFull]، الذي يحاول بالفعل جر نفسـ[CHILD_objective] في أرجاء المكان</li>
+    <li>circumstance_phrase(CHILD_gender==Female)->[CHILD_nameFull]، التي تنظر حولها بتعبير مطمئن</li>
+    <li>circumstance_phrase(CHILD_gender!=Female)->[CHILD_nameFull]، الذي ينظر حوله بتعبير مطمئن</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s تنام بسلام قريباً.</li>
     <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s يحدقون في المشهد.</li>
     <li>desc_sentence->أحد [PersonJob] يراقب من مسافة.</li>
@@ -177,17 +185,17 @@
     <li>desc_sentence->[Quantity_adjphrase] dying [Animal]s lay on the ground.</li>
   -->
   <HeatstrokeRevealed.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يصاب بضربة شمس</li>
-    <li>tale_noun->[PAWN_nameDef] يحترّ</li>
-    <li>image->[PAWN_nameFull] يجتاز الرمال بصعوبة [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] متكور في ظل [TerrainFeature] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يبحث عن ماء [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يبحث عن ظل [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يزحف فوق تراب أحرقته الشمس [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يصاب : تصاب} بضربة شمس</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يحترّ : تحترّ}</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يجتاز : تجتاز} الرمال بصعوبة [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? متكور : متكورة} في ظل [TerrainFeature] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يبحث : تبحث} عن ماء [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يبحث : تبحث} عن ظل [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يزحف : تزحف} فوق تراب أحرقته الشمس [circumstance_group]</li>
     <li>circumstance_phrase->ببشرة حمراء جافة</li>
     <li>circumstance_phrase->وهو مغطى بالعرق</li>
     <li>circumstance_phrase->بشفاه جافة متشققة</li>
-    <li>circumstance_phrase->بينما يتقيأ</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يتقيأ : تتقيأ}</li>
     <li>desc_sentence->جثث [Quantity_adjphrase] من الـ[Animal]s المجففة تحيط بالمكان.</li>
     <li>desc_sentence->ملابس [PAWN_nameDef] ممزقة ومهترئة.</li>
     <li>desc_sentence->شمس حارقة تلوح في الخلفية.</li>
@@ -219,13 +227,13 @@
     <li>desc_sentence->[Quantity_adjphrase] dying [Animal]s lay on the ground.</li>
   -->
   <HypothermiaRevealed.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يصاب بانخفاض الحرارة</li>
-    <li>image->[PAWN_nameFull] يجتاز الثلوج بصعوبة [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] متكور بجانب [TerrainFeature] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يبحث عن [Apparel] دافئ [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] جاثم بجوار نار [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يحاول إشعال نار [circumstance_group]</li>
-    <li>circumstance_phrase->بينما يتحول وجهـ[PAWN_possessive] ببطء للأزرق</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يصاب : تصاب} بانخفاض الحرارة</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يجتاز : تجتاز} الثلوج بصعوبة [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? متكور : متكورة} بجانب [TerrainFeature] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يبحث : تبحث} عن [Apparel] دافئ [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? جاثم : جاثمة} بجوار نار [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحاول : تحاول} إشعال نار [circumstance_group]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يتحول : تتحول} وجهـ[PAWN_possessive] ببطء للأزرق</li>
     <li>circumstance_phrase->وهو يرتجف دون توقف</li>
     <li>circumstance_phrase->وهو مغطى بالصقيع</li>
     <li>circumstance_phrase->وهو يزفر سحباً من الضباب</li>
@@ -262,20 +270,20 @@
     <li>desc_sentence->[Quantity_adjphrase] dying [Animal]s lay on the ground.</li>
   -->
   <IllnessRevealed.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يصاب بـ[ILLNESS_label]</li>
-    <li>image->[PAWN_nameFull] يترنح عبر حقل [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] راقد على الأرض [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] راقد في السرير [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] راقد في سرير مستشفى [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] منهار على كرسي [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] جاثم بجوار نار [circumstance_group]</li>
-    <li>circumstance_phrase->ويتصبب عرقاً دون توقف</li>
-    <li>circumstance_phrase->ويرتجف دون توقف</li>
-    <li>circumstance_phrase->بينما يتصبب عرقاً ويرتجف معاً</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يصاب : تصاب} بـ[ILLNESS_label]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يترنح : تترنح} عبر حقل [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? راقد : راقدة} على الأرض [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? راقد : راقدة} في السرير [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? راقد : راقدة} في سرير مستشفى [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? منهار : منهارة} على كرسي [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? جاثم : جاثمة} بجوار نار [circumstance_group]</li>
+    <li>circumstance_phrase->و{PAWN_gender ? يتصبب : تتصبب} عرقاً دون توقف</li>
+    <li>circumstance_phrase->و{PAWN_gender ? يرتجف : ترتجف} دون توقف</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يتصبب : تتصبب} عرقاً ويرتجف معاً</li>
     <li>circumstance_phrase->بشفاه جافة متشققة</li>
-    <li>circumstance_phrase->بينما يتقيأ</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يتقيأ : تتقيأ}</li>
     <li>circumstance_phrase->بطفح جلدي واضح</li>
-    <li>circumstance_phrase->بينما يعالجه طبيب</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يعالجه : تعالجه} طبيب</li>
     <li>desc_sentence->جثث [Quantity_adjphrase] من الـ[Animal]s يعجّ بها الذباب تحيط بالمكان.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [TerrainFeature]s [Color] الملتوية تحيط بالمشهد.</li>
     <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s مصابون بنفس الداء.</li>
@@ -340,12 +348,17 @@
     <li>circumstance_phrase->بدون عاطفة أو تعبير</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s يراقبون.</li>
     <li>desc_sentence->أحد [PersonJob] يراقب بصمت [side_position].</li>
-    <li>desc_sentence->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
+    <li>desc_sentence(VICTIM_gender==Female)->تبدو [VICTIM_nameDef] [AdjectiveAngstyFem].</li>
+    <li>desc_sentence(VICTIM_gender!=Female)->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
     <li>desc_sentence->عيون [VICTIM_nameDef] مغلقة.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] راضياً.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منتصراً.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] راضيةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] راضياً.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منزعجةً مما تفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] مسرورةً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منتصرةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منتصراً.</li>
  </KilledCapacity.rulePack.rulesStrings>
   
   <!-- EN: killed at distance -->
@@ -390,7 +403,7 @@
     <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] عن بعد سحيق بـ[WEAPON_label]</li>
     <li>tale_noun->[wound_name_present] عن بعد لـ[VICTIM_nameDef] على يد [KILLER_nameDef]</li>
     <li>tale_noun->[wound_name_present] عن بعد لـ[VICTIM_nameDef] على يد [KILLER_nameDef] بـ[WEAPON_label]</li>
-    <li>image->[KILLER_nameFull] يصوب نحو [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image->[KILLER_nameFull] {KILLER_gender ? يصوب : تصوب} نحو [VICTIM_nameFull] [with_weapon_optional]</li>
     <li>image->[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
     <li>image->[KILLER_nameFull] ببرود [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
     <li>wound_name_past->قُتل</li>
@@ -411,14 +424,19 @@
     <li>circumstance_phrase->بطريقة جبانة وفاترة</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s يراقبون.</li>
     <li>desc_sentence->أحد [PersonJob] يراقب بصمت [side_position].</li>
-    <li>desc_sentence->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
+    <li>desc_sentence(VICTIM_gender==Female)->تبدو [VICTIM_nameDef] [AdjectiveAngstyFem].</li>
+    <li>desc_sentence(VICTIM_gender!=Female)->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
     <li>desc_sentence->عيون [VICTIM_nameDef] مغلقة.</li>
-    <li>desc_sentence->[VICTIM_nameDef] مغطى بـ[Gore].</li>
-    <li>desc_sentence->[KILLER_nameDef] يكشف عن أسنانـ[KILLER_possessive].</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] راضياً.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منتصراً.</li>
+    <li>desc_sentence->[VICTIM_nameDef] {VICTIM_gender ? مغطى : مغطاة} بـ[Gore].</li>
+    <li>desc_sentence->[KILLER_nameDef] {KILLER_gender ? يكشف : تكشف} عن أسنانـ[KILLER_possessive].</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] راضيةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] راضياً.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منزعجةً مما تفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] مسرورةً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منتصرةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منتصراً.</li>
  </KilledLongRange.rulePack.rulesStrings>
   
   <!-- EN: killed major threat -->
@@ -466,13 +484,13 @@
     <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] بـ[WEAPON_label]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] على يد [KILLER_nameDef]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] على يد [KILLER_nameDef] بـ[WEAPON_label]</li>
-    <li>image->[VICTIM_nameFull] يتم [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
+    <li>image->[VICTIM_nameFull] [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
     <li>image->[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
     <li>image->[KILLER_nameFull] بشكل وحشي [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-    <li>image->[VICTIM_nameFull] يتم [wound_name_past] [with_weapon_optional]</li>
-    <li>wound_name_past->ذُبح</li>
-    <li>wound_name_past->هُزم</li>
-    <li>wound_name_past->تم التغلب عليه</li>
+    <li>image->[VICTIM_nameFull] [wound_name_past] [with_weapon_optional]</li>
+    <li>wound_name_past->{VICTIM_gender ? ذُبح : ذُبحت}</li>
+    <li>wound_name_past->{VICTIM_gender ? هُزم : هُزمت}</li>
+    <li>wound_name_past->{VICTIM_gender ? تم التغلب عليه : تم التغلب عليها}</li>
     <li>wound_name_present->ذبح</li>
     <li>wound_name_present->هزيمة</li>
     <li>wound_name_present->تغلب</li>
@@ -485,19 +503,23 @@
     <li>circumstance_phrase->بقوة لا تصدق</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s يراقبون.</li>
     <li>desc_sentence->أحد [PersonJob] يراقب بصمت [side_position].</li>
-    <li>desc_sentence->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
+    <li>desc_sentence(VICTIM_gender==Female)->تبدو [VICTIM_nameDef] [AdjectiveAngstyFem].</li>
+    <li>desc_sentence(VICTIM_gender!=Female)->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
     <li>desc_sentence->عيون [VICTIM_nameDef] مغلقة.</li>
-    <li>desc_sentence->[VICTIM_nameDef] مغطى بـ[Gore].</li>
+    <li>desc_sentence->[VICTIM_nameDef] {VICTIM_gender ? مغطى : مغطاة} بـ[Gore].</li>
     <li>desc_sentence->[VICTIM_nameDef] و[KILLER_nameDef] كلاهما مغطى بـ[Gore].</li>
     <li>desc_sentence->جثة [VICTIM_nameDef] شاهقة فوق [KILLER_nameDef].</li>
     <li>desc_sentence->جثة [VICTIM_nameDef] الضخمة تغطي [TerrainFeature].</li>
     <li>desc_sentence->عيون [VICTIM_nameDef] تتوهج [Color].</li>
-    <li>desc_sentence->[KILLER_nameDef] مغطى بـ[Gore].</li>
-    <li>desc_sentence->[KILLER_nameDef] يكشف عن أسنانـ[KILLER_possessive].</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] راضياً.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منتصراً.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] [AdjectiveBadass].</li>
-    <li>desc_sentence->[KILLER_nameDef] يتوهج بهالة بطولية.</li>
+    <li>desc_sentence->[KILLER_nameDef] {KILLER_gender ? مغطى : مغطاة} بـ[Gore].</li>
+    <li>desc_sentence->[KILLER_nameDef] {KILLER_gender ? يكشف : تكشف} عن أسنانـ[KILLER_possessive].</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] راضيةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] راضياً.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منتصرةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منتصراً.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] [AdjectiveBadassFem].</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] [AdjectiveBadass].</li>
+    <li>desc_sentence->[KILLER_nameDef] {KILLER_gender ? يتوهج : تتوهج} بهالة بطولية.</li>
  </KilledMajorThreat.rulePack.rulesStrings>
   
   <!-- EN: killed in melee -->
@@ -545,14 +567,14 @@
     <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] في اشتباك بـ[WEAPON_label]</li>
     <li>tale_noun->[wound_name_present] خلال اشتباك لـ[VICTIM_nameDef] على يد [KILLER_nameDef]</li>
     <li>tale_noun->[wound_name_present] في قتال متلاحم لـ[VICTIM_nameDef] على يد [KILLER_nameDef] بـ[WEAPON_label]</li>
-    <li>image->[VICTIM_nameFull] يتم [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
+    <li>image->[VICTIM_nameFull] [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
     <li>image->[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
     <li>image->[KILLER_nameFull] بشكل وحشي [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-    <li>image->[VICTIM_nameFull] يتم [wound_name_past] [with_weapon_optional]</li>
-    <li>wound_name_past->قُتل</li>
-    <li>wound_name_past->ذُبح</li>
-    <li>wound_name_past->جُزِر</li>
-    <li>wound_name_past->شُوِّه</li>
+    <li>image->[VICTIM_nameFull] [wound_name_past] [with_weapon_optional]</li>
+    <li>wound_name_past->{VICTIM_gender ? قُتل : قُتلت}</li>
+    <li>wound_name_past->{VICTIM_gender ? ذُبح : ذُبحت}</li>
+    <li>wound_name_past->{VICTIM_gender ? جُزِر : جُزِرت}</li>
+    <li>wound_name_past->{VICTIM_gender ? شُوِّه : شُوِّهت}</li>
     <li>wound_name_present->قتل</li>
     <li>wound_name_present->ذبح</li>
     <li>wound_name_present->جزر</li>
@@ -566,17 +588,22 @@
     <li>circumstance_phrase->بطريقة جبانة وفاترة</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s يراقبون.</li>
     <li>desc_sentence->أحد [PersonJob] يراقب بصمت [side_position].</li>
-    <li>desc_sentence->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
+    <li>desc_sentence(VICTIM_gender==Female)->تبدو [VICTIM_nameDef] [AdjectiveAngstyFem].</li>
+    <li>desc_sentence(VICTIM_gender!=Female)->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
     <li>desc_sentence->عيون [VICTIM_nameDef] مغلقة.</li>
-    <li>desc_sentence->[VICTIM_nameDef] مغطى بـ[Gore].</li>
+    <li>desc_sentence->[VICTIM_nameDef] {VICTIM_gender ? مغطى : مغطاة} بـ[Gore].</li>
     <li>desc_sentence->[VICTIM_nameDef] و[KILLER_nameDef] كلاهما مغطى بـ[Gore].</li>
-    <li>desc_sentence->[KILLER_nameDef] مغطى بـ[Gore].</li>
-    <li>desc_sentence->[KILLER_nameDef] يكشف عن أسنانـ[KILLER_possessive].</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] راضياً.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منتصراً.</li>
-    <li>desc_sentence->[KILLER_nameDef] يرتدي تعبيراً متوحشاً.</li>
+    <li>desc_sentence->[KILLER_nameDef] {KILLER_gender ? مغطى : مغطاة} بـ[Gore].</li>
+    <li>desc_sentence->[KILLER_nameDef] {KILLER_gender ? يكشف : تكشف} عن أسنانـ[KILLER_possessive].</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] راضيةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] راضياً.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منزعجةً مما تفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] مسرورةً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منتصرةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منتصراً.</li>
+    <li>desc_sentence->[KILLER_nameDef] {KILLER_gender ? يرتدي : ترتدي} تعبيراً متوحشاً.</li>
  </KilledMelee.rulePack.rulesStrings>
   
   <!-- EN: killed with mortar -->
@@ -605,25 +632,33 @@
   -->
   <KilledMortar.rulePack.rulesStrings>
     <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] بقذيفة هاون</li>
-    <li>tale_noun->[VICTIM_nameDef] يُقتل بمدفعية [KILLER_nameDef]</li>
-    <li>image->[KILLER_nameFull] يضبط ماسورة القذف بعناية [circumstance_group]</li>
-    <li>image->[KILLER_nameFull] ينظر إلى الأفق [circumstance_group]</li>
-    <li>image->[KILLER_nameFull] يجري حسابات على ورق [circumstance_group]</li>
-    <li>image->[KILLER_nameFull] يختبر اتجاه الرياح [circumstance_group]</li>
-    <li>circumstance_phrase->بينما يحترق [VICTIM_nameFull] في انفجار هائل</li>
+    <li>tale_noun->[VICTIM_nameDef] {VICTIM_gender ? يُقتل : تُقتل} بمدفعية [KILLER_nameDef]</li>
+    <li>image->[KILLER_nameFull] {KILLER_gender ? يضبط : تضبط} ماسورة القذف بعناية [circumstance_group]</li>
+    <li>image->[KILLER_nameFull] {KILLER_gender ? ينظر : تنظر} إلى الأفق [circumstance_group]</li>
+    <li>image->[KILLER_nameFull] {KILLER_gender ? يجري : تجري} حسابات على ورق [circumstance_group]</li>
+    <li>image->[KILLER_nameFull] {KILLER_gender ? يختبر : تختبر} اتجاه الرياح [circumstance_group]</li>
+    <li>circumstance_phrase(VICTIM_gender==Female)->بينما تحترق [VICTIM_nameFull] في انفجار هائل</li>
+    <li>circumstance_phrase(VICTIM_gender!=Female)->بينما يحترق [VICTIM_nameFull] في انفجار هائل</li>
     <li>circumstance_phrase->بينما تنحني قذيفة نحو [VICTIM_nameFull]</li>
-    <li>circumstance_phrase->بينما يتمشى [VICTIM_nameFull] دون اكتراث</li>
-    <li>circumstance_phrase->بينما يركض [VICTIM_nameFull]</li>
+    <li>circumstance_phrase(VICTIM_gender==Female)->بينما تتمشى [VICTIM_nameFull] دون اكتراث</li>
+    <li>circumstance_phrase(VICTIM_gender!=Female)->بينما يتمشى [VICTIM_nameFull] دون اكتراث</li>
+    <li>circumstance_phrase(VICTIM_gender==Female)->بينما تركض [VICTIM_nameFull]</li>
+    <li>circumstance_phrase(VICTIM_gender!=Female)->بينما يركض [VICTIM_nameFull]</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s يراقبون.</li>
     <li>desc_sentence->أحد [PersonJob] يراقب بصمت [side_position].</li>
-    <li>desc_sentence->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
-    <li>desc_sentence->[VICTIM_nameDef] مغطى بـ[Gore].</li>
-    <li>desc_sentence->[VICTIM_nameDef] محاط بالانفجارات.</li>
-    <li>desc_sentence->[VICTIM_nameDef] محاط بالحفر.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] راضياً.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منتصراً.</li>
+    <li>desc_sentence(VICTIM_gender==Female)->تبدو [VICTIM_nameDef] [AdjectiveAngstyFem].</li>
+    <li>desc_sentence(VICTIM_gender!=Female)->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
+    <li>desc_sentence->[VICTIM_nameDef] {VICTIM_gender ? مغطى : مغطاة} بـ[Gore].</li>
+    <li>desc_sentence->[VICTIM_nameDef] {VICTIM_gender ? محاط : محاطة} بالانفجارات.</li>
+    <li>desc_sentence->[VICTIM_nameDef] {VICTIM_gender ? محاط : محاطة} بالحفر.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] راضيةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] راضياً.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منزعجةً مما تفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] مسرورةً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منتصرةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منتصراً.</li>
  </KilledMortar.rulePack.rulesStrings>
   
   <!-- EN: toxicity revealed -->
@@ -652,18 +687,18 @@
   -->
   <ToxicityRevealed.rulePack.rulesStrings>
     <li>tale_noun->جسم [PAWN_nameDef] يصبح ساما</li>
-    <li>tale_noun->[PAWN_nameDef] يتسمم بالسموم</li>
-    <li>image->[PAWN_nameFull] يترنح عبر حقل [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] راقد على الأرض [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] راقد في السرير [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] جاثم بجوار نار [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يحاول إشعال نار [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يخلع ملابسـ[PAWN_possessive] بلا وعي [circumstance_group]</li>
-    <li>circumstance_phrase->ويتصبب عرقاً دون توقف</li>
-    <li>circumstance_phrase->ويرتجف دون توقف</li>
-    <li>circumstance_phrase->بينما يتصبب عرقاً ويرتجف معاً</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يتسمم : تتسمم} بالسموم</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يترنح : تترنح} عبر حقل [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? راقد : راقدة} على الأرض [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? راقد : راقدة} في السرير [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? جاثم : جاثمة} بجوار نار [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحاول : تحاول} إشعال نار [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يخلع : تخلع} ملابسـ[PAWN_possessive] بلا وعي [circumstance_group]</li>
+    <li>circumstance_phrase->و{PAWN_gender ? يتصبب : تتصبب} عرقاً دون توقف</li>
+    <li>circumstance_phrase->و{PAWN_gender ? يرتجف : ترتجف} دون توقف</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يتصبب : تتصبب} عرقاً ويرتجف معاً</li>
     <li>circumstance_phrase->بشفاه جافة متشققة</li>
-    <li>circumstance_phrase->بينما يتقيأ</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يتقيأ : تتقيأ}</li>
     <li>circumstance_phrase->بطفح جلدي واضح</li>
     <li>desc_sentence->جثث [Quantity_adjphrase] من الـ[Animal]s الملتوية تحيط بالمكان.</li>
     <li>desc_sentence->ملابس [PAWN_nameDef] تتهالك.</li>
@@ -723,15 +758,15 @@
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] على يد [KILLER_nameDef]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] بـ[WEAPON_label]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef]</li>
-    <li>image->[VICTIM_nameFull] يتم [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
+    <li>image->[VICTIM_nameFull] [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
     <li>image->[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
     <li>image->[KILLER_nameFull] بشكل وحشي [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-    <li>image->[VICTIM_nameFull] يتم [wound_name_past] [with_weapon_optional]</li>
-    <li>wound_name_past->جُرح</li>
-    <li>wound_name_past->أُصيب</li>
-    <li>wound_name_past->تأذى</li>
-    <li>wound_name_past->اعتُدي عليه</li>
-    <li>wound_name_past->هُوجم</li>
+    <li>image->[VICTIM_nameFull] [wound_name_past] [with_weapon_optional]</li>
+    <li>wound_name_past->{VICTIM_gender ? جُرح : جُرحت}</li>
+    <li>wound_name_past->{VICTIM_gender ? أُصيب : أُصيبت}</li>
+    <li>wound_name_past->{VICTIM_gender ? تأذى : تأذت}</li>
+    <li>wound_name_past->{VICTIM_gender ? اعتُدي عليه : اعتُدي عليها}</li>
+    <li>wound_name_past->{VICTIM_gender ? هُوجم : هُوجمت}</li>
     <li>wound_name_present->جرح</li>
     <li>wound_name_present->إصابة</li>
     <li>wound_name_present->أذى</li>
@@ -749,15 +784,20 @@
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s يراقبون.</li>
     <li>desc_sentence->أحد [PersonJob] يراقب بصمت [side_position].</li>
     <li>desc_sentence->الدم يتجمع حول جسم [VICTIM_nameDef].</li>
-    <li>desc_sentence->[VICTIM_nameDef] مغطى بـ[Gore].</li>
-    <li>desc_sentence->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
-    <li>desc_sentence->[VICTIM_nameDef] يتألم من شدة الألم.</li>
-    <li>desc_sentence->[VICTIM_nameDef] يتألم بشدة.</li>
-    <li>desc_sentence->[KILLER_nameDef] يكشف عن أسنانـ[KILLER_possessive].</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] راضياً.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
-    <li>desc_sentence->يبدو [KILLER_nameDef] منتصراً.</li>
+    <li>desc_sentence->[VICTIM_nameDef] {VICTIM_gender ? مغطى : مغطاة} بـ[Gore].</li>
+    <li>desc_sentence(VICTIM_gender==Female)->تبدو [VICTIM_nameDef] [AdjectiveAngstyFem].</li>
+    <li>desc_sentence(VICTIM_gender!=Female)->يبدو [VICTIM_nameDef] [AdjectiveAngsty].</li>
+    <li>desc_sentence->[VICTIM_nameDef] {VICTIM_gender ? يتألم : تتألم} من شدة الألم.</li>
+    <li>desc_sentence->[VICTIM_nameDef] {VICTIM_gender ? يتألم : تتألم} بشدة.</li>
+    <li>desc_sentence->[KILLER_nameDef] {KILLER_gender ? يكشف : تكشف} عن أسنانـ[KILLER_possessive].</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] راضيةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] راضياً.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منزعجةً مما تفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منزعجاً مما يفعله [KILLER_pronoun].</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] مسرورةً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] مسروراً بالوضع.</li>
+    <li>desc_sentence(KILLER_gender==Female)->تبدو [KILLER_nameDef] منتصرةً.</li>
+    <li>desc_sentence(KILLER_gender!=Female)->يبدو [KILLER_nameDef] منتصراً.</li>
  </Wounded.rulePack.rulesStrings>
   
 </LanguageData>

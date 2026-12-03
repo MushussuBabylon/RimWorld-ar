@@ -45,7 +45,7 @@
     <li>tv_content->الدعاية الثورية</li>
     <li>tv_content->أزياء العوالم اللامعة</li>
     <li>tv_content->الرسوم الوثائقية المتحركة</li>
-    <li>subject_story->أصبح مديراً تنفيذياً للتلفاز، مسؤولاً عن [tv_content]</li>
+    <li>subject_story->{ANYPAWN_gender ? أصبح مديراً تنفيذياً : أصبحت مديرة تنفيذية} للتلفاز، {ANYPAWN_gender ? مسؤولاً : مسؤولةً} عن [tv_content]</li>
     <li>subject_gerund->إنتاج أجهزة التلفاز ذات الشاشة المسطحة</li>
  </FlatscreenTelevision.generalRules.rulesStrings>
   
@@ -104,7 +104,7 @@
     <li>subject->الاستشفاء</li>
     <li>subject_story->أشرف على ثورة في معايير الرعاية الطبية</li>
     <li>subject_story->بنى أولى مستشفيات النظام العامة</li>
-    <li>subject_story->ركز على الربح، فباع [ANYPAWN_pronoun] أجنحة طبية فائقة للأثرياء</li>
+    <li>subject_story->{ANYPAWN_gender ? ركز : ركزت} على الربح، {ANYPAWN_gender ? فباع : فباعت} [ANYPAWN_pronoun] أجنحة طبية فائقة للأثرياء</li>
     <li>subject_gerund->بناء أسرّة المستشفى</li>
  </HospitalBed.generalRules.rulesStrings>
   
@@ -257,7 +257,7 @@
   <TransportPod.generalRules.rulesStrings>
     <li>subject->كبسولات النقل</li>
     <li>subject_story->هبط بكبسولة وسط قبيلة برية وبالكاد نجا بحياته</li>
-    <li>subject_story->أنفق ثروة لإرسال كبسولة نقل إلى موضوع عشقـ[ANYPAWN_possessive]، تحمل خاتم زواج واحد</li>
+    <li>subject_story->{ANYPAWN_gender ? أنفق : أنفقت} ثروة لإرسال كبسولة نقل إلى موضوع عشقـ[ANYPAWN_possessive]، تحمل خاتم زواج واحد</li>
     <li>subject_story->تجنب المجاعة بنشر حكيم للكبسولات</li>
     <li>subject_gerund->بناء كبسولات النقل</li>
  </TransportPod.generalRules.rulesStrings>

@@ -19,19 +19,21 @@
     <li>desc_sentence->[PAWN_pronoun] has lost [PAWN_possessive] balance.</li>
   -->
   <CollapseDodged.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يتفادى انهياراً</li>
-    <li>tale_noun->[PAWN_nameDef] كاد أن يُسحق بأجسام متساقطة</li>
-    <li>image->[PAWN_nameFull] يقفز بعيداً عن انهيار الأنقاض [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينجو بأعجوبة من انهيار [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتجنب سقفاً آيلاً للسقوط [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتجنب موتاً محققاً بصخرة متساقطة [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يتفادى : تتفادى} انهياراً</li>
+    <li>tale_noun(PAWN_gender==Female)->[PAWN_nameDef] كادت أن تُسحق بأجسام متساقطة</li>
+    <li>tale_noun(PAWN_gender!=Female)->[PAWN_nameDef] كاد أن يُسحق بأجسام متساقطة</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يقفز : تقفز} بعيداً عن انهيار الأنقاض [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينجو : تنجو} بأعجوبة من انهيار [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتجنب : تتجنب} سقفاً آيلاً للسقوط [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتجنب : تتجنب} موتاً محققاً بصخرة متساقطة [circumstance_group]</li>
     <li>circumstance_phrase->الذي يختفي خلف ستار من الأنقاض والغبار</li>
     <li>circumstance_phrase->الذي يسحق كل شيء تحته</li>
     <li>circumstance_phrase->الذي يصطدم بقوة لا تصدق</li>
-    <li>desc_sentence->[PAWN_pronoun] يتصبب عرقاً من الجهد.</li>
-    <li>desc_sentence->[PAWN_pronoun] يبدو مرعوباً.</li>
-    <li>desc_sentence->[PAWN_pronoun] مجروح وينزف.</li>
-    <li>desc_sentence->[PAWN_pronoun] فقد توازنـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يتصبب : تتصبب} عرقاً من الجهد.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يبدو : تبدو} {PAWN_gender ? مرعوباً : مرعوبة}.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? مجروح : مجروحة} {PAWN_gender ? وينزف : وتنزف}.</li>
+    <li>desc_sentence(PAWN_gender==Female)->[PAWN_pronoun] فقدت توازنـ[PAWN_possessive].</li>
+    <li>desc_sentence(PAWN_gender!=Female)->[PAWN_pronoun] فقد توازنـ[PAWN_possessive].</li>
  </CollapseDodged.rulePack.rulesStrings>
   
   <!-- EN: launched ship -->
@@ -60,22 +62,22 @@
     <li>desc_sentence->A [PersonJob] watches silently from afar.</li>
   -->
   <LaunchedShip.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يهرب من الكوكب</li>
-    <li>tale_noun->[PAWN_nameDef] يقلع بسفينة فضاء</li>
-    <li>image->[PAWN_nameFull] يُطلق نحو النجوم [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يندفع نحو السماوات [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتسارع إلى سرعة الإفلات [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يقود صاروخاً [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يهرب : تهرب} من الكوكب</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يقلع : تقلع} بسفينة فضاء</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يُطلق : تُطلق} نحو النجوم [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يندفع : تندفع} نحو السماوات [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتسارع : تتسارع} إلى سرعة الإفلات [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يقود : تقود} صاروخاً [circumstance_group]</li>
     <li>circumstance_phrase->أمام [TerrainFeature]</li>
     <li>circumstance_phrase->بقوة لا تصدق</li>
     <li>circumstance_phrase->في سحابة من الغبار والصخور</li>
     <li>circumstance_phrase->بصواريخ تنطلق بشكل درامي</li>
     <li>circumstance_phrase->في إقلاع دقيق</li>
-    <li>desc_sentence->[PAWN_pronoun] يركز باهتمام على أدوات التحكم.</li>
-    <li>desc_sentence->[PAWN_pronoun] مغمض عينيـ[PAWN_possessive] ويبدو واثقاً.</li>
-    <li>desc_sentence->[PAWN_pronoun] نائم، عينا[PAWN_possessive] مغمضتان بسلام.</li>
-    <li>desc_sentence->[PAWN_pronoun] يبتسم بفرح صارم.</li>
-    <li>desc_sentence->[PAWN_pronoun] يبدو مسيطراً تماماً على الموقف.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يركز : تركز} باهتمام على أدوات التحكم.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? مغمض : مغمضة} عينيـ[PAWN_possessive] ويبدو واثقاً.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? نائم : نائمة}، عينا[PAWN_possessive] مغمضتان بسلام.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يبتسم : تبتسم} بفرح صارم.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يبدو : تبدو} {PAWN_gender ? مسيطراً : مسيطرة} {PAWN_gender ? تماماً : تمامة} على الموقف.</li>
     <li>desc_sentence->هناك أثر لهب يلعق مؤخرة السفينة.</li>
     <li>desc_sentence->[Animal] قريب ينظر للأعلى، مذعوراً.</li>
     <li>desc_sentence->[Animal] يفر من الإطلاق خوفاً.</li>
@@ -120,27 +122,39 @@
   -->
   <SocialFight.rulePack.rulesStrings>
     <li>tale_noun->[INITIATOR_nameDef] [fight_name_present] [RESPONDER_nameDef]</li>
-    <li>image->[INITIATOR_nameFull] يهين [RESPONDER_nameFull] [circumstance_group]</li>
-    <li>image->[INITIATOR_nameFull] يسخر من [RESPONDER_nameFull] [circumstance_group]</li>
-    <li>image->[INITIATOR_nameFull] يهدد [RESPONDER_nameFull] [circumstance_group]</li>
-    <li>image->[INITIATOR_nameFull] يرهب [RESPONDER_nameFull] [circumstance_group]</li>
-    <li>image->[INITIATOR_nameFull] يهاجم [RESPONDER_nameFull] [circumstance_group]</li>
-    <li>image->[INITIATOR_nameFull] يعتدي على [RESPONDER_nameFull] [circumstance_group]</li>
-    <li>image->[INITIATOR_nameFull] يلكم [RESPONDER_nameFull] [circumstance_group]</li>
-    <li>image->[INITIATOR_nameFull] يركل [RESPONDER_nameFull] [circumstance_group]</li>
-    <li>image->[INITIATOR_nameFull] ينكمش خوفاً من [RESPONDER_nameFull] [circumstance_group]</li>
-    <li>fight_name_present->يعتدي على</li>
-    <li>fight_name_present->يهاجم</li>
-    <li>fight_name_present->يتشاجر مع</li>
-    <li>circumstance_phrase->بينما يهينـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
-    <li>circumstance_phrase->بينما يسخر [RESPONDER_nameDef] منـ[INITIATOR_objective]</li>
-    <li>circumstance_phrase->بينما يهدد[INITIATOR_objective] [RESPONDER_nameDef]</li>
-    <li>circumstance_phrase->بينما يرهبـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
-    <li>circumstance_phrase->بينما يهاجمـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
-    <li>circumstance_phrase->بينما يعتدي [RESPONDER_nameDef] عليـ[INITIATOR_objective]</li>
-    <li>circumstance_phrase->بينما يلكمـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
-    <li>circumstance_phrase->بينما يركلـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
-    <li>circumstance_phrase->بينما ينكمش [RESPONDER_nameDef] خوفاً منـ[INITIATOR_objective]</li>
+    <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? يهين : تهين} [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? يسخر : تسخر} من [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? يهدد : تهدد} [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? يرهب : ترهب} [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? يهاجم : تهاجم} [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? يعتدي : تعتدي} على [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? يلكم : تلكم} [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? يركل : تركل} [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? ينكمش : تنكمش} خوفاً من [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>fight_name_present(INITIATOR_gender==Female)->تعتدي على</li>
+    <li>fight_name_present(INITIATOR_gender!=Female)->يعتدي على</li>
+    <li>fight_name_present(INITIATOR_gender==Female)->تهاجم</li>
+    <li>fight_name_present(INITIATOR_gender!=Female)->يهاجم</li>
+    <li>fight_name_present(INITIATOR_gender==Female)->تتشاجر مع</li>
+    <li>fight_name_present(INITIATOR_gender!=Female)->يتشاجر مع</li>
+    <li>circumstance_phrase(RESPONDER_gender==Female)->بينما تهينـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender!=Female)->بينما يهينـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender==Female)->بينما تسخر [RESPONDER_nameDef] منـ[INITIATOR_objective]</li>
+    <li>circumstance_phrase(RESPONDER_gender!=Female)->بينما يسخر [RESPONDER_nameDef] منـ[INITIATOR_objective]</li>
+    <li>circumstance_phrase(RESPONDER_gender==Female)->بينما تهدد[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender!=Female)->بينما يهدد[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender==Female)->بينما ترهبـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender!=Female)->بينما يرهبـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender==Female)->بينما تهاجمـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender!=Female)->بينما يهاجمـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender==Female)->بينما تعتدي [RESPONDER_nameDef] عليـ[INITIATOR_objective]</li>
+    <li>circumstance_phrase(RESPONDER_gender!=Female)->بينما يعتدي [RESPONDER_nameDef] عليـ[INITIATOR_objective]</li>
+    <li>circumstance_phrase(RESPONDER_gender==Female)->بينما تلكمـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender!=Female)->بينما يلكمـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender==Female)->بينما تركلـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender!=Female)->بينما يركلـ[INITIATOR_objective] [RESPONDER_nameDef]</li>
+    <li>circumstance_phrase(RESPONDER_gender==Female)->بينما تنكمش [RESPONDER_nameDef] خوفاً منـ[INITIATOR_objective]</li>
+    <li>circumstance_phrase(RESPONDER_gender!=Female)->بينما ينكمش [RESPONDER_nameDef] خوفاً منـ[INITIATOR_objective]</li>
     <li>desc_sentence->[target] يبدو بلا ندم.</li>
     <li>desc_sentence->[target] مستهلك بغضب عارم.</li>
     <li>desc_sentence->[target] بلا عاطفة أو تعبير.</li>

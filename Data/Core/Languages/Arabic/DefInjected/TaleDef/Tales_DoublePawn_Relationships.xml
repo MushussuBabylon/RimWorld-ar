@@ -22,20 +22,20 @@
   -->
   <BecameLover.rulePack.rulesStrings>
     <li>tale_noun->[PURSUER_nameDef] و[ACCEPTER_nameDef] يصبحان حبيبين</li>
-    <li>image->[PURSUER_nameFull] يهمس بكلمات حلوة في أذن [ACCEPTER_nameFull] [circumstance_group]</li>
-    <li>image->[PURSUER_nameFull] يقود [ACCEPTER_nameFull] بيده إلى السرير [circumstance_group]</li>
-    <li>image->[PURSUER_nameFull] يمرح في السرير مع [ACCEPTER_nameFull] [circumstance_group]</li>
-    <li>image->[PURSUER_nameFull] يقبل [ACCEPTER_nameFull] بعمق [circumstance_group]</li>
+    <li>image->[PURSUER_nameFull] {PURSUER_gender ? يهمس : تهمس} بكلمات حلوة في أذن [ACCEPTER_nameFull] [circumstance_group]</li>
+    <li>image->[PURSUER_nameFull] {PURSUER_gender ? يقود : تقود} [ACCEPTER_nameFull] بيده إلى السرير [circumstance_group]</li>
+    <li>image->[PURSUER_nameFull] {PURSUER_gender ? يمرح : تمرح} في السرير مع [ACCEPTER_nameFull] [circumstance_group]</li>
+    <li>image->[PURSUER_nameFull] {PURSUER_gender ? يقبل : تقبل} [ACCEPTER_nameFull] بعمق [circumstance_group]</li>
     <li>circumstance_phrase->في سرير كبير بشكل غير واقعي</li>
     <li>circumstance_phrase->بين الأغطية</li>
     <li>circumstance_phrase->مع قليل من الملابس في الأفق</li>
     <li>circumstance_phrase->بينما كلاهما غارقان في العرق</li>
-    <li>desc_sentence->[PURSUER_nameDef] يتكور بجانب [ACCEPTER_nameDef].</li>
-    <li>desc_sentence->[PURSUER_nameDef] يثبت عينيه في عيني [ACCEPTER_nameDef].</li>
-    <li>desc_sentence->[PURSUER_nameDef] ينفخ هواء نحو [ACCEPTER_nameDef].</li>
-    <li>desc_sentence->[PURSUER_nameDef] مرتبط أسلوبياً بـ[ACCEPTER_nameDef].</li>
-    <li>desc_sentence->[PURSUER_nameDef] هو صورة شبه معكوسة لـ[ACCEPTER_nameDef].</li>
-    <li>desc_sentence->[PURSUER_nameDef] يلمس [ACCEPTER_nameDef] بعدوانية.</li>
+    <li>desc_sentence->[PURSUER_nameDef] {PURSUER_gender ? يتكور : تتكور} بجانب [ACCEPTER_nameDef].</li>
+    <li>desc_sentence->[PURSUER_nameDef] {PURSUER_gender ? يثبت : تثبت} عينيه في عيني [ACCEPTER_nameDef].</li>
+    <li>desc_sentence->[PURSUER_nameDef] {PURSUER_gender ? ينفخ : تنفخ} هواء نحو [ACCEPTER_nameDef].</li>
+    <li>desc_sentence->[PURSUER_nameDef] {PURSUER_gender ? مرتبط : مرتبطة} {PURSUER_gender ? أسلوبياً : أسلوبية} بـ[ACCEPTER_nameDef].</li>
+    <li>desc_sentence->[PURSUER_nameDef] [PURSUER_pronoun] صورة شبه معكوسة لـ[ACCEPTER_nameDef].</li>
+    <li>desc_sentence->[PURSUER_nameDef] {PURSUER_gender ? يلمس : تلمس} [ACCEPTER_nameDef] بعدوانية.</li>
  </BecameLover.rulePack.rulesStrings>
   
   <!-- EN: bond developed -->
@@ -55,16 +55,16 @@
   -->
   <BondedWithAnimal.rulePack.rulesStrings>
     <li>tale_noun->ارتباط [HUMAN_nameDef] بـ[ANIMAL_nameDef]</li>
-    <li>image->[HUMAN_nameFull] يرتبط بـ[ANIMAL_nameFull] [circumstance_group]</li>
-    <li>image->[HUMAN_nameFull] يشكل رابطاً عميقاً مع [ANIMAL_nameFull] [circumstance_group]</li>
-    <li>image->[HUMAN_nameFull] يدرك أنـ[HUMAN_possessive] يحب حقاً [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] {HUMAN_gender ? يرتبط : ترتبط} بـ[ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] {HUMAN_gender ? يشكل : تشكل} رابطاً عميقاً مع [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] {HUMAN_gender ? يدرك : تدرك} أنـ[HUMAN_possessive] يحب حقاً [ANIMAL_nameFull] [circumstance_group]</li>
     <li>circumstance_phrase->بينما تنظر الحيوانات الأخرى</li>
-    <li>circumstance_phrase->بينما ينظر في عيني [ANIMAL_nameDef]</li>
+    <li>circumstance_phrase->بينما {HUMAN_gender ? ينظر : تنظر} في عيني [ANIMAL_nameDef]</li>
     <li>circumstance_phrase->بشعور من الرضا</li>
-    <li>desc_sentence->[ANIMAL_nameDef] يتكور بجانب [HUMAN_nameDef].</li>
-    <li>desc_sentence->[ANIMAL_nameDef] يبدو نعساناً وثملاً بالحب.</li>
-    <li>desc_sentence->[ANIMAL_nameDef] يقف شامخاً ويبدو نبيلاً.</li>
-    <li>desc_sentence->[ANIMAL_nameDef] يستجيب بإيجابية.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] {ANIMAL_gender ? يتكور : تتكور} بجانب [HUMAN_nameDef].</li>
+    <li>desc_sentence->[ANIMAL_nameDef] {ANIMAL_gender ? يبدو : تبدو} {ANIMAL_gender ? نعساناً : نعسى} {ANIMAL_gender ? وثملاً : وثملة} بالحب.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] {ANIMAL_gender ? يقف : تقف} شامخاً ويبدو نبيلاً.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] {ANIMAL_gender ? يستجيب : تستجيب} بإيجابية.</li>
  </BondedWithAnimal.rulePack.rulesStrings>
   
   <!-- EN: breakup -->
@@ -87,19 +87,22 @@
   -->
   <Breakup.rulePack.rulesStrings>
     <li>tale_noun->انفصال [DUMPER_nameDef] و[REJECTED_nameDef]</li>
-    <li>image->[DUMPER_nameFull] يجلس [REJECTED_nameFull] للحديث غير السار [circumstance_group]</li>
-    <li>image->[DUMPER_nameFull] يقف على مسافة من [REJECTED_nameFull] [circumstance_group]</li>
-    <li>image->[DUMPER_nameFull] يدفع [REJECTED_nameFull] خارج السرير [circumstance_group]</li>
-    <li>image->[DUMPER_nameFull] يرفض عناقاً من [REJECTED_nameFull] [circumstance_group]</li>
+    <li>image->[DUMPER_nameFull] {DUMPER_gender ? يجلس : تجلس} [REJECTED_nameFull] للحديث غير السار [circumstance_group]</li>
+    <li>image->[DUMPER_nameFull] {DUMPER_gender ? يقف : تقف} على مسافة من [REJECTED_nameFull] [circumstance_group]</li>
+    <li>image->[DUMPER_nameFull] {DUMPER_gender ? يدفع : تدفع} [REJECTED_nameFull] خارج السرير [circumstance_group]</li>
+    <li>image->[DUMPER_nameFull] {DUMPER_gender ? يرفض : ترفض} عناقاً من [REJECTED_nameFull] [circumstance_group]</li>
     <li>circumstance_phrase->في لحظة حزن عظيم</li>
     <li>circumstance_phrase->بينما ينظر الآخرون بعيداً بإحراج</li>
     <li>circumstance_phrase->بينما ينظر الآخرون</li>
-    <li>desc_sentence->[REJECTED_nameDef] ينتحب دون سيطرة.</li>
-    <li>desc_sentence->[REJECTED_nameDef] يسخر ويبكي في نفس الوقت.</li>
-    <li>desc_sentence->[REJECTED_nameDef] وجهه جامد من الصدمة.</li>
-    <li>desc_sentence->[DUMPER_nameDef] منفصل أسلوبياً عن [REJECTED_nameDef].</li>
-    <li>desc_sentence->[REJECTED_nameDef] انهار على الأرض ككومة مرتجفة.</li>
-    <li>desc_sentence->[REJECTED_nameDef] يومئ بغضب نحو [DUMPER_nameDef].</li>
+    <li>desc_sentence->[REJECTED_nameDef] {REJECTED_gender ? ينتحب : تنتحب} دون سيطرة.</li>
+    <li>desc_sentence->[REJECTED_nameDef] {REJECTED_gender ? يسخر : تسخر} {REJECTED_gender ? ويبكي : وتبكي} في نفس الوقت.</li>
+    <li>desc_sentence(REJECTED_gender==Female)->[REJECTED_nameDef] وجهها جامد من الصدمة.</li>
+    <li>desc_sentence(REJECTED_gender!=Female)->[REJECTED_nameDef] وجهه جامد من الصدمة.</li>
+    <li>desc_sentence(DUMPER_gender==Female)->[DUMPER_nameDef] منفصلة أسلوبياً عن [REJECTED_nameDef].</li>
+    <li>desc_sentence(DUMPER_gender!=Female)->[DUMPER_nameDef] منفصل أسلوبياً عن [REJECTED_nameDef].</li>
+    <li>desc_sentence(REJECTED_gender==Female)->[REJECTED_nameDef] انهارت على الأرض ككومة مرتجفة.</li>
+    <li>desc_sentence(REJECTED_gender!=Female)->[REJECTED_nameDef] انهار على الأرض ككومة مرتجفة.</li>
+    <li>desc_sentence->[REJECTED_nameDef] {REJECTED_gender ? يومئ : تومئ} بغضب نحو [DUMPER_nameDef].</li>
  </Breakup.rulePack.rulesStrings>
   
   <!-- EN: marriage -->
@@ -122,19 +125,19 @@
   -->
   <Marriage.rulePack.rulesStrings>
     <li>tale_noun->زواج [SPOUSE1_nameDef] و[SPOUSE2_nameDef]</li>
-    <li>image->[SPOUSE1_nameFull] يتزوج [SPOUSE2_nameFull] [circumstance_group]</li>
-    <li>image->[SPOUSE1_nameFull] ينطق بعهود زواجـ[SPOUSE1_possessive] لـ[SPOUSE2_nameFull] [circumstance_group]</li>
-    <li>image->[SPOUSE1_nameFull] يسير في الممر مع [SPOUSE2_nameFull] [circumstance_group]</li>
-    <li>image->[SPOUSE1_nameFull] يمسك بيد [SPOUSE2_nameFull] أثناء مراسم الزواج [circumstance_group]</li>
+    <li>image->[SPOUSE1_nameFull] {SPOUSE1_gender ? يتزوج : تتزوج} [SPOUSE2_nameFull] [circumstance_group]</li>
+    <li>image->[SPOUSE1_nameFull] {SPOUSE1_gender ? ينطق : تنطق} بعهود زواجـ[SPOUSE1_possessive] لـ[SPOUSE2_nameFull] [circumstance_group]</li>
+    <li>image->[SPOUSE1_nameFull] {SPOUSE1_gender ? يسير : تسير} في الممر مع [SPOUSE2_nameFull] [circumstance_group]</li>
+    <li>image->[SPOUSE1_nameFull] {SPOUSE1_gender ? يمسك : تمسك} بيد [SPOUSE2_nameFull] أثناء مراسم الزواج [circumstance_group]</li>
     <li>circumstance_phrase->في مراسم مهيبة</li>
     <li>circumstance_phrase->بينما يضحك كلاهما بمرح</li>
     <li>circumstance_phrase->بينما ينظر الآخرون بوقار</li>
-    <li>desc_sentence->[SPOUSE1_nameDef] يتكور بجانب [SPOUSE2_nameDef].</li>
-    <li>desc_sentence->[SPOUSE1_nameDef] يثبت عينيه في عيني [SPOUSE2_nameDef].</li>
-    <li>desc_sentence->[SPOUSE1_nameDef] ينفخ هواء نحو [SPOUSE2_nameDef].</li>
-    <li>desc_sentence->[SPOUSE1_nameDef] مرتبط أسلوبياً بـ[SPOUSE2_nameDef].</li>
+    <li>desc_sentence->[SPOUSE1_nameDef] {SPOUSE1_gender ? يتكور : تتكور} بجانب [SPOUSE2_nameDef].</li>
+    <li>desc_sentence->[SPOUSE1_nameDef] {SPOUSE1_gender ? يثبت : تثبت} عينيه في عيني [SPOUSE2_nameDef].</li>
+    <li>desc_sentence->[SPOUSE1_nameDef] {SPOUSE1_gender ? ينفخ : تنفخ} هواء نحو [SPOUSE2_nameDef].</li>
+    <li>desc_sentence->[SPOUSE1_nameDef] {SPOUSE1_gender ? مرتبط : مرتبطة} {SPOUSE1_gender ? أسلوبياً : أسلوبية} بـ[SPOUSE2_nameDef].</li>
     <li>desc_sentence->[SPOUSE1_nameDef] هو صورة شبه معكوسة لـ[SPOUSE2_nameDef].</li>
-    <li>desc_sentence->[SPOUSE1_nameDef] يلمس [SPOUSE2_nameDef] بعدوانية.</li>
+    <li>desc_sentence->[SPOUSE1_nameDef] {SPOUSE1_gender ? يلمس : تلمس} [SPOUSE2_nameDef] بعدوانية.</li>
  </Marriage.rulePack.rulesStrings>
   
 </LanguageData>

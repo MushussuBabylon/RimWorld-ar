@@ -3,6 +3,7 @@
   
   <!-- EN: recovery -->
   <Adaptation.label>تعافي</Adaptation.label>
+  <Adaptation.graphLabelY>أيام</Adaptation.graphLabelY>
   <!-- EN: {0} days -->
   <Adaptation.valueFormat>{0} يوم</Adaptation.valueFormat>
   
@@ -20,11 +21,13 @@
   
   <!-- EN: pop recovery -->
   <PopAdaptation.label>تعافي السكان</PopAdaptation.label>
+  <PopAdaptation.graphLabelY>أيام</PopAdaptation.graphLabelY>
   <!-- EN: {0} days -->
   <PopAdaptation.valueFormat>{0} يوم</PopAdaptation.valueFormat>
   
   <!-- EN: pop intent x10 -->
   <PopIntent.label>نية السكان x10</PopIntent.label>
+  <PopIntent.graphLabelY>أيام</PopIntent.graphLabelY>
   <!-- EN: {0} days -->
   <PopIntent.valueFormat>{0} يوم</PopIntent.valueFormat>
   
@@ -48,16 +51,19 @@
   
   <!-- EN: wealth (items) -->
   <Wealth_Items.label>ثروة (عناصر)</Wealth_Items.label>
+  <Wealth_Items.graphLabelY>الكمية</Wealth_Items.graphLabelY>
   <!-- EN: {0} -->
   <Wealth_Items.valueFormat>{0}</Wealth_Items.valueFormat>
   
   <!-- EN: wealth (creatures) -->
   <Wealth_Pawns.label>ثروة (مخلوقات)</Wealth_Pawns.label>
+  <Wealth_Pawns.graphLabelY>الكمية</Wealth_Pawns.graphLabelY>
   <!-- EN: {0} -->
   <Wealth_Pawns.valueFormat>{0}</Wealth_Pawns.valueFormat>
   
   <!-- EN: wealth (total) -->
   <Wealth_Total.label>ثروة (إجمالية)</Wealth_Total.label>
+  <Wealth_Total.graphLabelY>الكمية</Wealth_Total.graphLabelY>
   <!-- EN: ${0} -->
   <Wealth_Total.valueFormat>${0}</Wealth_Total.valueFormat>
   

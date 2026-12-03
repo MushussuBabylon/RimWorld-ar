@@ -41,19 +41,32 @@
   -->
   <BuildRapport.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef] [toldastoryabout] [subject] لـ[RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] أخبر [RECIPIENT_nameDef] عن [subject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] وصف [subject] لـ[RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] شجع [RECIPIENT_nameDef] على [talkabout] [subject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] عرض على [RECIPIENT_nameDef] فرصة لـ[talkabout] [subject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] أبدى اهتماماً بـ[PersonalCharacteristic][RECIPIENT_possessive].</li>
-    <li>r_logentry->[INITIATOR_nameDef] سأل [RECIPIENT_nameDef] عن [PersonalCharacteristic][RECIPIENT_possessive].</li>
-    <li>toldastoryabout(p=2)->روى قصة عن</li>
-    <li>toldastoryabout->روى قصة مضحكة عن</li>
-    <li>toldastoryabout->روى قصة مؤثرة عن</li>
-    <li>toldastoryabout->روى قصة قديمة عن</li>
-    <li>toldastoryabout->روى قصة عائلية عن</li>
-    <li>toldastoryabout->روى قصة من الطفولة عن</li>
-    <li>toldastoryabout->ذكر حكاية عن</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] أخبرت [RECIPIENT_nameDef] عن [subject].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] أخبر [RECIPIENT_nameDef] عن [subject].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] وصفت [subject] لـ[RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] وصف [subject] لـ[RECIPIENT_nameDef].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] شجعت [RECIPIENT_nameDef] على [talkabout] [subject].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] شجع [RECIPIENT_nameDef] على [talkabout] [subject].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] عرضت على [RECIPIENT_nameDef] فرصة لـ[talkabout] [subject].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] عرض على [RECIPIENT_nameDef] فرصة لـ[talkabout] [subject].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] أبدت اهتماماً بـ[PersonalCharacteristic][RECIPIENT_possessive].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] أبدى اهتماماً بـ[PersonalCharacteristic][RECIPIENT_possessive].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] سألت [RECIPIENT_nameDef] عن [PersonalCharacteristic][RECIPIENT_possessive].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] سأل [RECIPIENT_nameDef] عن [PersonalCharacteristic][RECIPIENT_possessive].</li>
+    <li>toldastoryabout(p=2,INITIATOR_gender==Female)->روت قصة عن</li>
+    <li>toldastoryabout(p=2,INITIATOR_gender!=Female)->روى قصة عن</li>
+    <li>toldastoryabout(INITIATOR_gender==Female)->روت قصة مضحكة عن</li>
+    <li>toldastoryabout(INITIATOR_gender!=Female)->روى قصة مضحكة عن</li>
+    <li>toldastoryabout(INITIATOR_gender==Female)->روت قصة مؤثرة عن</li>
+    <li>toldastoryabout(INITIATOR_gender!=Female)->روى قصة مؤثرة عن</li>
+    <li>toldastoryabout(INITIATOR_gender==Female)->روت قصة قديمة عن</li>
+    <li>toldastoryabout(INITIATOR_gender!=Female)->روى قصة قديمة عن</li>
+    <li>toldastoryabout(INITIATOR_gender==Female)->روت قصة عائلية عن</li>
+    <li>toldastoryabout(INITIATOR_gender!=Female)->روى قصة عائلية عن</li>
+    <li>toldastoryabout(INITIATOR_gender==Female)->روت قصة من الطفولة عن</li>
+    <li>toldastoryabout(INITIATOR_gender!=Female)->روى قصة من الطفولة عن</li>
+    <li>toldastoryabout(INITIATOR_gender==Female)->ذكرت حكاية عن</li>
+    <li>toldastoryabout(INITIATOR_gender!=Female)->ذكر حكاية عن</li>
     <li>talkabout->تحدث عن</li>
     <li>talkabout->ناقش</li>
     <li>talkabout->أجرى نقاشاً حول</li>
@@ -85,8 +98,10 @@
     <li>goodthing->free, fresh [Vegetable]s</li>
   -->
   <RecruitAttempt.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] طلب من [RECIPIENT_nameDef] الانضمام.</li>
-    <li>r_logentry->[INITIATOR_nameDef] وعد [RECIPIENT_nameDef] بـ[goodthing]، وطلب منـ[RECIPIENT_objective] الانضمام.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] طلبت من [RECIPIENT_nameDef] الانضمام.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] طلب من [RECIPIENT_nameDef] الانضمام.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] وعدت [RECIPIENT_nameDef] بـ[goodthing]، وطلبت منـ[RECIPIENT_objective] الانضمام.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] وعد [RECIPIENT_nameDef] بـ[goodthing]، وطلب منـ[RECIPIENT_objective] الانضمام.</li>
     <li>goodthing(p=15)->[ConceptPositive]</li>
     <li>goodthing->[Vegetable] طازجة ومجانية</li>
  </RecruitAttempt.logRulesInitiator.rulesStrings>
@@ -104,10 +119,14 @@
     <li>freedom->self-determination</li>
   -->
   <SparkJailbreak.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] تحدث عن متعة [freedom]، وعرض وسيلة للهروب.</li>
-    <li>r_logentry->[INITIATOR_nameDef] تحدث عن مدى جمال [TerrainFeature]، وعرض الحرية.</li>
-    <li>r_logentry->[INITIATOR_nameDef] عرض وسيلة للهروب على [RECIPIENT_nameDef]، ووعد بـ[freedom].</li>
-    <li>r_logentry->[INITIATOR_nameDef] أخبر [RECIPIENT_nameDef] أن الأمن متساهل، وشجع على الهروب.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] تحدثت عن متعة [freedom]، وعرضت وسيلة للهروب.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] تحدث عن متعة [freedom]، وعرض وسيلة للهروب.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] تحدثت عن مدى جمال [TerrainFeature]، وعرضت الحرية.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] تحدث عن مدى جمال [TerrainFeature]، وعرض الحرية.</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] عرضت وسيلة للهروب على [RECIPIENT_nameDef]، ووعدت بـ[freedom].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] عرض وسيلة للهروب على [RECIPIENT_nameDef]، ووعد بـ[freedom].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] أخبرت [RECIPIENT_nameDef] أن الأمن متساهل، وشجعت على الهروب.</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] أخبر [RECIPIENT_nameDef] أن الأمن متساهل، وشجع على الهروب.</li>
     <li>freedom->الحرية</li>
     <li>freedom->الفرصة</li>
     <li>freedom->الوطن</li>

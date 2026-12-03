@@ -35,7 +35,7 @@
   <Autodoors.generalRules.rulesStrings>
     <li>subject->الأبواب الآلية</li>
     <li>subject->أبواب أوتوماتيكية</li>
-    <li>subject_story->تم توظيفه من قبل شركة أمن روبوتات، فاتحاً الباب لمسيرة كمختبر للأتمتة</li>
+    <li>subject_story->{ANYPAWN_gender ? تم توظيفه : تم توظيفها} من قبل شركة أمن روبوتات، {ANYPAWN_gender ? فاتحاً : فاتحةً} الباب لمسيرة {ANYPAWN_gender ? كمختبر : كمختبرة} للأتمتة</li>
     <li>subject_story->صنع نماذج فريدة من الأبواب الآلية</li>
     <li>subject_story->عمل بجد لضمان أن تصدر الأبواب صوت "هسيس" مرضي عند فتحها أو إغلاقها</li>
     <li>subject_gerund->بناء الأبواب الآلية</li>
@@ -73,7 +73,7 @@
   -->
   <BiofuelRefining.generalRules.rulesStrings>
     <li>subject->الوقود الحيوي</li>
-    <li>subject_story->حوصر عندما فقدت سفينة جيلية الطاقة. استخدم [ANYPAWN_pronoun] معرفتهـ[ANYPAWN_possessive] في التكرير لتحويل البقايا البشرية إلى وقود حيوي وإعادة تشغيل المحركات</li>
+    <li>subject_story->{ANYPAWN_gender ? حوصر : حوصرت} عندما فقدت سفينة جيلية الطاقة. {ANYPAWN_gender ? استخدم : استخدمت} [ANYPAWN_pronoun] معرفتهـ[ANYPAWN_possessive] في التكرير لتحويل البقايا البشرية إلى وقود حيوي وإعادة تشغيل المحركات</li>
     <li>subject_story->استخدم المصافي الحيوية الآلية لبدء عملية الاستصلاح الحيوي الطويلة على عالم جليدي</li>
     <li>subject_story->أنشأ معملاً لتقطير الخمر غير القانوني، ولكن بعد أن أدرك أنه غير صالح للشرب، باعه كوقود كيميائي بدلاً من ذلك</li>
     <li>subject_gerund->تكرير الوقود الحيوي</li>
@@ -159,7 +159,7 @@
     <li>subject->أجهزة رغوة الحريق</li>
     <li>subject->أجهزة السلامة من الحرائق</li>
     <li>subject_story->ترأس وكالة تروج للسلامة من الحرائق بين جميع السكان</li>
-    <li>subject_story->أصبح رجل إطفاء</li>
+    <li>subject_story->{ANYPAWN_gender ? أصبح رجل إطفاء : أصبحت إطفائية}</li>
     <li>subject_story->أنقذته الأجهزة عندما خرج حريق نفطي عن السيطرة</li>
     <li>subject_gerund->بناء أجهزة رغوة الحريق</li>
     <li>subject_gerund->إخماد الحرائق بأجهزة الرغوة</li>
@@ -265,7 +265,7 @@
     <li>subject->الأسلحة النارية البسيطة</li>
     <li>subject_story->صنع مسدساً دواراً فريداً ب12 طلقة وفاز في تبادل إطلاق نار تلو الآخر</li>
     <li>subject_story->تخصص في صناعة الأسلحة النارية البسيطة، مورداً بنادق الشوزن والبنادق للصيادين</li>
-    <li>subject_story->أسس نفسه كصانع أسلحة، محققاً شهرة عبر القطاع</li>
+    <li>subject_story->{ANYPAWN_gender ? أسس نفسه كصانع أسلحة، محققاً : أسست نفسها كصانعة أسلحة، محققةً} شهرة عبر القطاع</li>
     <li>subject_gerund->صناعة الأسلحة</li>
     <li>subject_gerund->صنع الأسلحة النارية</li>
  </Gunsmithing.generalRules.rulesStrings>
@@ -303,7 +303,7 @@
   -->
   <Hydroponics.generalRules.rulesStrings>
     <li>subject->الزراعة المائية</li>
-    <li>subject_story->انضم إلى طاقم سفينة جيلية كأخصائي محاصيل لديهم</li>
+    <li>subject_story->{ANYPAWN_gender ? انضم : انضمت} إلى طاقم سفينة جيلية {ANYPAWN_gender ? كأخصائي : كأخصائية} محاصيل لديهم</li>
     <li>subject_story->أسس منشأة زراعة مائية لإطعام الجياع</li>
     <li>subject_story->سافر في الأنحاء، معلماً زراعة النباتات الاصطناعية للمستعمرين الجدد</li>
     <li>subject_gerund->بناء أحواض الزراعة المائية</li>
@@ -345,7 +345,7 @@
     <li>subject->الخراطة</li>
     <li>subject_story->جمع بقايا الميكانويدات الميتة ومزقها للحصول على الموارد</li>
     <li>subject_story->بنى بهدوء ترسانة من الأسلحة ذاتية الصنع في قبو منزل ضاحي</li>
-    <li>subject_story->بنى طاولات خراطة للعديد من صانعي الأسلحة، على الرغم من كونه مسالماً</li>
+    <li>subject_story->{ANYPAWN_gender ? بنى : بنت} طاولات خراطة للعديد من صانعي الأسلحة، على الرغم من {ANYPAWN_gender ? كونه مسالماً : كونها مسالمة}</li>
     <li>subject_gerund->بناء معدات الخراطة</li>
     <li>subject_gerund->الخراطة</li>
  </Machining.generalRules.rulesStrings>
@@ -387,7 +387,7 @@
   <NutrientPaste.generalRules.rulesStrings>
     <li>subject->معجون المغذيات</li>
     <li>subject_story->عمل في مقصف مصنع وابتكر معجون المغذيات كوسيلة لتجنب كل العمل</li>
-    <li>subject_story->فقد[ANYPAWN_possessive] حاسة الشم بسبب المرض، فابتكر معجون مغذيات رخيص وعديم النكهة</li>
+    <li>subject_story->{ANYPAWN_gender ? فقد : فقدت} حاسة شمـ[ANYPAWN_possessive] بسبب المرض، {ANYPAWN_gender ? فابتكر : فابتكرت} معجون مغذيات رخيص وعديم النكهة</li>
     <li>subject_story->دعا إلى إعادة تدوير جميع المواد العضوية لتصبح معجون مغذيات، حتى الجثث</li>
     <li>subject_gerund->بناء أجهزة توزيع معجون المغذيات</li>
  </NutrientPaste.generalRules.rulesStrings>
@@ -446,7 +446,7 @@
   -->
   <SmokepopBelt.generalRules.rulesStrings>
     <li>subject->سترة الدخان</li>
-    <li>subject_story->عمل كناقل للفرق الموسيقية، مستخدماً حزم الدخان للتأثيرات الخاصة</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل كناقل : عملت كناقلة} للفرق الموسيقية، {ANYPAWN_gender ? مستخدماً : مستخدمةً} حزم الدخان للتأثيرات الخاصة</li>
     <li>subject_story->أنشأ محيطاً دفاعياً من حزم الدخان حول البلدات المحلية، لإبعاد الحياة البرية</li>
     <li>subject_story->استخدم حزم الدخان لتدريب رجال الإطفاء الجدد، دون خطر الحريق الفعلي</li>
     <li>subject_gerund->بناء حزم الدخان الواقي</li>

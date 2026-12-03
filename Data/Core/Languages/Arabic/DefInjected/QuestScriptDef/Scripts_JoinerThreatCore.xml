@@ -7,9 +7,9 @@
     <li>introduction->A [joiner_age]-year-old [joiner_title]</li>
   -->
   <ThreatReward_Raid_Joiner.questDescriptionRules.rulesStrings>
-    <li>questDescription->[introduction] يدعى [joiner_nameDef] يتصل من مكان قريب. [joiner_pronoun] مطارد من قبل [enemyFaction_pawnsPlural] من [enemyFaction_name]!\n\n[joiner_pronoun] يتوسل من أجل الأمان ويعرض الانضمام إليكم في [map_definite].[joiner_relationInfo]\n\nإذا قبلتم، سيتعين عليكم قتال [enemyFaction_pawnsPluralDef] الذين في أعقابـ[joiner_possessive]. مجموعة [enemyFaction_pawnsPlural] مكونة من: \n\n[raid/raidPawnKinds]\n\n[joiner_nameDef] شديد الهلع لتقديم مزيد من المعلومات.</li>
-    <li>introduction(childCount==1,priority=1)->طفل يبلغ من العمر [joiner_age] سنةً</li>
-    <li>introduction->[joiner_title] يبلغ من العمر [joiner_age] سنةً</li>
+    <li>questDescription->[introduction] {joiner_gender ? يدعى : تدعى} [joiner_nameDef] {joiner_gender ? يتصل : تتصل} من مكان قريب. [joiner_pronoun] {joiner_gender ? مطارد : مطاردة} من قبل [enemyFaction_pawnsPlural] من [enemyFaction_name]!\n\n[joiner_pronoun] {joiner_gender ? يتوسل : تتوسل} من أجل الأمان و{joiner_gender ? يعرض : تعرض} الانضمام إليكم في [map_definite].[joiner_relationInfo]\n\nإذا قبلتم، سيتعين عليكم قتال [enemyFaction_pawnsPluralDef] الذين في أعقابـ[joiner_possessive]. مجموعة [enemyFaction_pawnsPlural] مكونة من: \n\n[raid/raidPawnKinds]\n\n[joiner_nameDef] {joiner_gender ? شديد : شديدة} الهلع لتقديم مزيد من المعلومات.</li>
+    <li>introduction(childCount==1,priority=1)->{joiner_gender ? طفل يبلغ : طفلة تبلغ} من العمر [joiner_age] سنةً</li>
+    <li>introduction->[joiner_title] {joiner_gender ? يبلغ : تبلغ} من العمر [joiner_age] سنةً</li>
  </ThreatReward_Raid_Joiner.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->Saving [runnerIndef]</li>
@@ -32,14 +32,14 @@
     <li>questName->مساعدة [runnerIndef]</li>
     <li>questName->قبول [runnerIndef]</li>
     <li>questName->[enemyFaction_pawnsPlural] يطاردون [runnerIndef]</li>
-    <li>questName->[runnerIndef] هارب</li>
-    <li>questName->[runnerIndef] يبحث عن منزل</li>
-    <li>questName->[runnerIndef] مطارد من [enemyFaction_pawnsPlural]</li>
+    <li>questName->[runnerIndef] {joiner_gender ? هارب : هاربة}</li>
+    <li>questName->[runnerIndef] {joiner_gender ? يبحث : تبحث} عن منزل</li>
+    <li>questName->[runnerIndef] {joiner_gender ? مطارد : مطاردة} من [enemyFaction_pawnsPlural]</li>
     <li>questName->[runnerIndef] و [enemyFaction_pawnsPlural]</li>
     <li>runnerIndef->[joiner_titleIndef]</li>
     <li>runnerIndef->[joiner_nameIndef]</li>
-    <li>runnerIndef->لاجئ</li>
-    <li>runnerIndef(childCount==1,priority=1)->طفل</li>
+    <li>runnerIndef->{joiner_gender ? لاجئ : لاجئة}</li>
+    <li>runnerIndef(childCount==1,priority=1)->{joiner_gender ? طفل : طفلة}</li>
  </ThreatReward_Raid_Joiner.questNameRules.rulesStrings>
   <!-- EN: {BASELABEL} chasing [../joiner_nameDef] -->
   <ThreatReward_Raid_Joiner.LetterLabelChasing.value.slateRef>{BASELABEL} تطارد [../joiner_nameDef]</ThreatReward_Raid_Joiner.LetterLabelChasing.value.slateRef>

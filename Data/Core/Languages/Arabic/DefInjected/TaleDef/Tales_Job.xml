@@ -21,13 +21,13 @@
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s play nearby.</li>
   -->
   <AttendedParty.rulePack.rulesStrings>
-    <li>tale_noun->[ATTENDER_nameDef] يحضر حفلة [ORGANIZER_nameDef]</li>
-    <li>tale_noun->[ATTENDER_nameDef] يستريح مع [ORGANIZER_nameDef] في حفلة</li>
-    <li>image->[ATTENDER_nameFull] يجري محادثة مع [ORGANIZER_nameFull] [circumstance_group]</li>
-    <li>image->[ATTENDER_nameFull] يحصل على مشروب من [ORGANIZER_nameFull] [circumstance_group]</li>
-    <li>image->[ATTENDER_nameFull] يتحدث مع [ORGANIZER_nameFull] [circumstance_group]</li>
-    <li>image->[ORGANIZER_nameFull] يرحب بـ[ATTENDER_nameFull] [circumstance_group]</li>
-    <li>image->[ORGANIZER_nameFull] يقدم [ATTENDER_nameFull] لصديق [circumstance_group]</li>
+    <li>tale_noun->[ATTENDER_nameDef] {ATTENDER_gender ? يحضر : تحضر} حفلة [ORGANIZER_nameDef]</li>
+    <li>tale_noun->[ATTENDER_nameDef] {ATTENDER_gender ? يستريح : تستريح} مع [ORGANIZER_nameDef] في حفلة</li>
+    <li>image->[ATTENDER_nameFull] {ATTENDER_gender ? يجري : تجري} محادثة مع [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] {ATTENDER_gender ? يحصل : تحصل} على مشروب من [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] {ATTENDER_gender ? يتحدث : تتحدث} مع [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image->[ORGANIZER_nameFull] {ORGANIZER_gender ? يرحب : ترحب} بـ[ATTENDER_nameFull] [circumstance_group]</li>
+    <li>image->[ORGANIZER_nameFull] {ORGANIZER_gender ? يقدم : تقدم} [ATTENDER_nameFull] لصديق [circumstance_group]</li>
     <li>circumstance_phrase->بابتسامة عريضة</li>
     <li>circumstance_phrase->بضحكة</li>
     <li>circumstance_phrase->بابتسامة [AdjectiveFriendly]</li>
@@ -57,16 +57,16 @@
     <li>desc_sentence->A snow-covered [TerrainFeature] can be seen far away.</li>
   -->
   <BuiltSnowman.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يبني رجل ثلج</li>
-    <li>tale_noun->[PAWN_nameDef] يلعب في الثلج</li>
-    <li>image->[PAWN_nameFull] يشكل كرة ثلج [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يدحرج كرة ثلج عملاقة على الأرض [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يرتب [Vegetable]s في شكل وجه بشري تقريبي [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يستلقي في الثلج [circumstance_group]</li>
-    <li>circumstance_phrase->بينما يلتف في [Quantity_adjphrase] من المعاطف</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يبني : تبني} رجل ثلج</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يلعب : تلعب} في الثلج</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يشكل : تشكل} كرة ثلج [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يدحرج : تدحرج} كرة ثلج عملاقة على الأرض [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يرتب : ترتب} [Vegetable]s في شكل وجه بشري تقريبي [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يستلقي : تستلقي} في الثلج [circumstance_group]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يلتف : تلتف} في [Quantity_adjphrase] من المعاطف</li>
     <li>circumstance_phrase->بينما تخفيه عاصفة ثلجية خفيفة</li>
-    <li>circumstance_phrase->بينما يبني أصدقاء[PAWN_possessive] حصنا</li>
-    <li>circumstance_phrase->بينما يبني أصدقاء[PAWN_possessive] عائلة من رجال الثلج</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يبني : تبني} أصدقاء[PAWN_possessive] حصنا</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يبني : تبني} أصدقاء[PAWN_possessive] عائلة من رجال الثلج</li>
     <li>desc_sentence->شفق [Color] يضيء في الخلفية.</li>
     <li>desc_sentence->على البعد، يظهر [Community] مغطى بالثلوج.</li>
     <li>desc_sentence->حقل من [Vegetable]s بالكاد يبدو عبر الثلج.</li>
@@ -97,14 +97,14 @@
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s rest near the scene.</li>
   -->
   <BuriedCorpse.rulePack.rulesStrings>
-    <li>tale_noun->[DIGGER_nameDef] يدفن [CORPSE_nameDef]</li>
-    <li>tale_noun->[DIGGER_nameDef] يوارى [CORPSE_nameDef] الثرى</li>
-    <li>image->[DIGGER_nameFull] يقف بجانب قبر [CORPSE_nameFull] [circumstance_group]</li>
-    <li>image->[DIGGER_nameFull] يجلس بجانب قبر [CORPSE_nameFull] [circumstance_group]</li>
-    <li>image->[DIGGER_nameFull] يتكئ على قبر [CORPSE_nameFull] [circumstance_group]</li>
-    <li>image->[DIGGER_nameFull] يكتب نصاً على قبر [CORPSE_nameFull] [circumstance_group]</li>
-    <li>image->[DIGGER_nameFull] يرسم فناً على قبر [CORPSE_nameFull] [circumstance_group]</li>
-    <li>image->[DIGGER_nameFull] يضع جسم [CORPSE_nameFull] داخل قبر [circumstance_group]</li>
+    <li>tale_noun->[DIGGER_nameDef] {DIGGER_gender ? يدفن : تدفن} [CORPSE_nameDef]</li>
+    <li>tale_noun->[DIGGER_nameDef] {DIGGER_gender ? يوارى : توارى} [CORPSE_nameDef] الثرى</li>
+    <li>image->[DIGGER_nameFull] {DIGGER_gender ? يقف : تقف} بجانب قبر [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] {DIGGER_gender ? يجلس : تجلس} بجانب قبر [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] {DIGGER_gender ? يتكئ : تتكئ} على قبر [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] {DIGGER_gender ? يكتب : تكتب} نصاً على قبر [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] {DIGGER_gender ? يرسم : ترسم} فناً على قبر [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] {DIGGER_gender ? يضع : تضع} جسم [CORPSE_nameFull] داخل قبر [circumstance_group]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveAngsty]</li>
     <li>circumstance_phrase->وغارق في التفكير</li>
     <li>circumstance_phrase->بينما يحدق في [TerrainFeature] بعيد</li>
@@ -138,15 +138,15 @@
     <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s gaze in awe.</li>
   -->
   <CompletedLongConstructionProject.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] ينهي بناء [OBJECT_label]</li>
-    <li>image->[PAWN_nameFull] يبني [OBJECT_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يركب [OBJECT_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يصقل سطح [OBJECT_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينقش اسمـ[PAWN_possessive] على [OBJECT_label] [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? ينهي : تنهي} بناء [OBJECT_label]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يبني : تبني} [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يركب : تركب} [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يصقل : تصقل} سطح [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينقش : تنقش} اسمـ[PAWN_possessive] على [OBJECT_label] [circumstance_group]</li>
     <li>circumstance_phrase->ببريق في عينـ[PAWN_possessive]</li>
-    <li>circumstance_phrase->بينما يمسح العرق من جبينـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يمسح : تمسح} العرق من جبينـ[PAWN_possessive]</li>
     <li>circumstance_phrase->بينما هو مغطى بالأوساخ</li>
-    <li>circumstance_phrase->بينما يبتسم بفخر</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يبتسم : تبتسم} بفخر</li>
     <li>circumstance_phrase->بتعبير رضا على وجهـ[PAWN_possessive]</li>
     <li>desc_sentence->يبدو [OBJECT_label] شامخاً فوق [PAWN_nameDef].</li>
     <li>desc_sentence->يتوهج [OBJECT_label] بلون [Color] ناعم.</li>
@@ -175,19 +175,19 @@
     <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s gaze in awe.</li>
   -->
   <CompletedLongCraftingProject.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يكمل العمل على [OBJECT_label]</li>
-    <li>image->[PAWN_nameFull] يعمل على [OBJECT_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يصقل سطح [OBJECT_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يضيف تفاصيل سطحية إلى [OBJECT_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينقش اسمـ[PAWN_possessive] على [OBJECT_label] [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يكمل : تكمل} العمل على [OBJECT_label]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يعمل : تعمل} على [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يصقل : تصقل} سطح [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يضيف : تضيف} تفاصيل سطحية إلى [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينقش : تنقش} اسمـ[PAWN_possessive] على [OBJECT_label] [circumstance_group]</li>
     <li>circumstance_phrase->ببريق في عينـ[PAWN_possessive]</li>
-    <li>circumstance_phrase->بينما يمسح العرق من جبينـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يمسح : تمسح} العرق من جبينـ[PAWN_possessive]</li>
     <li>circumstance_phrase->بينما هو مغطى بالأوساخ</li>
-    <li>circumstance_phrase->بينما يبتسم بفخر</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يبتسم : تبتسم} بفخر</li>
     <li>circumstance_phrase->بتعبير رضا على وجهـ[PAWN_possessive]</li>
     <li>desc_sentence->يتوهج [OBJECT_label] بلون [Color] ناعم.</li>
     <li>desc_sentence->[OBJECT_label] مفصل بتعقيد.</li>
-    <li>desc_sentence->[PAWN_nameDef] يرفع [OBJECT_label] كما لو كان بلا جهد.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يرفع : ترفع} [OBJECT_label] كما لو كان بلا جهد.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يتعجبون من الجهاز.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يحدقون بذهول.</li>
  </CompletedLongCraftingProject.rulePack.rulesStrings>
@@ -212,19 +212,19 @@
     <li>desc_sentence->[Quantity_adjphrase] filled cryptosleep caskets surround the scene.</li>
   -->
   <EnteredCryptosleep.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يدخل السبات</li>
-    <li>image->[PAWN_nameFull] يستلقي داخل تابوت سبات [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يفتح تابوت سبات فارغ [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يغلق على نفسه داخل تابوت سبات [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينظر عبر جدار تابوت السبات إلى عالم على وشك مغادرته [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يدخل : تدخل} السبات</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يستلقي : تستلقي} داخل تابوت سبات [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يفتح : تفتح} تابوت سبات فارغ [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يغلق : تغلق} على نفسه داخل تابوت سبات [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينظر : تنظر} عبر جدار تابوت السبات إلى عالم على وشك مغادرته [circumstance_group]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveAngsty]</li>
     <li>circumstance_phrase->بينما هو غارق في التفكير</li>
-    <li>circumstance_phrase->بينما يحدق في [TerrainFeature] بعيد</li>
-    <li>circumstance_phrase->ويتحدث بهدوء إلى نفسه</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يحدق : تحدق} في [TerrainFeature] بعيد</li>
+    <li>circumstance_phrase->و{PAWN_gender ? يتحدث : تتحدث} بهدوء إلى نفسه</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s تستريح قرب المشهد.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Enemy]s يقتربون من المنطقة.</li>
-    <li>desc_sentence->[PAWN_nameDef] يشع إصراراً.</li>
-    <li>desc_sentence->[PAWN_nameDef] مصاب بشكل واضح.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يشع : تشع} إصراراً.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? مصاب : مصابة} بشكل واضح.</li>
     <li>desc_sentence->شفق [Color] يضيء في الخلفية.</li>
     <li>desc_sentence->[Quantity_adjphrase] من توابيت السبات المملوءة تحيط بالمشهد.</li>
  </EnteredCryptosleep.rulePack.rulesStrings>
@@ -250,12 +250,12 @@
     <li>desc_sentence->[Quantity_adjphrase] ethereal spirits of ancient masters watch from above.</li>
   -->
   <GainedMasterSkillWithoutPassion.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يصبح خبيراً في مهام [SKILL_label]</li>
-    <li>image->[PAWN_nameFull] يمارس مهارات [SKILL_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يقرأ كتاباً عن أساليب [SKILL_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتلقى تدريباً على مهارات [SKILL_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يعمل بحمى [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينهي مشروعاً [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يصبح : تصبح} خبيراً في مهام [SKILL_label]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يمارس : تمارس} مهارات [SKILL_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يقرأ : تقرأ} كتاباً عن أساليب [SKILL_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتلقى : تتلقى} تدريباً على مهارات [SKILL_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يعمل : تعمل} بحمى [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينهي : تنهي} مشروعاً [circumstance_group]</li>
     <li>circumstance_phrase->بينما هو مغطى بالعرق</li>
     <li>circumstance_phrase->بإرهاق واضح</li>
     <li>circumstance_phrase->بتعبير [AdjectiveAngsty]</li>
@@ -291,12 +291,12 @@
     <li>desc_sentence->[Quantity_adjphrase] ethereal spirits of ancient masters watch from above.</li>
   -->
   <GainedMasterSkillWithPassion.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يصبح خبيراً في مهام [SKILL_label]</li>
-    <li>image->[PAWN_nameFull] يمارس مهارات [SKILL_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يقرأ كتاباً عن أساليب [SKILL_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتلقى تدريباً على مهارات [SKILL_label] [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يعمل بحمى [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينهي مشروعاً [circumstance_group]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يصبح : تصبح} خبيراً في مهام [SKILL_label]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يمارس : تمارس} مهارات [SKILL_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يقرأ : تقرأ} كتاباً عن أساليب [SKILL_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتلقى : تتلقى} تدريباً على مهارات [SKILL_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يعمل : تعمل} بحمى [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينهي : تنهي} مشروعاً [circumstance_group]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveFriendly]</li>
     <li>circumstance_phrase->بتعبير مبتهج</li>
     <li>circumstance_phrase->بينما [VerbFriendly]</li>
@@ -331,19 +331,20 @@
     <li>desc_sentence->A line of uncountable [Animal]s waits to be tamed by [HUMAN_nameDef].</li>
   -->
   <IncreasedMenagerie.rulePack.rulesStrings>
-    <li>tale_noun(p=3)->[HUMAN_nameDef] يضم حيواناً آخر إلى [AnimalGroup][HUMAN_possessive] المتزايد</li>
-    <li>tale_noun->[HUMAN_nameDef] تتبعه [AnimalGroup]</li>
+    <li>tale_noun(p=3)->[HUMAN_nameDef] {HUMAN_gender ? يضم : تضم} حيواناً آخر إلى [AnimalGroup][HUMAN_possessive] المتزايد</li>
+    <li>tale_noun(HUMAN_gender==Female)->[HUMAN_nameDef] تتبعها [AnimalGroup]</li>
+    <li>tale_noun(HUMAN_gender!=Female)->[HUMAN_nameDef] تتبعه [AnimalGroup]</li>
     <li>tale_noun->ترويض [HUMAN_nameDef] لـ[ANIMAL_nameDef]</li>
-    <li>image->[HUMAN_nameFull] يروض [ANIMAL_nameFull] [circumstance_group]</li>
-    <li>image->[HUMAN_nameFull] يقدم لقمة طعام لـ[ANIMAL_nameFull] [circumstance_group]</li>
-    <li>image->[HUMAN_nameFull] يهمس إلى [ANIMAL_label] جفول [circumstance_group]</li>
-    <li>image->[HUMAN_nameFull] يهدئ [ANIMAL_label] بري [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] {HUMAN_gender ? يروض : تروض} [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] {HUMAN_gender ? يقدم : تقدم} لقمة طعام لـ[ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] {HUMAN_gender ? يهمس : تهمس} إلى [ANIMAL_label] جفول [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] {HUMAN_gender ? يهدئ : تهدئ} [ANIMAL_label] بري [circumstance_group]</li>
     <li>circumstance_phrase->بعناية وحذر شديدين</li>
     <li>circumstance_phrase->بابتسامة</li>
     <li>circumstance_phrase->بينما هو مرهق لكن سعيد</li>
     <li>circumstance_phrase->مع [AnimalGroup] في الخلفية</li>
-    <li>desc_sentence->[HUMAN_nameDef] محاط بعدد لا يحصى من [Animal]s.</li>
-    <li>desc_sentence->[ANIMAL_nameDef] يتحرك لينضم إلى [AnimalGroup] من بني جنسه.</li>
+    <li>desc_sentence->[HUMAN_nameDef] {HUMAN_gender ? محاط : محاطة} بعدد لا يحصى من [Animal]s.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] {ANIMAL_gender ? يتحرك : تتحرك} لينضم إلى [AnimalGroup] من بني جنسه.</li>
     <li>desc_sentence->المشهد مزدحم بـ[Animal]s و[Animal]s.</li>
     <li>desc_sentence->صف من عدد لا يحصى من [Animal]s ينتظر ترويضه من قبل [HUMAN_nameDef].</li>
  </IncreasedMenagerie.rulePack.rulesStrings>
@@ -367,18 +368,18 @@
     <li>desc_sentence->[Quantity_adjphrase] [Enemy]s are awestruck by the scene.</li>
   -->
   <Meditated.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يتأمل</li>
-    <li>image->[PAWN_nameFull] يجلس تحت شجرة [TreeType]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يجلس بهدوء، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يحدق في الأفق و[circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يغلق عينيـ[PAWN_possessive] و[circumstance_group]</li>
-    <li>circumstance_phrase->يشع سكينة</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يتأمل : تتأمل}</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يجلس : تجلس} تحت شجرة [TreeType]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يجلس : تجلس} بهدوء، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحدق : تحدق} في الأفق و[circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يغلق : تغلق} عينيـ[PAWN_possessive] و[circumstance_group]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يشع : تشع} سكينة</li>
     <li>circumstance_phrase->بابتسامة هادئة</li>
     <li>circumstance_phrase->بابتسامة [VerbFriendly]</li>
-    <li>circumstance_phrase->يتوهج بلطف</li>
-    <li>circumstance_phrase->محاط بهالة [Color]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يتوهج : تتوهج} بلطف</li>
+    <li>circumstance_phrase->{PAWN_gender ? محاط : محاطة} بهالة [Color]</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يحدقون فيـ[PAWN_objective].</li>
-    <li>desc_sentence->[PAWN_pronoun] محاط بـ[Quantity_adjphrase] من [Animal]s.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? محاط : محاطة} بـ[Quantity_adjphrase] من [Animal]s.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s تستريح بسلام.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Enemy]s مذهولون بالمشهد.</li>
  </Meditated.rulePack.rulesStrings>
@@ -405,23 +406,23 @@
     <li>desc_sentence->[PAWN_nameDef] is sweaty and dirty from work.</li>
   -->
   <MinedValuable.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] ينقب عن عرق غني من [MATERIAL_label]</li>
-    <li>image->[PAWN_nameFull] يعمل على جدار [MATERIAL_label] بأدوات التعدين، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يحمل كتلة من [MATERIAL_label]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يستريح متكئاً على جدار [MATERIAL_label]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينسق فريق حفر لاستخراج عرق غني من [MATERIAL_label]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يتفحص بعناية عرقاً غنياً من [MATERIAL_label]، [circumstance_group]</li>
-    <li>circumstance_phrase->يتصبب عرقاً بغزارة</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? ينقب : تنقب} عن عرق غني من [MATERIAL_label]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يعمل : تعمل} على جدار [MATERIAL_label] بأدوات التعدين، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحمل : تحمل} كتلة من [MATERIAL_label]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يستريح : تستريح} متكئاً على جدار [MATERIAL_label]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينسق : تنسق} فريق حفر لاستخراج عرق غني من [MATERIAL_label]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتفحص : تتفحص} بعناية عرقاً غنياً من [MATERIAL_label]، [circumstance_group]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يتصبب : تتصبب} عرقاً بغزارة</li>
     <li>circumstance_phrase->مرتدياً تعبيراً [AdjectiveFriendly]</li>
     <li>circumstance_phrase->مرتدياً تعبيراً [AdjectiveFriendly]</li>
-    <li>circumstance_phrase->يبتسم بفخر</li>
+    <li>circumstance_phrase->{PAWN_gender ? يبتسم : تبتسم} بفخر</li>
     <li>circumstance_phrase->تعبير رضا على وجهـ[PAWN_possessive]</li>
     <li>desc_sentence->[Quantity_adjphrase] من [ally]s يساعدون.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s تتجول في المنطقة.</li>
     <li>desc_sentence->يوجد [Community] في الخلفية.</li>
     <li>desc_sentence->[Quantity_adjphrase] من العروق الأخرى مرئية في المسافة.</li>
     <li>desc_sentence->[TerrainFeature] مرئي في المسافة.</li>
-    <li>desc_sentence->[PAWN_nameDef] متعرق ومتسخ من العمل.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? متعرق : متعرقة} {PAWN_gender ? ومتسخ : ومتسخة} من العمل.</li>
  </MinedValuable.rulePack.rulesStrings>
   
   <!-- EN: played game -->
@@ -453,18 +454,18 @@
     <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s are slumped in defeat.</li>
   -->
   <PlayedGame.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يستريح عند [OBJECT_label]</li>
-    <li>tale_noun->[PAWN_nameDef] يلعب ألعاباً عند [OBJECT_label]</li>
-    <li>tale_noun->[PAWN_nameDef] يستمتع بوقتـ[PAWN_objective] عند [OBJECT_label]</li>
-    <li>image->[PAWN_nameFull] ينتظر على كرسي، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] منحن فوق [OBJECT_label]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يجلس بجانب [OBJECT_label]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يفوز في [OBJECT_label]، [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يخسر في [OBJECT_label]، [circumstance_group]</li>
-    <li>circumstance_phrase->متوتر ومنفعل</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يستريح : تستريح} عند [OBJECT_label]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يلعب : تلعب} ألعاباً عند [OBJECT_label]</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يستمتع : تستمتع} بوقتـ[PAWN_objective] عند [OBJECT_label]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينتظر : تنتظر} على كرسي، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? منحن : منحنية} فوق [OBJECT_label]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يجلس : تجلس} بجانب [OBJECT_label]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يفوز : تفوز} في [OBJECT_label]، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يخسر : تخسر} في [OBJECT_label]، [circumstance_group]</li>
+    <li>circumstance_phrase->{PAWN_gender ? متوتر : متوترة} ومنفعل</li>
     <li>circumstance_phrase->جسمـ[PAWN_possessive] مرتخ ومسترخ</li>
-    <li>circumstance_phrase->يخطط لخطوتـ[PAWN_possessive] التالية</li>
-    <li>circumstance_phrase->يدلك معصميـ[PAWN_possessive] بلطف</li>
+    <li>circumstance_phrase->{PAWN_gender ? يخطط : تخطط} لخطوتـ[PAWN_possessive] التالية</li>
+    <li>circumstance_phrase->{PAWN_gender ? يدلك : تدلك} معصميـ[PAWN_possessive] بلطف</li>
     <li>circumstance_phrase->[angstyverb] بتعبير [AdjectiveAngsty]</li>
     <li>circumstance_phrase->مرتدياً نظرة [AdjectiveAngsty]</li>
     <li>circumstance_phrase->[angstyverb]</li>
@@ -473,9 +474,9 @@
     <li>desc_sentence->في المسافة، يظهر [TerrainFeature].</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يلعبون أيضاً.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s يلعبون في الجوار.</li>
-    <li>desc_sentence->[PAWN_nameDef] يتوهج بهالة [Color].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يتوهج : تتوهج} بهالة [Color].</li>
     <li>desc_sentence->ملامح [PAWN_nameDef] مبالغ فيها.</li>
-    <li>desc_sentence->[PAWN_nameDef] يعلو فوق المشهد.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يعلو : تعلو} فوق المشهد.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s منهارون في هزيمة.</li>
  </PlayedGame.rulePack.rulesStrings>
   
@@ -499,19 +500,19 @@
     <li>desc_sentence->[Quantity_adjphrase] [Enemy]s are awestruck by the scene.</li>
   -->
   <Prayed.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] يصلي</li>
-    <li>tale_noun->[PAWN_nameDef] يصلي لقوة عليا</li>
-    <li>image->[PAWN_nameFull] يحدق في الأفق و[circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يغلق عينيـ[PAWN_possessive] و[circumstance_group]</li>
-    <li>image->[PAWN_nameFull] يشبك يديـ[PAWN_possessive] و[circumstance_group]</li>
-    <li>image->[PAWN_nameFull] ينظر إلى السماء و[circumstance_group]</li>
-    <li>circumstance_phrase->يشع سكينة</li>
-    <li>circumstance_phrase->يهمس بهدوء</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يصلي : تصلي}</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يصلي : تصلي} لقوة عليا</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يحدق : تحدق} في الأفق و[circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يغلق : تغلق} عينيـ[PAWN_possessive] و[circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يشبك : تشبك} يديـ[PAWN_possessive] و[circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينظر : تنظر} إلى السماء و[circumstance_group]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يشع : تشع} سكينة</li>
+    <li>circumstance_phrase->{PAWN_gender ? يهمس : تهمس} بهدوء</li>
     <li>circumstance_phrase->مرتدياً تعبيراً مفعماً بالأمل</li>
-    <li>circumstance_phrase->يتوهج بلطف</li>
-    <li>circumstance_phrase->محاط بهالة [Color]</li>
+    <li>circumstance_phrase->{PAWN_gender ? يتوهج : تتوهج} بلطف</li>
+    <li>circumstance_phrase->{PAWN_gender ? محاط : محاطة} بهالة [Color]</li>
     <li>desc_sentence->[Quantity_adjphrase] من [PersonJob]s يحدقون فيـ[PAWN_objective].</li>
-    <li>desc_sentence->[PAWN_pronoun] محاط بـ[Quantity_adjphrase] من [Animal]s.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? محاط : محاطة} بـ[Quantity_adjphrase] من [Animal]s.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s تستريح بسلام.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Enemy]s مذهولون بالمشهد.</li>
  </Prayed.rulePack.rulesStrings>
@@ -536,20 +537,20 @@
     <li>desc_sentence->[Quantity_adjphrase] filled cryptosleep caskets surround the scene.</li>
   -->
   <PutIntoCryptosleep.rulePack.rulesStrings>
-    <li>tale_noun->[CARRIER_nameDef] يضع [SLEEPER_nameDef] في السبات</li>
-    <li>image->[CARRIER_nameFull] يضع [SLEEPER_nameDef] داخل تابوت سبات [circumstance_group]</li>
-    <li>image->[CARRIER_nameFull] يفتح تابوت سبات فارغ بينما يسند [SLEEPER_nameDef] [circumstance_group]</li>
-    <li>image->[CARRIER_nameFull] يغلق على [SLEEPER_nameDef] داخل تابوت سبات [circumstance_group]</li>
-    <li>image->[CARRIER_nameFull] يبتعد بينما ينظر [SLEEPER_nameDef] عبر جدار تابوت السبات [circumstance_group]</li>
+    <li>tale_noun->[CARRIER_nameDef] {CARRIER_gender ? يضع : تضع} [SLEEPER_nameDef] في السبات</li>
+    <li>image->[CARRIER_nameFull] {CARRIER_gender ? يضع : تضع} [SLEEPER_nameDef] داخل تابوت سبات [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] {CARRIER_gender ? يفتح : تفتح} تابوت سبات فارغ بينما يسند [SLEEPER_nameDef] [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] {CARRIER_gender ? يغلق : تغلق} على [SLEEPER_nameDef] داخل تابوت سبات [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] {CARRIER_gender ? يبتعد : تبتعد} بينما ينظر [SLEEPER_nameDef] عبر جدار تابوت السبات [circumstance_group]</li>
     <li>circumstance_phrase(p=3)->بتعبير [AdjectiveAny]</li>
     <li>circumstance_phrase->بينما هو غارق في التفكير</li>
     <li>circumstance_phrase->بينما يحدق في [TerrainFeature] بعيد</li>
     <li>circumstance_phrase->مع توتر واضح بين الاثنين</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Animal]s تستريح قرب المشهد.</li>
     <li>desc_sentence->[Quantity_adjphrase] من [Enemy]s يقتربون من المنطقة.</li>
-    <li>desc_sentence->[CARRIER_nameDef] يشع إصراراً.</li>
-    <li>desc_sentence->[SLEEPER_nameDef] مصاب بشكل واضح.</li>
-    <li>desc_sentence->[SLEEPER_nameDef] يبدو مرهقاً.</li>
+    <li>desc_sentence->[CARRIER_nameDef] {CARRIER_gender ? يشع : تشع} إصراراً.</li>
+    <li>desc_sentence->[SLEEPER_nameDef] {SLEEPER_gender ? مصاب : مصابة} بشكل واضح.</li>
+    <li>desc_sentence->[SLEEPER_nameDef] {SLEEPER_gender ? يبدو : تبدو} {SLEEPER_gender ? مرهقاً : مرهقة}.</li>
     <li>desc_sentence->[Quantity_adjphrase] من توابيت السبات المملوءة تحيط بالمشهد.</li>
  </PutIntoCryptosleep.rulePack.rulesStrings>
   
@@ -573,21 +574,21 @@
     <li>desc_sentence->[STRIPPED_nameDef] wears only a [AdjectiveAngsty] expression.</li>
   -->
   <Stripped.rulePack.rulesStrings>
-    <li>tale_noun->[TAKER_nameDef] يجرد [STRIPPED_nameDef]</li>
-    <li>image->[TAKER_nameFull] ينزع ملابس [STRIPPED_nameFull] علنا [circumstance_group]</li>
-    <li>image->[TAKER_nameFull] يزيل ملابس [STRIPPED_nameFull] [circumstance_group]</li>
-    <li>image->[TAKER_nameFull] يحمل حفنة من [Apparel]s بينما يقف بجانب [STRIPPED_nameFull]، العاري تماماً [circumstance_group]</li>
-    <li>image->[TAKER_nameFull] ينتظر بصبر بينما يخلع [STRIPPED_nameFull] ملابسـ[STRIPPED_possessive] [circumstance_group]</li>
+    <li>tale_noun->[TAKER_nameDef] {TAKER_gender ? يجرد : تجرد} [STRIPPED_nameDef]</li>
+    <li>image->[TAKER_nameFull] {TAKER_gender ? ينزع : تنزع} ملابس [STRIPPED_nameFull] علنا [circumstance_group]</li>
+    <li>image->[TAKER_nameFull] {TAKER_gender ? يزيل : تزيل} ملابس [STRIPPED_nameFull] [circumstance_group]</li>
+    <li>image->[TAKER_nameFull] {TAKER_gender ? يحمل : تحمل} حفنة من [Apparel]s بينما يقف بجانب [STRIPPED_nameFull]، العاري تماماً [circumstance_group]</li>
+    <li>image->[TAKER_nameFull] {TAKER_gender ? ينتظر : تنتظر} بصبر بينما يخلع [STRIPPED_nameFull] ملابسـ[STRIPPED_possessive] [circumstance_group]</li>
     <li>circumstance_phrase->بإحساس بالهدف</li>
     <li>circumstance_phrase->دون أي أثر للخجل</li>
     <li>circumstance_phrase->بينما يراقب الآخرون</li>
     <li>circumstance_phrase->دون سبب واضح</li>
     <li>circumstance_phrase->بينما تراقب حيوانات مرتبكة</li>
-    <li>desc_sentence->[STRIPPED_nameDef] مثار بشكل واضح.</li>
-    <li>desc_sentence->[STRIPPED_nameDef] مغطى برطوبة غير مفسرة.</li>
-    <li>desc_sentence->[STRIPPED_nameDef] يتنفس بصعوبة دون سبب واضح.</li>
-    <li>desc_sentence->[STRIPPED_nameDef] يتحسس شجيرة.</li>
-    <li>desc_sentence->[STRIPPED_nameDef] يرتدي فقط تعبيراً [AdjectiveAngsty].</li>
+    <li>desc_sentence->[STRIPPED_nameDef] {STRIPPED_gender ? مثار : مثارة} بشكل واضح.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] {STRIPPED_gender ? مغطى : مغطاة} برطوبة غير مفسرة.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] {STRIPPED_gender ? يتنفس : تتنفس} بصعوبة دون سبب واضح.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] {STRIPPED_gender ? يتحسس : تتحسس} شجيرة.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] {STRIPPED_gender ? يرتدي : ترتدي} فقط تعبيراً [AdjectiveAngsty].</li>
  </Stripped.rulePack.rulesStrings>
   
   <!-- EN: visited grave -->
@@ -613,13 +614,13 @@
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s rest near the scene.</li>
   -->
   <VisitedGrave.rulePack.rulesStrings>
-    <li>tale_noun->[VISITOR_nameDef] يزور قبر [CORPSE_nameDef]</li>
-    <li>tale_noun->[VISITOR_nameDef] يزور قبر [CORPSE_nameDef]</li>
-    <li>image->[VISITOR_nameFull] يقف بجانب قبر [CORPSE_nameFull] [circumstance_group]</li>
-    <li>image->[VISITOR_nameFull] يجلس بجانب قبر [CORPSE_nameFull] [circumstance_group]</li>
-    <li>image->[VISITOR_nameFull] يتكئ على قبر [CORPSE_nameFull] [circumstance_group]</li>
-    <li>image->[VISITOR_nameFull] يقرأ النص على قبر [CORPSE_nameFull] [circumstance_group]</li>
-    <li>image->[VISITOR_nameFull] ينظر إلى الفن على قبر [CORPSE_nameFull] [circumstance_group]</li>
+    <li>tale_noun->[VISITOR_nameDef] {VISITOR_gender ? يزور : تزور} قبر [CORPSE_nameDef]</li>
+    <li>tale_noun->[VISITOR_nameDef] {VISITOR_gender ? يزور : تزور} قبر [CORPSE_nameDef]</li>
+    <li>image->[VISITOR_nameFull] {VISITOR_gender ? يقف : تقف} بجانب قبر [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] {VISITOR_gender ? يجلس : تجلس} بجانب قبر [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] {VISITOR_gender ? يتكئ : تتكئ} على قبر [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] {VISITOR_gender ? يقرأ : تقرأ} النص على قبر [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] {VISITOR_gender ? ينظر : تنظر} إلى الفن على قبر [CORPSE_nameFull] [circumstance_group]</li>
     <li>circumstance_phrase->بتعبير [AdjectiveAngsty]</li>
     <li>circumstance_phrase->وغارق في التفكير</li>
     <li>circumstance_phrase->بينما يحدق في [TerrainFeature] بعيد</li>
