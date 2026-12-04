@@ -105,6 +105,10 @@
   <ArabicSupport_GrowLabelHeight>ترك مساحة للنقاط والذيول</ArabicSupport_GrowLabelHeight>
   <!-- EN: Makes a one-line label a few pixels taller when it needs it, so the dots under a final yeh and the tails of reh, waw and qaf are not cut off. -->
   <ArabicSupport_GrowLabelHeight_Tip>يزيد ارتفاع التسمية ذات السطر الواحد بضعة بكسلات عند الحاجة، حتى لا تنقطع النقطتان أسفل الياء الأخيرة ولا ذيول الراء والواو والقاف.</ArabicSupport_GrowLabelHeight_Tip>
+  <!-- EN: Right-align Arabic text -->
+  <ArabicSupport_RightAlignArabic>محاذاة النص العربي إلى اليمين</ArabicSupport_RightAlignArabic>
+  <!-- EN: Puts Arabic text against the right edge of its label instead of the left, the way a right-to-left interface normally reads. This moves text inside the game's own windows, so leave it off if a window looks better the way it is. -->
+  <ArabicSupport_RightAlignArabic_Tip>يضع النص العربي عند الحافة اليمنى لتسميته بدلا من اليسرى، كما تقرأ الواجهات من اليمين إلى اليسار عادة. هذا يحرك النص داخل نوافذ اللعبة نفسها، لذا اتركه مغلقا إن كانت إحدى النوافذ تبدو أفضل كما هي.</ArabicSupport_RightAlignArabic_Tip>
   <!-- EN: Preview box width: {0}px -->
   <ArabicSupport_PreviewWidthLine>عرض مربع المعاينة: {0}px</ArabicSupport_PreviewWidthLine>
   <!-- EN: Forgets every wrapped and measured text; the game rebuilds them as it draws. Use it if some text still looks wrong after you changed an option. -->

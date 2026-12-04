@@ -54,6 +54,8 @@
   <ArabicSupport_WrapMargin_Help>Lines break this many pixels earlier. Raise it if the last letter of a line is cut off.</ArabicSupport_WrapMargin_Help>
   <ArabicSupport_GrowLabelHeight>Leave room for dots and tails</ArabicSupport_GrowLabelHeight>
   <ArabicSupport_GrowLabelHeight_Tip>Makes a one-line label a few pixels taller when it needs it, so the dots under a final yeh and the tails of reh, waw and qaf are not cut off.</ArabicSupport_GrowLabelHeight_Tip>
+  <ArabicSupport_RightAlignArabic>Right-align Arabic text</ArabicSupport_RightAlignArabic>
+  <ArabicSupport_RightAlignArabic_Tip>Puts Arabic text against the right edge of its label instead of the left, the way a right-to-left interface normally reads. This moves text inside the game's own windows, so leave it off if a window looks better the way it is.</ArabicSupport_RightAlignArabic_Tip>
   <ArabicSupport_PreviewWidthLine>Preview box width: {0}px</ArabicSupport_PreviewWidthLine>
   <ArabicSupport_ClearCaches_Help>Forgets every wrapped and measured text; the game rebuilds them as it draws. Use it if some text still looks wrong after you changed an option.</ArabicSupport_ClearCaches_Help>
   <ArabicSupport_ClearCaches>Clear text caches</ArabicSupport_ClearCaches>
