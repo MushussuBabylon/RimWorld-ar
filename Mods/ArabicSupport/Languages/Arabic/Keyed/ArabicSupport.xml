@@ -73,16 +73,16 @@
   <ArabicSupport_NoFontsFound>لم يتم العثور على خطوط</ArabicSupport_NoFontsFound>
 
   <!-- Settings window: tabs, line wrapping, label height, tools -->
-  <!-- EN: Size -->
-  <ArabicSupport_Tab_Size>الحجم</ArabicSupport_Tab_Size>
-  <!-- EN: Layout -->
-  <ArabicSupport_Tab_Layout>التخطيط</ArabicSupport_Tab_Layout>
+  <!-- EN: Font and size -->
+  <ArabicSupport_Tab_FontSize>الخط والحجم</ArabicSupport_Tab_FontSize>
+  <!-- EN: Lines and punctuation -->
+  <ArabicSupport_Tab_Layout>الأسطر وعلامات الترقيم</ArabicSupport_Tab_Layout>
+  <!-- EN: Typing, preview and tools -->
+  <ArabicSupport_Tab_TypingTools>الكتابة والمعاينة والأدوات</ArabicSupport_Tab_TypingTools>
   <!-- EN: Tools -->
-  <ArabicSupport_Tab_Tools>أدوات</ArabicSupport_Tab_Tools>
-  <!-- EN: Turn on the custom font to change sizes and positions. -->
-  <ArabicSupport_SizeNeedsFont>شغل الخط المخصص لتغيير الأحجام والمواضع.</ArabicSupport_SizeNeedsFont>
-  <!-- EN: Reset layout options -->
-  <ArabicSupport_ResetLayoutSettings>إعادة تعيين خيارات التخطيط</ArabicSupport_ResetLayoutSettings>
+  <ArabicSupport_Header_Tools>أدوات</ArabicSupport_Header_Tools>
+  <!-- EN: Reset these options -->
+  <ArabicSupport_ResetLayoutSettings>إعادة تعيين هذه الخيارات</ArabicSupport_ResetLayoutSettings>
   <!-- EN: Line wrapping -->
   <ArabicSupport_Header_Wrapping>التفاف الأسطر</ArabicSupport_Header_Wrapping>
   <!-- EN: Wrap Arabic text by its real width -->
@@ -105,6 +105,14 @@
   <ArabicSupport_GrowLabelHeight>ترك مساحة للنقاط والذيول</ArabicSupport_GrowLabelHeight>
   <!-- EN: Makes a one-line label a few pixels taller when it needs it, so the dots under a final yeh and the tails of reh, waw and qaf are not cut off. -->
   <ArabicSupport_GrowLabelHeight_Tip>يزيد ارتفاع التسمية ذات السطر الواحد بضعة بكسلات عند الحاجة، حتى لا تنقطع النقطتان أسفل الياء الأخيرة ولا ذيول الراء والواو والقاف.</ArabicSupport_GrowLabelHeight_Tip>
+  <!-- EN: Right-align Arabic text -->
+  <ArabicSupport_RightAlignArabic>محاذاة النص العربي إلى اليمين</ArabicSupport_RightAlignArabic>
+  <!-- EN: Puts Arabic paragraphs (text of more than one line) against the right edge of their box, and the labels of radio buttons, check boxes and tab buttons against the box they belong to. A label of one line anywhere else stays where the game puts it. The game's windows were drawn for text that starts on the left, so turn this off if a window looks wrong. -->
+  <ArabicSupport_RightAlignArabic_Tip>يضع الفقرات العربية (النص الذي يمتد على أكثر من سطر) عند الحافة اليمنى لمربعها، وتسميات أزرار الاختيار ومربعات التأشير وأزرار التبويب بجانب المربع الذي تخصها. أما التسمية ذات السطر الواحد في غير ذلك فتبقى حيث تضعها اللعبة. صممت نوافذ اللعبة لنص يبدأ من اليسار، لذا أغلق هذا الخيار إن بدت نافذة ما خاطئة.</ArabicSupport_RightAlignArabic_Tip>
+  <!-- EN: Mirror dashes, colons and brackets added by the game -->
+  <ArabicSupport_MirrorAffixes>عكس مواضع الشرطات والنقطتين والأقواس التي تضيفها اللعبة</ArabicSupport_MirrorAffixes>
+  <!-- EN: The game builds some lines while it runs, such as the starting items of a scenario, headings that end in a colon, 'name: value' lines and 'name (extra)' lines. This moves the dash to the right end of an Arabic line, puts the value at the left end with the colon beside the name, and moves a bracket group to the left end, where they belong in a right-to-left line. Turn it off if a line looks wrong. -->
+  <ArabicSupport_MirrorAffixes_Tip>تبني اللعبة بعض الأسطر أثناء التشغيل، مثل عناصر البداية في السيناريو، والعناوين التي تنتهي بنقطتين، وأسطر «الاسم: القيمة»، وأسطر «الاسم (إضافة)». يضع هذا الخيار الشرطة عند الطرف الأيمن من السطر العربي، والقيمة عند الطرف الأيسر مع النقطتين بجانب الاسم، ومجموعة الأقواس عند الطرف الأيسر، وهذا موضعها الصحيح في السطر من اليمين إلى اليسار. أغلقه إن بدا سطر ما خاطئا.</ArabicSupport_MirrorAffixes_Tip>
   <!-- EN: Preview box width: {0}px -->
   <ArabicSupport_PreviewWidthLine>عرض مربع المعاينة: {0}px</ArabicSupport_PreviewWidthLine>
   <!-- EN: Forgets every wrapped and measured text; the game rebuilds them as it draws. Use it if some text still looks wrong after you changed an option. -->
