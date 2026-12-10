@@ -76,7 +76,7 @@ function main(): void {
     fail(
       'ArabicLanguageWorker.dll is missing and the .NET SDK was not found, so it cannot be rebuilt.\n' +
       `  Missing: ${DLL_TARGETS.filter((dll) => !fs.existsSync(dll)).map((dll) => path.relative(ROOT, dll)).join(', ')}\n` +
-      '  Install the .NET SDK 8 or newer (https://dotnet.microsoft.com/download), then run "npm run build" again.'
+      '  Install the .NET SDK 10 or newer (https://dotnet.microsoft.com/download), then run "npm run build" again.'
     );
   }
 
