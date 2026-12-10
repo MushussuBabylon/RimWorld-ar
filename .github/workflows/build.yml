@@ -34,6 +34,13 @@ jobs:
         with:
           node-version: '24'
 
+      # The Arabic language worker (LanguageWorker_Arabic/) is compiled during "npm run build" (npm prebuild ->
+      # Scripts/build-worker.ts), so the release zip always carries ArabicLanguageWorker.dll.
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v6.1.0
+        with:
+          dotnet-version: '8.0.x'
+
       - name: Install dependencies
         run: npm install
 

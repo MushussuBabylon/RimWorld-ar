@@ -15,10 +15,13 @@
 //   2. <mod>/Languages/Arabic  translations of one mod of Mods/ (found by scanning the mod).
 //
 // The only transformations are Arabic reshaping and bidi-js (see process.ts). Files without Arabic letters are not touched.
+//
+// The Arabic language worker assembly (LanguageWorker_Arabic/) is NOT compiled here: it is built by
+// Scripts/build-worker.ts, which npm's "prebuild" runs before this script.
 
 import * as fs from 'fs';
 import * as path from 'path';
-import { processXml, processText, hasRtl } from './process';
+import { processXml, processText, processWordInfoText, isWordInfoFile, hasRtl } from './process';
 
 const NAME = 'ArabicSupport';
 
@@ -77,7 +80,9 @@ function processFile(file: string): string | null {
   const content = fs.readFileSync(file, 'utf-8');
   if (!hasRtl(content)) return null;
   try {
-    return ext === '.xml' ? processXml(content) : processText(content);
+    if (ext === '.xml') return processXml(content);
+    // WordInfo tables are `key; value` lines: shaping the whole line would swap key and value.
+    return isWordInfoFile(file) ? processWordInfoText(content) : processText(content);
   } catch (err: any) {
     failures.push(`${rel(file)}: ${err?.message ?? err}`);
     console.error(`  [ERROR] ${rel(file)}: ${err?.message ?? err}`);
@@ -187,6 +192,81 @@ function buildData(modDir: string) {
 }
 
 // ---------------------------------------------------------------------------
+// Worker assembly check: the Arabic language worker must ship with its DLL
+// ---------------------------------------------------------------------------
+
+// Arabic declares <languageWorkerClass>LanguageWorker_Arabic</languageWorkerClass>. Unlike LanguageWorker_Russian or
+// LanguageWorker_English, that class is not compiled into the game: it lives in ArabicLanguageWorker.dll, built from
+// LanguageWorker_Arabic/ and shipped inside this same mod folder. If Mods/ArabicSupport is replaced with a fresh copy
+// of the ArabicSupport mod, that DLL disappears while LanguageInfo.xml still points at the class, and the language
+// would fail to load in game. This check stops the build instead of shipping that zip.
+const WORKER_PROJECT = path.join(ROOT, 'LanguageWorker_Arabic');
+
+// A short class name does not say which assembly it comes from, so this repo's own worker project is the source of
+// truth: the LanguageWorker classes its .cs files define, and the DLL its csproj compiles them into.
+function ownWorker(): { classes: Set<string>; dll: string } | null {
+  if (!fs.existsSync(WORKER_PROJECT)) return null;
+  const files = fs.readdirSync(WORKER_PROJECT);
+
+  const classes = new Set<string>();
+  for (const file of files.filter((f) => f.endsWith('.cs'))) {
+    const source = fs.readFileSync(path.join(WORKER_PROJECT, file), 'utf-8');
+    for (const match of source.matchAll(/\bclass\s+(\w+)\s*:\s*(?:[\w.]+\.)?LanguageWorker\b/g)) classes.add(match[1]);
+  }
+
+  let assembly = 'ArabicLanguageWorker';
+  const csproj = files.find((f) => f.endsWith('.csproj'));
+  if (csproj) {
+    const match = fs.readFileSync(path.join(WORKER_PROJECT, csproj), 'utf-8').match(/<AssemblyName>\s*([^<\s]+)\s*<\/AssemblyName>/);
+    if (match) assembly = match[1];
+  }
+  return { classes, dll: `${assembly}.dll` };
+}
+
+function verifyLanguageWorker(modDir: string) {
+  const languagesDir = path.join(modDir, 'Languages');
+  if (!fs.existsSync(languagesDir)) return;
+
+  const declared = new Set<string>();
+  for (const language of subDirs(languagesDir)) {
+    const file = path.join(languagesDir, language, 'LanguageInfo.xml');
+    if (!fs.existsSync(file)) continue;
+    const match = fs.readFileSync(file, 'utf-8').match(/<languageWorkerClass>\s*([^<\s]+)\s*<\/languageWorkerClass>/);
+    if (match) declared.add(match[1]);
+  }
+
+  // Workers compiled into the game (LanguageWorker_Russian, LanguageWorker_English, ...) need no assembly here;
+  // only a class defined by this repo's own worker project has to ship as a DLL.
+  const own = ownWorker();
+  if (!own) return;
+  const fromModAssembly = [...declared].filter((typeName) => own.classes.has(typeName.split('.').pop()));
+  if (fromModAssembly.length === 0) return;
+
+  // Every version folder the mod ships gets its own Assemblies folder, and RimWorld loads only the active one.
+  const versionDirs = subDirs(modDir).filter((dir) => /^\d+\.\d+$/.test(dir));
+  const assemblyDirs = versionDirs.length > 0
+    ? versionDirs.map((dir) => ({ label: dir, dir: path.join(modDir, dir, 'Assemblies') }))
+    : [{ label: '.', dir: path.join(modDir, 'Assemblies') }];
+
+  for (const typeName of fromModAssembly) {
+    const dllName = own.dll;
+    const missing = assemblyDirs.filter(({ dir }) => !fs.existsSync(path.join(dir, dllName)));
+
+    if (missing.length === 0) {
+      console.log(`  [WORKER] ${typeName} -> ${dllName} present in ${assemblyDirs.map((a) => a.label).join(', ')}`);
+      continue;
+    }
+
+    const missingPaths = missing.map(({ label, dir }) => rel(path.join(dir, dllName))).join(', ');
+    throw new Error(
+      `The Arabic language declares the language worker ${typeName}, but ${dllName} is missing from the mod (${missingPaths}).\n` +
+      `  This happens when Mods/${NAME} was replaced with a fresh copy of the ArabicSupport mod: the worker DLL lives in that folder.\n` +
+      `  Run "npm run build:worker" (needs the .NET SDK) and build again - "npm run build" runs it automatically.`
+    );
+  }
+}
+
+// ---------------------------------------------------------------------------
 // 3) Every other mod of Mods/: About.xml + its own Arabic Languages/ folder(s) reshaped + bidi-js
 // ---------------------------------------------------------------------------
 
@@ -241,6 +321,8 @@ function main() {
 
   console.log(`\n[2/3] Core + DLC translations: Data/ -> ${NAME}/Languages`);
   buildData(modDir);
+
+  verifyLanguageWorker(modDir);
 
   console.log('\n[3/3] Other mods of Mods/ (About.xml + their own Languages/ folders)');
   buildMods();

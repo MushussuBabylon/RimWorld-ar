@@ -24,6 +24,12 @@ jobs:
         with:
           node-version: '24'
 
+      # "npm run build" compiles the Arabic language worker first (npm prebuild -> Scripts/build-worker.ts).
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v6.1.0
+        with:
+          dotnet-version: '8.0.x'
+
       - name: Install dependencies
         run: npm install
 
