@@ -1,4 +1,4 @@
-# تعريب لعبة RimWorld | اللغة العربية
+# تعريب لعبة RimWorld
 
 <a id="languages"></a>
 
