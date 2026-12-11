@@ -9,5 +9,6 @@
     "rootDir": ".",
     "skipLibCheck": true
   },
-  "include": ["scripts/**/*.ts"]
+  "include": ["Scripts/**/*.ts"],
+  "exclude": ["Scripts/check.ts", "node_modules", "dist-ts"]
 }

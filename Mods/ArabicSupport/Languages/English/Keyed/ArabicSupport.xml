@@ -38,11 +38,11 @@
   <ArabicSupport_NoFontsFound>No fonts found</ArabicSupport_NoFontsFound>
 
   <!-- Settings window: tabs, line wrapping, label height, tools -->
-  <ArabicSupport_Tab_Size>Size</ArabicSupport_Tab_Size>
-  <ArabicSupport_Tab_Layout>Layout</ArabicSupport_Tab_Layout>
-  <ArabicSupport_Tab_Tools>Tools</ArabicSupport_Tab_Tools>
-  <ArabicSupport_SizeNeedsFont>Turn on the custom font to change sizes and positions.</ArabicSupport_SizeNeedsFont>
-  <ArabicSupport_ResetLayoutSettings>Reset layout options</ArabicSupport_ResetLayoutSettings>
+  <ArabicSupport_Tab_FontSize>Font and size</ArabicSupport_Tab_FontSize>
+  <ArabicSupport_Tab_Layout>Lines and punctuation</ArabicSupport_Tab_Layout>
+  <ArabicSupport_Tab_TypingTools>Typing, preview and tools</ArabicSupport_Tab_TypingTools>
+  <ArabicSupport_Header_Tools>Tools</ArabicSupport_Header_Tools>
+  <ArabicSupport_ResetLayoutSettings>Reset these options</ArabicSupport_ResetLayoutSettings>
   <ArabicSupport_Header_Wrapping>Line wrapping</ArabicSupport_Header_Wrapping>
   <ArabicSupport_WrapByPixels>Wrap Arabic text by its real width</ArabicSupport_WrapByPixels>
   <ArabicSupport_WrapByPixels_Tip>Breaks Arabic lines by measuring the real width of the text, so the line you read first comes first. Turn this off to let the game wrap Arabic text by itself.</ArabicSupport_WrapByPixels_Tip>
@@ -54,6 +54,10 @@
   <ArabicSupport_WrapMargin_Help>Lines break this many pixels earlier. Raise it if the last letter of a line is cut off.</ArabicSupport_WrapMargin_Help>
   <ArabicSupport_GrowLabelHeight>Leave room for dots and tails</ArabicSupport_GrowLabelHeight>
   <ArabicSupport_GrowLabelHeight_Tip>Makes a one-line label a few pixels taller when it needs it, so the dots under a final yeh and the tails of reh, waw and qaf are not cut off.</ArabicSupport_GrowLabelHeight_Tip>
+  <ArabicSupport_RightAlignArabic>Right-align Arabic text</ArabicSupport_RightAlignArabic>
+  <ArabicSupport_RightAlignArabic_Tip>Puts Arabic paragraphs (text of more than one line) against the right edge of their box, and the labels of radio buttons, check boxes and tab buttons against the box they belong to. A label of one line anywhere else stays where the game puts it. The game&apos;s windows were drawn for text that starts on the left, so turn this off if a window looks wrong.</ArabicSupport_RightAlignArabic_Tip>
+  <ArabicSupport_MirrorAffixes>Mirror dashes, colons and brackets added by the game</ArabicSupport_MirrorAffixes>
+  <ArabicSupport_MirrorAffixes_Tip>The game builds some lines while it runs, such as the starting items of a scenario, headings that end in a colon, &quot;name: value&quot; lines and &quot;name (extra)&quot; lines. This moves the dash to the right end of an Arabic line, puts the value at the left end with the colon beside the name, and moves a bracket group to the left end, where they belong in a right-to-left line. Turn it off if a line looks wrong.</ArabicSupport_MirrorAffixes_Tip>
   <ArabicSupport_PreviewWidthLine>Preview box width: {0}px</ArabicSupport_PreviewWidthLine>
   <ArabicSupport_ClearCaches_Help>Forgets every wrapped and measured text; the game rebuilds them as it draws. Use it if some text still looks wrong after you changed an option.</ArabicSupport_ClearCaches_Help>
   <ArabicSupport_ClearCaches>Clear text caches</ArabicSupport_ClearCaches>

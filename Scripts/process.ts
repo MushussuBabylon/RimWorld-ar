@@ -240,6 +240,45 @@ export function processText(text: string): string {
   return parts.join('');
 }
 
+// ---------------------------------------------------------------------------
+// WordInfo lookup tables (WordInfo/Plural.txt, WordInfo/Dual.txt, ...)
+// ---------------------------------------------------------------------------
+
+/** True for a WordInfo lookup table file (WordInfo/*.txt), at any depth and for any language folder. */
+export const isWordInfoFile = (file: string): boolean =>
+  /(^|[\\/])WordInfo[\\/].*\.txt$/i.test(file);
+
+/**
+ * WordInfo tables are `key; value` lines: the key is a label exactly as it appears in DefInjected, and the
+ * game looks it up again at runtime, so key and value must each be shaped + reordered on their own.
+ *
+ * Running processText on a whole line would reverse the line as one string, which puts the value before the
+ * key and breaks the table. So every field is processed separately and the `key; value` order is kept.
+ *
+ * Keys and values are trimmed (RimWorld trims every field too) and joined with "; " for readability.
+ * Empty fields are dropped by the game's parser, so they are not produced here - Scripts/check-wordinfo.ts
+ * verifies the tables.
+ */
+export function processWordInfoText(text: string): string {
+  if (!text || typeof text !== 'string') return text;
+
+  return text
+    .split('\n')
+    .map((line) => {
+      const cr = line.endsWith('\r') ? '\r' : '';
+      const body = cr ? line.slice(0, -1) : line;
+      // Comment lines are left exactly as they are.
+      if (!body || !hasRtl(body) || body.trimStart().startsWith('//')) return line;
+
+      const fields = body.split(';').map((field) => field.trim()).filter((field) => field.length > 0);
+      const processed = fields.length < 2
+        ? processText(body)
+        : fields.map((field) => processText(field)).join('; ');
+      return processed + cr;
+    })
+    .join('\n');
+}
+
 /** Runs processText on every text value of an XML translation file. Throws if the file is not well-formed XML. */
 export function processXml(xmlString: string): string {
   const parseErrors: string[] = [];
