@@ -6,8 +6,9 @@
 //   * empty fields are dropped by the game's parser, so `a;;b` would silently shift the form indices,
 //   * keys are label strings, so a typo means the plural is simply never found.
 //
-// This script checks the format, duplicates, and that every key really is a `.label` value somewhere in the
-// same pack, so a renamed or misspelled label cannot silently disable a plural.
+// This script checks the format, duplicates, and that every key really is a `.label` value (or a
+// `.chargeNoun` value, which the game pluralizes through {CHARGENOUN_plural}) somewhere in the same pack,
+// so a renamed or misspelled word cannot silently disable a plural.
 //
 // Run: npm run check:wordinfo   (or npx ts-node Scripts/check-wordinfo.ts)
 
@@ -37,14 +38,17 @@ function getAllFiles(dir: string): string[] {
 const rel = (p: string) => path.relative(ROOT, p).replace(/\\/g, '/');
 const isWordInfoTable = (file: string) => /(^|[\\/])WordInfo[\\/][^\\/]+\.txt$/i.test(file);
 
-/** Every `*.label` text from the DefInjected files of one pack, i.e. the values a table key must match. */
+/**
+ * Every `*.label` and `*.chargeNoun` text from the DefInjected files of one pack, i.e. the values a table key must
+ * match. chargeNoun is included because Keyed/Grammar strings pluralize it with {CHARGENOUN_plural}.
+ */
 function labelValues(packDir: string): Set<string> {
   const values = new Set<string>();
   const defInjected = path.join(packDir, 'Languages', 'Arabic', 'DefInjected');
   for (const file of getAllFiles(defInjected)) {
     if (path.extname(file).toLowerCase() !== '.xml') continue;
     const xml = fs.readFileSync(file, 'utf-8');
-    const labelRegex = /<([A-Za-z0-9_.]+\.label)>([^<]*)<\/\1>/g;
+    const labelRegex = /<([A-Za-z0-9_.]+\.(?:label|chargeNoun))>([^<]*)<\/\1>/g;
     let match: RegExpExecArray | null;
     while ((match = labelRegex.exec(xml)) !== null) {
       const value = match[2].trim();
@@ -132,7 +136,7 @@ for (const pack of packs) {
         issues.push({
           level: 'WARN',
           file: rel(file),
-          message: `line ${lineNo}: key "${key}" is not a .label value in ${pack}/Languages/Arabic/DefInjected - the lookup will never match`,
+          message: `line ${lineNo}: key "${key}" is not a .label or .chargeNoun value in ${pack}/Languages/Arabic/DefInjected - the lookup will never match`,
         });
       }
     });
